@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-10T19:51:42.207737+00:00",
+  "updated": "2026-12-10T19:52:02.322829+00:00",
   "items": [
+    {
+      "id": "6cabd7957adb20283251c6ab",
+      "title": "RCoA response to GMC workforce report",
+      "source": "RCoA",
+      "date": "2026-12-10T13:46:22+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xNjVvRllwNVRnVHVNWE85LUVmblNMLTlyYzh6NVY5U3JxQ203YTZrNHBhNnNLQlZkVGxFVW5uWm5rM1VmU1ZrZ0tVa2VLVDJQMTFTNkFMSjhaMUgzLTl5UVNrczAtY1JVVW5sa1FiRQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "9a4dab1f1ac8018882132ac1",
+      "title": "RCoA welcomes DHSC's announcement to improve maternity services",
+      "source": "RCoA",
+      "date": "2026-12-10T13:46:22+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFRnSFZZTUdlYmx2M2k2bFlkeVZSTVV4cFlER1g5Wmh6eXk2S2ZkYVZiVFMyVGlyRkdXdTJhRVFFdFYtcmZLZW13Snh1T3pHSnVKUC05VFprZ2lXalJVaHJvMTBkY2NPX0N0eVdwWjY0Ukh6NWhfM2U3WWpBeExLNlNybTh1NVVRQXpyVUc0X3U?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "62a03cfbfdc37326a0a98aa7",
       "title": "Applications Open: 2027 Paediatric Anaesthesia Fellowship, Belgrade, Serbia",
@@ -165,6 +187,17 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "ca58c174c0e878d2e093ec27",
+      "title": "Less Than Full-Time (LTFT) Matters",
+      "source": "RCoA",
+      "date": "2026-12-08T18:22:09+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLeEExaDZvRUlqZF9HN2JZUHdlRHdSa05YeWlTU1pfRFdCX082RHJ5UGRCY2R6NTR1WTRCd0tIOTdiNXJ6ZTVyS083cW53RjVfWUFnQlVBVmxIRHpjZjV4OQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "6da0b10381d10fb60bee8d52",
@@ -387,6 +420,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "1930a9d8604d397cfb3b545d",
+      "title": "Announcements and updates: Autumn 2026",
+      "source": "RCoA",
+      "date": "2026-12-07T02:03:09+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTDRZVWdQb29zRUFMX0dTQWk2OEM2c243RF9jemU5X1B1NXNvTjh0bjQ5b3UxU2VydDUzSWkwR3V6R0JrVlFlcml4TGJGbThZeHhNUFRWQzlXd2tDM2l0WVRKQkVYN1hPeXozTTZibFhIa0NCVTNLVjR2bGEyM1JVdVlkbw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "5786420da7d9a491f81955a6",
       "title": "Lancet retracts report on maternal use of codeine",
       "source": "ANZCA",
@@ -462,6 +506,28 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "47e135750a30bb35e53aa4a2",
+      "title": "General anaesthetics for young babies having surgery: risks and side effects",
+      "source": "RCoA",
+      "date": "2026-12-06T03:51:27+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMlAydlo1SEhvZEgzRTVvQ1B2U3JDNjh5cjN2ZVN6dE1nOXRoTVFYZXRtZTJnNGVxSDZhS25ybmExSExRclE3bk9SUjVXcFhnNThFNml1ZU8wUXdZUnJtWTFCeWpsNUFPTnkwbVYwelRjNHlMd1hKb2RqZHNpMkVpbG4zUDY4blNiSmc0dENfUjB3dUdCRklZNWJfVTBtTktVVHFpZXB1NkFJTHJKV2NoX2xkZmpoV3dCVnFrLU80dUt3OWtOV3VlUEs3T3lZZ0JNUE9TQWc3MFNKMnpRS1dlcA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "782ffb5e95cfd3cb7c769f7d",
+      "title": "General anaesthetics for children and young people risk evidence table",
+      "source": "RCoA",
+      "date": "2026-12-06T03:45:26+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeU9Cc1hzMGdCWGpLSFMzZXpyYnJOUkQ5Q0c5Tm5JNFM1VFk5UnowdUZVbmJUeHZnVGR6XzFhcVdlQlNEQjh4TUlyWmNxRFZIVVFFR1ZnVDI5RFlYeEszc1FYSmo0YlczRE5WREpnVnBlWEZnOXJBWHJnNWs2ei1Sa2U2UEM5eUlRUk03VWhsb0NLMF9KWkhTOGdocVB0UE9WX3Y5eGliQUJvcWhqdWk3enAtTjFnNTBETVp3bQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "f4b301841cfdfa993bdba3e8",
@@ -1047,6 +1113,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "c4da87bb9e351220067df600",
+      "title": "New guidance from NHS England on Royal College Exam fee reimbursement",
+      "source": "RCoA",
+      "date": "2026-12-01T18:18:56+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0t6d2RIMWF2ZTBhampicUtqS0ZEYWVhcWlRLUZ1S2o2UlZnQ2VueXZSZHpremlGdENzV2h3eHc3cVJZYy01MUx2bE5HVXgxYWdJMzU4X0xKM2JyZDFlX2JTNkRNX3U2Nmo4RkhZbl9GbnR1UEZCY2g3czFNMTJfd2tLWF9JUjVaVW0xQm1DQ2M0YVk?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c00020619974bf27f1a640e2",
       "title": "Preoxygenation in Anaesthesia: Physiological Principles, Contemporary Strategies, and Recent Innovations",
       "source": "WFSA",
@@ -1168,6 +1245,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "96f0cac9f454d86add00b7b2",
+      "title": "Webinar: Getting Ready for the New Primary Clinical Performance Exam, February 2027",
+      "source": "RCoA",
+      "date": "2026-11-30T16:45:35+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUl5ZDl2bnFJb3JsN1RfMXo5aGYwclRHV1ZuemlJeVVXSS1KbnZHbXZHVFdURWtPdWhtanBuSWhuRC1TYVZVNGhwMDByM090YnlpcFRZNDhtaDZFWDBzVVBvSFpzZGZKbm14MDFleGpSMTREQmtfdERuVXp6T3FSbDFyRThmVEk5UTI3aWkyUlhvZGdXZ1hsUFpPVVd4Wjl2N1FPeVV3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "49fef5fcf8db506cfeeedde6",
       "title": "CPOC Response to ‘Food and weight management: modernising obesity treatment,’ a report by the Health and Social Care Committee",
       "source": "CPOC",
@@ -1256,6 +1344,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "55ba87c781e471952b3b3665",
+      "title": "Annual General Meeting 2026",
+      "source": "RCoA",
+      "date": "2026-11-29T18:56:47+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ZDVhMzc5TmJ6YUtGQW9ISXRlLU54SUk2SDBHR2wtYWRwdG1ZdHk5WmtTNzlFYXJGcUFzRDAtUWVDUDlvT205NTRRNlJRVkdFRFl0ZnhqbTYtdy1JUF9IaHBQY0Vkdw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c089788c34151c2bf5f5784e",
       "title": "Effects of fentanyl on diaphragm muscle force in patients undergoing knee arthroplasty: quantifying regression to the mean in diaphragm shear wave elastography. Comment on Br J Anaesth 2026; 137: 858-67.",
       "source": "British journal of anaesthesia",
@@ -1287,6 +1386,17 @@
       "summary": "",
       "category": "Safety",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "4cd687f2979c7114b2cc43db",
+      "title": "RCoA Nominations Committee awards announced",
+      "source": "RCoA",
+      "date": "2026-11-26T20:18:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9faVdVcjJ0SVAwb29DS2lzdVpXZG03Q3F0RnVKV0xfR2FUTlhvcTdvdXB3Ym1xcWhMSkdxV2E2TmNPSExrTF9mbXBxVk5hOUM2RXNMRHJCZWRJTDRGbmdBTElPbHZfNEZsZXA3ME1PMlRwRGdfYkNYdUlWbw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "877b6114ceddb491a69f4e15",
@@ -1331,6 +1441,17 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "da0d760c4e31f2a02ff795af",
+      "title": "University Hospitals of North Midlands NHS Trust achieves prestigious first ACSA accreditation",
+      "source": "RCoA",
+      "date": "2026-11-23T14:10:28+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUdaVWc2T0JmSkpwbjl5b1MzYWhkVTZVTXdlMjhRSDRYSUR0bnRDaXRIRW9kWjFjaVdqOUNna3ZCQVpYRmpYblpZWi1TN0xRZlplOVdIUUJiM3BIZ0p0ZnZKVUZvVVFMWE4xWkFnYmQxR3cxX210UEFRX3pLWm5KRXAwXzhvdnpaeXhvbnZ4c2s5OHJSVHpjbm5fZG5HUWJjQmtSbXNuTVFVRjY3U2Jad0ljZ3BQWi1zR2xF?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "9a86ab20226ad6dc5996eb4a",
@@ -1564,6 +1685,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "feb6bf69ef21df7453b4971f",
+      "title": "Preparing for surgery checklist",
+      "source": "RCoA",
+      "date": "2026-11-10T19:07:24+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMkI1V0wxZDhKUDRjcXUxSUJOY3R6cXdDOGZaUTZ4c1FteHFwQV9FSGd1TVpEZDE3QkpYRllpa0xtdWlMY2J2REVkVGRHOXd5emVLTS1mTG9YSUdad2FuMmYtSXVmY3pfVnQxT1JHdEpqZll6dEF2b3ZHVF9FRTV1SjhLaWtKRU1GTldSRHpRVTU2VFE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "7808f2be3f81e954269ec99b",
       "title": "Gastric Ultrasound Workshop",
       "source": "ASA",
@@ -1630,12 +1762,34 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "afeb1d477e50e7071d26cec9",
+      "title": "ACSA reaccreditation for St Helens and Whiston Hospitals for high-quality patient care",
+      "source": "RCoA",
+      "date": "2026-11-09T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnY4T0pBNE5WeHZkTWJnZDVoNkZ2WTkxT0pvOEFTR05vc040QXJPa3RVOC1Vb294SjFXcFRoMEVKSUVRb0xncFhZOUN2b3JYVDhpSk5yZ2t0U19DcTBjaExrSjhMQWNnQnpwUzZISjE4aW9qRG1wRnhNNGpieU5ERUt4ZUFsQ3hKcXpUZ2F6b2VBdFNTczZSY1JfVmJiMV9iVVl4cA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "054d2a653249e480c92742c4",
       "title": "Seeking a new DPA (Accreditation)",
       "source": "ANZCA",
       "date": "2026-11-06T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHlBMW41c0pBdExORFJkOEdvYU1tQ0taeFZCa09QNXZJN3lvQXlacFNHYW9qYmFiNDRVcGkwMFhwVzc5X0kxSFRsMlpHanhXR21zdnV6LVdSQUNrRUdyWUVtYjRNXzl2TmRHUlVCbS1wNG5xOUcxU1NIMUhsT3J6emhHRGdFU0FT?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "2f6ed683a6e099e03ec9993c",
+      "title": "Announcement of candidates - Election to Council",
+      "source": "RCoA",
+      "date": "2026-11-06T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QeG5JMVFZS0pic2F5Tm9RQ3RaNlN0akFWd1NqMnFORDBHSGd5b2VBZzFmNGs2SDVFemgyTklJQnZyOXhOQkdkalNrRkpPTWRGM0drUXBXY0JBVnVZbGtHdkRMeUFJcmt4YmFUR2R1NGxUWUhtOEpDU3Bn?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1696,6 +1850,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "f5c1b65061aea03f2195d5dd",
+      "title": "Dr Dan Stubbs awarded BOC fellowship",
+      "source": "RCoA",
+      "date": "2026-11-02T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMUVPbnBJUDhFcnltN0RCdWJ6VHRJVUlyZDNBbTkyWEtuZml0a05jRjNKMUhqSEVaQVdBY3dSdHFlek5GOExKdjN2emdhakozMlNFNlNKb2wwekNja001MDBycm03VUNmZ0pfNA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "6ecbcc98301e5ddc94e339d7",
       "title": "30 October 2026 Hon Ryan John Park MP Chair, Health Ministers’ Meeting (HMM) NSW Minister for Health Via email: NationalHealth",
       "source": "ANZCA",
@@ -1729,6 +1894,28 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "d3db5338aae140c5cc04ac37",
+      "title": "Introduction",
+      "source": "RCoA",
+      "date": "2026-10-30T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91clc3UjNLekJXeUNOa2J0VTNwN1ZBdDNfQURqaGxhQ25aNlJCN0pzT2RTTU9keXNyVXdLUFppWWJFSzdDZzAzSU9yakM0WWF0YURPQ0ZTbVI1blZ4a3FyME8zdkVrNlVZbTVXNU90WEpXMkVCOUE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "7c36fc9be162d466d5dd8859",
+      "title": "Restraint",
+      "source": "RCoA",
+      "date": "2026-10-30T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTElFWExOTU5wRjhLck9WOGpqMXdxaF9Famktajdab3l6WHA2RHpoWXNxWVVkX0NQeUhWZXRBRDZnbV8wYkZGUEtJT1BXMU5pVFpjZTdRWmloRUlaTmRsd1BPSDR1bUhHb09ET29OVG9KcGZOZEttaTM3eGQ5ZVIwY3Uxcw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8f31d4f710781a6c927d0edb",
       "title": "Paediatric Anaesthesia Journal Club: Fascia Plane Blocks in Children",
       "source": "WFSA",
@@ -1746,6 +1933,17 @@
       "date": "2026-10-28T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNnR5Sk1RdXowWDdhaEZRRVJHVGlVRjlDT1VxNEFPZG9KWWh3Z0pTSG9Ja2pQTWpod1RlYlRsTzdWUEpGT0lGbFhUQUFPRl9PWWNXZm95ZVJCSGJ5STNCdndmVldFOUJHUG1YOUhXVmNsVU5tS2c3OW9vSFc5RmhwQw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "f9e43410a27f3de7a31ce451",
+      "title": "Emergency bowel surgery mortality remains at record low, finds latest NELA report",
+      "source": "RCoA",
+      "date": "2026-10-28T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUFDbVFZTVBBdmxySTJ0Q3NJY3BWb0VMdzZXWlBZRFlPV2V1ckRyc0xMWXYzb2VBMVliTXlDM0VWRjk4LTR5UUZMV2NCQ0pWUjhzb2Y5QXFTdGtkM3YzYTV0OWdaUjh6S0RBNjJHUUxKUEpSbEk3VklTcWVKMG5uclBVX0FrMkZoUExPSjMzc01TdWFiVTdqTjh4b2dFRTRHOWREMDNuUG0?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1850,6 +2048,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "a7cabc17d371b4861c9490bf",
+      "title": "Beyond Boundaries - Anaesthesia 2027",
+      "source": "RCoA",
+      "date": "2026-10-20T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93YjdZeVg0dHZGcEtmU0VXX0g4NUFRMmRuaGotajhDeUJtS3RnQjhIT242RDlra2tSQzVTTzl1RllXam1VS091TXZUczQ2ZWNVYzNBNDhNMUhoSUVtQ015VGNBQ09IQlRGbVE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "195d8ea2101c40df94ce4f66",
       "title": "RCSEd Surgical Safety Summit 29 April 2027, Edinburgh",
       "source": "CPOC",
@@ -1889,6 +2098,17 @@
       "date": "2026-10-19T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzNFa3MzeG5zRmlMUDhmRG5EQUVtQmdYRXJyM0E4Mld4ZUYwbGR4WmZ5eFEzbjlLM3M2Uk5PVGpBMndUa2phNlBpb0s1NW1wYVhZblVEd05QSmRLLTRXMmpiaGF0X0s2dm0ybFZRWC1qUlk1NUdKWWtaZFBac3RTY1lqb3pxODVQRHhHLQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "e0fe40ec0d55cb83e4c0ac08",
+      "title": "Charles R. Drew: The Man Who Changed Blood Transfusion",
+      "source": "RCoA",
+      "date": "2026-10-19T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QLXgxOHRpNlJWVUMtSzVZSFZQVEV5Sm02bVdKTXV6Yy1BLUlaMlgtNlRHdFIzcklwRGhOVGQ2QndHbzJCcHd6Mmtldll3ay1leXgtSnpxdmdvVE5BazFUcWNUTFBnQ1NnUEY2X2NKQjlpVWloWFQ0QmNyUU0?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2037,6 +2257,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "4367155f33c153e9d1652d2c",
+      "title": "Knocked out – what you need to know about receiving anaesthesia",
+      "source": "RCoA",
+      "date": "2026-10-16T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNem41dG4tVzVkOFB1cU1oa0h1aGpkd2x1dHNVRXJpMTdZMTNlWkZqdWFyaS13M1hWbWsydE45ODI3TUl5dm5hZU45T0ZBLUd2SXFDMWNsUFBUT0ozQmdmUGFoTnJQb1UzcDJrM1BqUmZCQVZMd2hVMG9LMldiRldyMmtKaXZrN1lKQVBoVFA3cVVGVUlsd3hqdVhBMjFqUFlkeG9EaXBFbjBnV3pQcGRNT2k0ZDN5QQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8e56fdf54f72e27210418245",
       "title": "Performing Rapid Sequence Induction and Intubation Using Total Intravenous Anaesthesia: A Practical Guide -ATOTW582",
       "source": "WFSA",
@@ -2081,6 +2312,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "8ec2e624b2569a7a135d5269",
+      "title": "ACSA reaccreditation for Northumbria Healthcare NHS Foundation Trust for high-quality patient care",
+      "source": "RCoA",
+      "date": "2026-10-14T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZkxMSk1KSVZTbnNxOHp0Z0JxQzRGeWJfS293cTNrTTBEQUtLdFk2c1d2ak5SdXlSNmJLVDBhVkdsdWZJOXYxWVpRbXZpYW02S3BDMTRRWk5uSUJqSGtvVlRtUnVUU1VXNkRKUjU0VUZxZkVYMVQxZnZxVWpESS03V3pqa0lZLXFCbWk1b3ZjQjBacWdXN0xPblpXVldnUEUxcUR0bGFTLXcxcHVTNUpfdVQ3TTFxNEswbFE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "f1398bf56f4589e052df5d07",
       "title": "2026 CTN Gold Coast University Hospital multicentre research meeting",
       "source": "ANZCA",
@@ -2109,6 +2351,17 @@
       "date": "2026-10-12T10:30:48+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNGRvb0V1aDk1RzNFeGZtZHltTFR3Wnh5QlVpZzFENF9oVU9Ca2tfTEpKanlNcG5ZZkVwSFZEanJuOHF2WHVBR21sMTNMQlFPQ2d2c2t2SGlTZHVEWmRabjdESEdZREVFUTRBZ1liUWotT01fSVp1YWphZmJJOVJibDRPbmZqTlhYcDJIY080X09zb284Y3hfeTJMc2VfU1dURThGcFo1dw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "f6a43f40c9b9751b40a6cfed",
+      "title": "New Co-Deputy Chairs of NIAA appointed",
+      "source": "RCoA",
+      "date": "2026-10-12T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSi1CR0hDN0IwRWYzUHRDSU9FLTJsUWZzUDItbnRfUl95TzM4eTc5Q21WcTE5NEtJUHd4eE8yNXpWSTlMLWdfTi1wWnJzaEZZWV9POE1wVjBpbjhCSGd3TlNFbml3YjdRWk1v?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2279,6 +2532,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "7061eaa78466cfc314737e31",
+      "title": "Black History Month 2026",
+      "source": "RCoA",
+      "date": "2026-10-01T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wTDBXLVE1Wngya2Rqam1BU1E2dlNmb2pKSndmQ09UWEhNUjkyb01vSHFYOENyWUJWcVVGQmJjZ2FjQ3NiQzd0X3dDRGg4b1lXRVdyTmJhcmdVRFhaWTBUZWl3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "d241e8618ef0726fa962d52a",
       "title": "Masterclass in Statistics and Research Methodology 2027",
       "source": "ESAIC",
@@ -2378,6 +2642,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "05f83f7675bb33645c6c966a",
+      "title": "National Clinical Audit of Perioperative Care (NCAPC) Key Metrics",
+      "source": "RCoA",
+      "date": "2026-09-23T14:44:43+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTm9uRkdndW03ck1qSF9jMFQ2V3BiZEtoX0lDU0VBXzVpcHZYRDhReTRUbjU0bkJKMVMzSk1sSG9pZTc3NzRJOWNueE96VTVYemdlRUNGRlNmZGNKSFNvaVpYQzFoWW1NaVVCUmM2M1ZuYVU0Q0VlWkZFYVNfOHp4cHQ2MklnWktuN2cyWjgzcjdraU8xS3NmaGdHTDBPSjRSSWxRTGhEd1F2Z2lLWUpZQVlB?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8e772796b7d259fff0f9de3b",
       "title": "Insurers Are Undermining the No Surprises Act and Then Claiming the IDR Process Is Broken, New Analysis Sent to Congress Explains",
       "source": "ASA",
@@ -2466,6 +2741,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "9552d891059b404c9c21e37a",
+      "title": "The Østergaard Declaration: Simulation for Patient Safety",
+      "source": "ESAIC",
+      "date": "2026-09-17T21:43:43+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUZwcXctRGsyZl9iZDBjZEQ1NkFuQVJ2UmRKZGRFSVdFTDc4LXVjN3Z2QkdGRnNBN0ZoVS1LZEpfaC1JbXZacWppdWFQSkFuakVqRTlXZ05aaEdlUFpESXpBN1Q3MG1TMDJFMGNkRXJFWVdhemdRbmtMRWIxTU1TdQ?oc=5",
+      "summary": "",
+      "category": "Safety",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "7c9d4e13bc973e3b03b04fd1",
       "title": "How do you remember all critical steps in an emergency situation?",
       "source": "ESAIC",
@@ -2510,6 +2796,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "b523884f53bcbaf93f57c77d",
+      "title": "AaE: Advanced Educational Supervision 2027",
+      "source": "RCoA",
+      "date": "2026-09-15T13:09:51+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yUXRzQlhsMElJMnEyWlh1VjdZVGFuZ2JRaFVzamtVcHhBR2RrYUJyR29HNEdvallueUtMYWxUT1B1bWJRYVlTdFh2S0NyMXYwc2x3UE03VnJPb2s0QTFLbVR1SXM0UlVQajhhdWNuWVRWOXRISlE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "e9954ef0c8d5a2ccd8a1cfaf",
       "title": "CPOC Endorses #CallThem: A simple call that makes a significant difference",
       "source": "CPOC",
@@ -2535,7 +2832,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 28 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -2543,7 +2840,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -2579,7 +2876,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 99 records"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
