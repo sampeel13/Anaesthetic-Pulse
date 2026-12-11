@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:04:45.345620+00:00",
+  "updated": "2026-12-11T19:50:45.502167+00:00",
   "items": [
     {
       "id": "069dfc18c0b3428a46ea7ba9",
@@ -2953,7 +2953,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 26 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "Association of Anaesthetists",
@@ -2961,39 +2961,39 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 11 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "ASA",
-      "status": "Index available · 23 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "Difficult Airway Society",
-      "status": "Index available · 0 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "OAA",
-      "status": "Index available · 1 items (coverage not guaranteed)"
+      "status": "Collection unavailable · TimeoutError"
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 6 items (coverage not guaranteed)"
+      "status": "Collection unavailable · TimeoutError"
     },
     {
       "name": "CPOC",
-      "status": "Index available · 15 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "APSF",
-      "status": "Index available · 5 items (coverage not guaranteed)"
+      "status": "Collection unavailable · TimeoutError"
     },
     {
       "name": "ANZCA",
-      "status": "Index available · 35 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "WFSA",
-      "status": "Index available · 28 items (coverage not guaranteed)"
+      "status": "Collection unavailable · TimeoutError"
     },
     {
       "name": "Europe PMC research",
