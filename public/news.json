@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:06:57.188806+00:00",
+  "updated": "2026-12-11T08:18:01.842812+00:00",
   "items": [
     {
       "id": "9e09ae44f8cef4eede07bbc9",
@@ -417,6 +417,17 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX09JQjQwTWxVYmljV0ZuUjZXS1NLZTdCRzVKb251TlBDVjZZSEFOSEZpdV8zRy1mXzJUWFgtazFRQm1KQS1KeDdvWHRoUUJXRVdDOGlwN0VQMDlraGs4MzFSTFkyUEFWSkpqTWl4UUloTjhwQ0I1Sndic3JvZ1ZXOGtYc0k?oc=5",
       "summary": "",
       "category": "Safety",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "9e3f75d5bd07c4fe2ea37b8d",
+      "title": "Perioperative medicine training resources: U3M11: Management of anti coagulant medications prior to surgery",
+      "source": "ANZCA",
+      "date": "2026-12-07T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sczZSaTJnRXdVel9OZVJQYklwY0NUcEl2MWRScWpOVUJPU2IzUE52al9lNi1PT0Q4NVkyWklHOEViWFg0Z3ZOQllqanNETTVPQzBQd0E3cEk?oc=5",
+      "summary": "",
+      "category": "News",
       "linkLabel": "Open indexed source"
     },
     {
@@ -970,6 +981,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "2379494fac430b4c166bebdf",
+      "title": "Episode #335 Six Axioms For Safer Surgery From Start To Home",
+      "source": "APSF",
+      "date": "2026-12-02T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY092TmVURWF2SXFReDJBZHQ3aUdyNk1ESzVwdmlvV1FpWjNyNTY0cWJUWEdwZGhqYTZxdWdQOWRCbkRycmVsOU5rekNGZE1MMzlGaFZlTmo2WjFqOFRzcUoxR0pSNmJXY0VrSGdMc2hqRVJ6bHVPbVh6MUU2OWc3Rm5zU1VCVkND?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "248821bb0594e1de2edecb54",
       "title": "The London Declaration: High-quality perioperative care transforms lives.",
       "source": "European journal of anaesthesiology",
@@ -1100,17 +1122,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "2379494fac430b4c166bebdf",
-      "title": "Episode #335 Six Axioms For Safer Surgery From Start To Home",
-      "source": "APSF",
-      "date": "2026-12-01T23:22:42+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY092TmVURWF2SXFReDJBZHQ3aUdyNk1ESzVwdmlvV1FpWjNyNTY0cWJUWEdwZGhqYTZxdWdQOWRCbkRycmVsOU5rekNGZE1MMzlGaFZlTmo2WjFqOFRzcUoxR0pSNmJXY0VrSGdMc2hqRVJ6bHVPbVh6MUU2OWc3Rm5zU1VCVkND?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "3f21fd2e6a09ab5d7773647d",
@@ -2510,6 +2521,28 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "d854169a7fa8233ea9a1db6b",
+      "title": "Algeria",
+      "source": "WFSA",
+      "date": "2026-10-05T21:45:15+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeEdtRTFxWHdTM1VUQUxPYkRvSHVET2g5QzBOMHVrSzVYTU50cHRuY25pcXBDQ2MwVGlYZXFkSW84RDhYMXY0clY0NEZCMExpTVNJUG5UMnJKZWNtWHRTNnZpR19aYlNxX0cyREl0YUE5aDdENGZxS3V6LU5zMlhBWA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "ff63d149bd73429d489fc9d1",
+      "title": "Jamaica",
+      "source": "WFSA",
+      "date": "2026-10-05T20:55:28+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcHpKNGNUZ1FLUF85X1lyWHNqTFpmM2R6YW9kZF84LUxVa3otaHA5Vm85TFN1ak00WVJidV9wV0k3Z1l3X2dfXzZpLXhjbVo1ekRSb295SUpjQlFRRVhPanJBMEwyT3VmQlpMOVZzMzZDS0Q5d2V5bFVBMFhCR2lGbg?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "d174c7c16165815e0413defd",
       "title": "Warning on weight-loss injections and peptides for patients having surgery",
       "source": "ANZCA",
@@ -2876,7 +2909,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 27 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -2884,11 +2917,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 24 items (coverage not guaranteed)"
+      "status": "Index available · 23 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -2904,7 +2937,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 16 items (coverage not guaranteed)"
+      "status": "Index available · 15 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -2920,7 +2953,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 99 records"
+      "status": "Collection unavailable · HTTPError"
     }
   ]
 }
