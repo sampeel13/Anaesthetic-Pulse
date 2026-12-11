@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-10T19:52:02.322829+00:00",
+  "updated": "2026-12-11T02:06:57.188806+00:00",
   "items": [
+    {
+      "id": "9e09ae44f8cef4eede07bbc9",
+      "title": "Operating Room Air Filtration-Sterilization and Surgical Infections: The ORACLE Randomized Trial in 110,538 Surgeries.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42896234/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
     {
       "id": "6cabd7957adb20283251c6ab",
       "title": "RCoA response to GMC workforce report",
@@ -175,17 +186,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43138617/",
       "summary": "",
       "category": "Guidelines",
-      "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "9e09ae44f8cef4eede07bbc9",
-      "title": "Operating Room Air Filtration-Sterilization and Surgical Infections: The ORACLE Randomized Trial in 110,538 Surgeries.",
-      "source": "Anesthesiology",
-      "date": "2026-12-09T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42896234/",
-      "summary": "",
-      "category": "Research",
       "linkLabel": "Open PubMed record"
     },
     {
@@ -1102,6 +1102,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "2379494fac430b4c166bebdf",
+      "title": "Episode #335 Six Axioms For Safer Surgery From Start To Home",
+      "source": "APSF",
+      "date": "2026-12-01T23:22:42+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY092TmVURWF2SXFReDJBZHQ3aUdyNk1ESzVwdmlvV1FpWjNyNTY0cWJUWEdwZGhqYTZxdWdQOWRCbkRycmVsOU5rekNGZE1MMzlGaFZlTmo2WjFqOFRzcUoxR0pSNmJXY0VrSGdMc2hqRVJ6bHVPbVh6MUU2OWc3Rm5zU1VCVkND?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "3f21fd2e6a09ab5d7773647d",
       "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
       "source": "WFSA",
@@ -1443,6 +1454,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "dd6f465f6810e92c01cf36d8",
+      "title": "NEWSLETTER",
+      "source": "APSF",
+      "date": "2026-11-23T23:19:11+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhkaXRhQWQzRDNDYWl6Z01BbnFUYUF6eUhLdUFKNldLeXJhVFFaQ01rS1U5anZtV0tjY3hIT1FBazgtaXFwakxuWlBGLTZKYlNKT3EzNXJfUDZmaS0xeUNPbEZ4azk1Sld0U21LYWNVQ3UzOUtmeVhQdjVRbU9vN21naEZlZzd5MGJSMF9tOWJXb1lBTjl4ZkhBdWhxcDVBNkdhdnJ3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "da0d760c4e31f2a02ff795af",
       "title": "University Hospitals of North Midlands NHS Trust achieves prestigious first ACSA accreditation",
       "source": "RCoA",
@@ -1586,17 +1608,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "dd6f465f6810e92c01cf36d8",
-      "title": "NEWSLETTER",
-      "source": "APSF",
-      "date": "2026-11-17T22:59:36+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW1Oa0F6a29JbUlnX0x5WE16NVJzZThrWWRMTzdBaVpJcTMwSU5IWGxUVkxleFRpNW9SeFRaZUhtak9POEszXzVQUXJBc0tPTllsazlDYUJLQWN6d1NSenFjN0VmblhGUmZPV3VTWl90YnJHRVVOQlZGMnpGeW5KTVk0U2ZpRmJvSnk2V1hGZ0IxRW42T252U3BwT3RzX3FKQzhiMnQxMWtlTnc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "15fab4a9b5ea6e0882f17859",
       "title": "Complications Associated with the Use of Supraglottic Airway Devices – ATOTW583",
       "source": "WFSA",
@@ -1636,6 +1647,17 @@
       "date": "2026-11-16T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmJWQWFaN1RXS19hYkhOOXBsenJ2V1lGcWRHVUp2SERtSjJuRHg0UTBUektBY2hWWjcyUlQySWEzMGZBX3poYzVqV3pic3pfM1hkLXlkZDlBMUo5WnpXZmxKTDVxTkRDcUNFcHcweGJLLUxqemJHN1VGVHVMWVVKYlZ3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "bab1eeea6998a90bf2e26c50",
+      "title": "Advocacy Resources",
+      "source": "ASA",
+      "date": "2026-11-14T04:37:41+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hejUtYUQ2NHZ5M2xveWMwV3FocUthcmRnaE1vQWhzb1FsVkpLZHBzWlBTQkZaYm52MHZuQ2dhbkFadXRMcDZpUTRBLUp1NkVYako0bjFkZ1RSY0cwRWl3cQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2411,6 +2433,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "848a701f0cb0f88cd5b37fbd",
+      "title": "ANZCA Council meeting update August - September 2026",
+      "source": "ANZCA",
+      "date": "2026-10-08T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWhhN3JqY3lUUmZvRzVaY0RBNTJoZDJzaDhkZzFFeXJET05zOG9Bc01wNm1MQjhHYU4tbkxnNXVtc21uVGVmTUtQWGZESVR6eElFMXZTcXEzVWxSXzF6d3dHZW1KTm9fRFdYUEtzemJveXFDem5mZ2ZzSzBnczBueGptWTRSU2xNak5sajVMYjdZSGZxMFJyWk9lNW1uUk0?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "d702a373f76b7ff85103f09c",
       "title": "Clinical Guideline for Perioperative Care of people with Parkinson’s Disease",
       "source": "CPOC",
@@ -2505,6 +2538,17 @@
       "date": "2026-10-02T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQa3I5Qkc3WG4zNUpJLTlELUpxSFBZNHpCMGNBV1Q1d0NFeTRxc3BVZWZ5emVRWExRajNfS2c1N1hLanlzajAxRE9NbllDeVBPem1CQTE1VXBXX0RlSVg0OThhRHZMTFRNb0d5UzQ0Z1laa3pKWHVDRDFhN3R4c1ZaRlFZTnNnY0l2TTEtTWlKZ3BBSG9scndLWW1DNFVfMS1UbW1IeHltZ3RqQ2FrS1RWWjFxY001bFJ4U1FpV09KRlZZeWhoTHhKN0NodU50TWdXUktTdUdhbjF6T2lCYUpVeDhQeVR4WnNaV0F0emlld2lLWGlHMUVTaHZURThWZUZYbXp6VzJ0VWFrSmlNMjA5VzdKWUNERmhMekxvaEFIM2N5QWx5SF8ySnppM2hxQQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1e05b54c1a5bea29c44c6346",
+      "title": "Short title: Major regional anaesthesia and analgesia",
+      "source": "ANZCA",
+      "date": "2026-10-02T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSDFfWm1QSGVFMFV6blpSMlUwMGJoVmJ5UzQ4R2QtZGlOdE4yUzlUZG9KRmNYMXFXa3FmTkwyMVNhckhKMXlwbGpsdE16Sjc4VW5BUGwzZlJXTUFiZlRzOWdBMTc5cldiQjg5ZEVXS0RXeUdRQUQ3c3VNMDItM3djR1k3Um1MaFZwTklRT0VPc19lTWVzbmRGMlBVaFBIVHNUbEczTlM3d0lCMlZHUF9IZU5qSWlCYmdlQzhwcGlZNEJuSXozSHAtQ0pxS2tMYktsZFNlZmZrYVFfUFRRTm5IQTV3RTJFMmZmbERFY29rVXVtcjRBNjlSX0NER0VnRnkzUENBeFdVTkNpSnNUeDVGcHBiM3VLOXZE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2832,7 +2876,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 28 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "Association of Anaesthetists",
@@ -2840,11 +2884,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 10 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 23 items (coverage not guaranteed)"
+      "status": "Index available · 24 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -2876,7 +2920,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 99 records"
     }
   ]
 }
