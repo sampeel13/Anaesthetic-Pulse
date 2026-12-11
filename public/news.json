@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-11T08:18:01.842812+00:00",
+  "updated": "2026-12-11T14:04:45.345620+00:00",
   "items": [
+    {
+      "id": "069dfc18c0b3428a46ea7ba9",
+      "title": "Applications Open: 2027 Thoracic Anaesthesia Fellowship, New Delhi, India",
+      "source": "WFSA",
+      "date": "2026-12-11T12:25:17+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTV1UE1qeGcxeEIzS2FKUHM4YTBYaU1BT3hoOWIyU01nRmFBM1FCVjlYbGUxMmw2R1NHTVRHMHVlLUxJaXZzWHlGZGU5bzNmck5vSXl0M3pZc052T01CSEQ3a2NLSmtmYTR4dC1jUGxFMzJmZmp5c2pPWmtaa2RoQlpWNFROWEpZZjd4c2pNeHlqTVp2cmZmZ3UzOA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "9e09ae44f8cef4eede07bbc9",
       "title": "Operating Room Air Filtration-Sterilization and Surgical Infections: The ORACLE Randomized Trial in 110,538 Surgeries.",
@@ -41,6 +52,17 @@
       "date": "2026-12-10T12:40:28+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajNWbTBINU40VDVsOUVUNkxPbE1ra2oycGpnWE96LWZZVnR4NmxjQVFhczY4ODhDNlQyLW9OLV9YMVBGS09jdkpqQVBjZzlyRFY5Z2FxRTY5VHlYZGFrQXQ3Ql9DNk9ESTBXWkYyemx3OHoxdmItcEhtaHpxWU9uOHVpZFJQTF9NV0ZDV1YxZnhKLXE2d1BVZksyLTNLdw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "77907625c542e93cea1401f2",
+      "title": "#336 Earbuds In The OR",
+      "source": "APSF",
+      "date": "2026-12-10T09:26:45+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WWTVoR09UZ2tjQUcxdWhqalpjanpQdVJZWXFGdHdLQl93S1hXaFg4d2E5Y1FkOXllVjNMd3k3LS1ETXFTc1J0cFltcERSMkUxX1JfZ2hBc3h1NEZDS0YxaA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -417,6 +439,17 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX09JQjQwTWxVYmljV0ZuUjZXS1NLZTdCRzVKb251TlBDVjZZSEFOSEZpdV8zRy1mXzJUWFgtazFRQm1KQS1KeDdvWHRoUUJXRVdDOGlwN0VQMDlraGs4MzFSTFkyUEFWSkpqTWl4UUloTjhwQ0I1Sndic3JvZ1ZXOGtYc0k?oc=5",
       "summary": "",
       "category": "Safety",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "dd6f465f6810e92c01cf36d8",
+      "title": "NEWSLETTER",
+      "source": "APSF",
+      "date": "2026-12-07T18:50:52+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkhxUHVlOGd4blA0a1hvODh6UHlkby1INTRfNms0ekFQcDd1WTdaQ0ZuSzUyRUx2MUtYU0tNVXZubUl5MlpOOHdRbkpxTDdxUnNxWWE5R2ExZzJZRkVGME1QOUxSSWl2dHE2dzdEUDRyWkQ3ZGFmRlVMRVFnZjI0UGNpc3pfV08wckk0VC1XMm9VVWM?oc=5",
+      "summary": "",
+      "category": "News",
       "linkLabel": "Open indexed source"
     },
     {
@@ -1135,17 +1168,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "c4da87bb9e351220067df600",
-      "title": "New guidance from NHS England on Royal College Exam fee reimbursement",
-      "source": "RCoA",
-      "date": "2026-12-01T18:18:56+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0t6d2RIMWF2ZTBhampicUtqS0ZEYWVhcWlRLUZ1S2o2UlZnQ2VueXZSZHpremlGdENzV2h3eHc3cVJZYy01MUx2bE5HVXgxYWdJMzU4X0xKM2JyZDFlX2JTNkRNX3U2Nmo4RkhZbl9GbnR1UEZCY2g3czFNMTJfd2tLWF9JUjVaVW0xQm1DQ2M0YVk?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "c00020619974bf27f1a640e2",
       "title": "Preoxygenation in Anaesthesia: Physiological Principles, Contemporary Strategies, and Recent Innovations",
       "source": "WFSA",
@@ -1163,6 +1185,17 @@
       "date": "2026-12-01T13:24:22+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGpaRGc5WGNWSno4a2RXc0xycjhUWGdmdkZBWGQwRm5oTFhBZmJqdzhyc196b3JSeUhGU1NCXzh0ZTg1NG1iUzFrc1RDX3M3ekpkSjNHbFFJZnNQanhyM3g1dUlhbGtWMWJzSkV2R09sME9KMS1heFZ6WU1udkJnSUtjd1pPVmZOWmZkRVIyLW9ndnhqRmc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "c4da87bb9e351220067df600",
+      "title": "New guidance from NHS England on Royal College Exam fee reimbursement",
+      "source": "RCoA",
+      "date": "2026-12-01T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0t6d2RIMWF2ZTBhampicUtqS0ZEYWVhcWlRLUZ1S2o2UlZnQ2VueXZSZHpremlGdENzV2h3eHc3cVJZYy01MUx2bE5HVXgxYWdJMzU4X0xKM2JyZDFlX2JTNkRNX3U2Nmo4RkhZbl9GbnR1UEZCY2g3czFNMTJfd2tLWF9JUjVaVW0xQm1DQ2M0YVk?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1465,12 +1498,12 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "dd6f465f6810e92c01cf36d8",
-      "title": "NEWSLETTER",
-      "source": "APSF",
-      "date": "2026-11-23T23:19:11+00:00",
+      "id": "2531f26ff2603c44454c6e66",
+      "title": "Trainees Committee",
+      "source": "ESAIC",
+      "date": "2026-11-23T22:14:47+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhkaXRhQWQzRDNDYWl6Z01BbnFUYUF6eUhLdUFKNldLeXJhVFFaQ01rS1U5anZtV0tjY3hIT1FBazgtaXFwakxuWlBGLTZKYlNKT3EzNXJfUDZmaS0xeUNPbEZ4azk1Sld0U21LYWNVQ3UzOUtmeVhQdjVRbU9vN21naEZlZzd5MGJSMF9tOWJXb1lBTjl4ZkhBdWhxcDVBNkdhdnJ3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaTdweUFVRVR2R1NOMHVzcnBPZ1ctenNrTmpQZUNhSTJxUFZzZmNYaURtS0pDa3I1Q3B6MkVMWkVZaE51dXBmalJId2NNOWxrWDNnZzRIU1JhWGRNNXdKNk9TUXAzc29YM3pUbjIzdXZaRkFuWU5hZjdtRjkyZWFrYm5CYw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1658,6 +1691,17 @@
       "date": "2026-11-16T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmJWQWFaN1RXS19hYkhOOXBsenJ2V1lGcWRHVUp2SERtSjJuRHg0UTBUektBY2hWWjcyUlQySWEzMGZBX3poYzVqV3pic3pfM1hkLXlkZDlBMUo5WnpXZmxKTDVxTkRDcUNFcHcweGJLLUxqemJHN1VGVHVMWVVKYlZ3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1f32f8387623bff687f83754",
+      "title": "ANZCA and FPM CPD Program Peer review of non-clinical (excluding educational*) practice – Observation form**",
+      "source": "ANZCA",
+      "date": "2026-11-14T18:34:54+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMU53QUxaWEdoWXlPVnFabVg0Q1l3amxvczBMSG5rZHVkTzdwR2hkTmIxX1FTcXNvVEtlVUZqbk4tVWtCSXcxazlCTG1fYkNnWTBNbWs3bGcxRHJKaFBrRHRRckV3ZXhUbFlXZVFyNGpyZ0NIWGc5c3VyZUU4NGtWUTFwRzdVemRHQTQ4OTNsbDdsQ2JMNnppRkpzZUdjZzI0SW45WWJxTnlCSW5sWUQ0ZE40MGdYYUVlT00zc1ktelFuUi1jT3VUOTJGMThVd0ZlR0FrR1BiSEs3N2RmckdtLTlXT2s0V2wtb2NZbVR2anRFbWtYTHFiNTVUb0oxNUpKSGRXUEdLNDhBUE5sNVNoMk9xX2JhQURwMVQtZk84enM4QVNwRVYtYVlaMnJjcHF5Z2c?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2909,15 +2953,15 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 27 items (coverage not guaranteed)"
+      "status": "Index available · 26 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 14 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 10 items (coverage not guaranteed)"
+      "status": "Index available · 11 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -2953,7 +2997,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
