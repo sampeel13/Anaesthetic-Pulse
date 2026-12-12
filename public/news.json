@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-11T19:50:45.502167+00:00",
+  "updated": "2026-12-12T02:04:39.532885+00:00",
   "items": [
+    {
+      "id": "c06ee66be359f481e7a56439",
+      "title": "Australian study shows up to a third of overnight trainee doctor shifts results in impaired awareness for driving home",
+      "source": "Association of Anaesthetists",
+      "date": "2026-12-11T13:28:28+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPX3Z0azdWVTVGVlJpbDlPdlNjaS1WdFJMX1B5U2ZVb2Rwc3BUZk1iN09EOVBwcDc5UUZuTWgyNkJldXp3ZS1DNncyRjVqQjdBaGd6NmtrSS1kRHNiWENEVmZSOS15SFp3NVdMZGpQMjI0N2Y0bnN0bEVJS0gyZ0Y4a3BUNzdIUG9sZEY4TXFUaFpPdlhTdXlBMkZlMElkWlk2WnQtb0RQejIwSjJSNGxFR0ItZHBvTXpNa0ctVVl1WU1FdjVBVTM2NzNGMVI0ZlMzYTlwUTJYa1ZCUlA5UkhoSHc5bGxjaVRjeTBmdWwyMU1oX2pKd09UdHpHSGVMLWpMRE1XTmxBNXZHLVBHZS1Gd0VBVlpfNUVKZUJJV1ZPWldwWVRyRHpFWFBHTElDSGhsQVRjcHlDVUVieHdOWkZnR1h6WQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "069dfc18c0b3428a46ea7ba9",
       "title": "Applications Open: 2027 Thoracic Anaesthesia Fellowship, New Delhi, India",
@@ -13,12 +24,34 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "946c7c645ec90b6a1a9f2e6d",
+      "title": "Advancing Anaesthesia Education Worldwide: Education Committee Update",
+      "source": "WFSA",
+      "date": "2026-12-11T10:55:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2VpVHp5aVdHeEl3Unc2YXktZE14YklSQTdhLXNSQjhnSUVZYXJXbVp6RlhsUmRQWXVkTlFla3AtMlZUZVQxVk8xUURTZ0w3RDFyY1NoLWdWUDdTQU44cFQ5OFBLRjN1RmhiUUFqMlNoM1FXVnZvLVYwSG93UzhKWkx6bVpnbHdwV3hyelhjYkNTWFpfY2U1dVpWRDg?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "9e09ae44f8cef4eede07bbc9",
       "title": "Operating Room Air Filtration-Sterilization and Surgical Infections: The ORACLE Randomized Trial in 110,538 Surgeries.",
       "source": "Anesthesiology",
       "date": "2026-12-11T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42896234/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "68aa8ff0d6767db54a2f1d35",
+      "title": "Change Management in Group Mergers and the Importance of Analyzing Subgroups.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170440/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -77,6 +110,94 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "2975c56ec116c64383b9c906",
+      "title": "Quantifying the trifluoroacetic acid burden of a hospital group.",
+      "source": "Anaesthesia",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167224/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "c60d17bc08739b4f47261766",
+      "title": "The Video Classification of Intubation (VCI) score for videolaryngoscopy: accuracy and clinical utility remain uncertain. Response to Br J Anaesth 2026; 137: 307-8.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167177/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "6d130467b11b5473d0a9ab4b",
+      "title": "Resedation risk of remimazolam after flumazenil reversal in older adults: a population pharmacokinetic and clinical scenario simulation study.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167176/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "66f5f5ad2f47de23e4a7c3e8",
+      "title": "Sugammadex hypersensitivity: contrasting Belgian and Japanese experiences reveal two potential sensitisation pathways with divergence between host-guest neoepitope and side-chain sensitisation.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167175/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "2a687ea9f86c241b2cf278ee",
+      "title": "Optimising positive end-expiratory pressure in acute respiratory distress syndrome. Response to Br J Anaesth 2026; 137: 1314-5.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167174/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "e7df9056a60efd70ede8d895",
+      "title": "Sugammadex, neostigmine, and postoperative nausea and vomiting: a pre-planned secondary analysis of the SNaPP international randomised clinical trial.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167173/",
+      "summary": "Abstract excerpt: Background Consensus guidelines recommend using sugammadex instead of neostigmine for reversal of neuromuscular block to reduce the incidence of postoperative nausea and…",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "fedb7f921ace67dd2e25743e",
+      "title": "Medial elbow sparing after supraclavicular block: anatomy, timing, and a practical remedy.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167043/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "4e6adb1204deb23912d77782",
+      "title": "Incidence and severity of fatigue-induced impairment following overnight shifts in a cohort of anaesthesia trainees: implications for post-shift driving safety.",
+      "source": "Anaesthesia",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166461/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "9e2872d124643817656c0044",
@@ -1916,6 +2037,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "e8eed2200482cca79d33c866",
+      "title": "30 Years of Fellowships: Advancing Regional Anaesthesia in Nepal",
+      "source": "WFSA",
+      "date": "2026-11-03T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFpIMlY4Zm1CbEl4LUVZQ1JGSnRGSTRHeU14RXdEMjA5eS1URUhIdzhaQ2VmV2ZRemt2OGFNUWx5SU41M2tWN3I0WTNWaFhacHZhTUpLLUozcXlsMWZPSU9OODN5eW03Ujh2Wkt5YWtzeUxTOTZDQVBKalg1Wjgzbkljbl9YMXQ3RWptT2JuOG1JUQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "b67db9ba4a34e5636300f827",
       "title": "ANZCA training and assessment fees",
       "source": "ANZCA",
@@ -2953,51 +3085,51 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 26 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 15 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 11 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 22 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 0 items (coverage not guaranteed)"
     },
     {
       "name": "OAA",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Index available · 1 items (coverage not guaranteed)"
     },
     {
       "name": "APAGBI",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Index available · 6 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 15 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Index available · 5 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 35 items (coverage not guaranteed)"
     },
     {
       "name": "WFSA",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Index available · 28 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 99 records"
     }
   ]
 }
