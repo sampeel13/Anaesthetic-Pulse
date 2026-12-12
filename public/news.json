@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:02:56.248932+00:00",
+  "updated": "2026-12-12T13:46:01.909736+00:00",
   "items": [
     {
       "id": "c06ee66be359f481e7a56439",
@@ -717,6 +717,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "4dc9b1ae6aaaf36e7adab6a8",
+      "title": "- European Society of Anaesthesiology and Intensive Care (ESAIC)",
+      "source": "ESAIC",
+      "date": "2026-12-05T14:22:57+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfYXNmTnlkOWFfX0Y0RGJQTWF3UzE0TVVLem9jczVNRE9wb0tZeDUxOFdyMW55bFFLclBGUGkxVzk3QQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8d5e32ce41005d026af7ac38",
       "title": "Dreaming during anaesthesia: a scoping review. Reply Br J Anaesth Advance access published on Oct 30, 2026, doi: 10.1016/j.bja.2026.08.069.",
       "source": "British journal of anaesthesia",
@@ -726,6 +737,17 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "37d09af7370763b29c73552e",
+      "title": "Raising the bar through QI",
+      "source": "RCoA",
+      "date": "2026-12-04T21:19:38+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rRjA4Wm03bVg1b3BsODNsU251ZzFBQUJhcGdJZDhGcUJaYkdFU0hNcUxKVTFfNDh6NURhMFFkMG9fWG9WZXo2bGJrZ2ZWQ3ZicVF6M1dqWkhRSi0xSW9JcGNKdWFlVndKTDRMYWtUUHRDTFR1?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "2395ebb70dd76a520d6b6c39",
@@ -1064,6 +1086,17 @@
       "date": "2026-12-03T09:50:59+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFlUd0ZrVTF0MklzRHV5ZTRlRlJKWEszODVvVDVlbVJtT2NsbDZibFhObF9FZndoR2pqYUFBc2JpdF9QNWF4Nmw0MW12eC1VQ1k4RmNBeHpEcjNBcGFjNFg2MGJMZWZEUEhsUFBCT0lZOG5mZVF4QnhNVHdYX1NTNDI4dlJ0MEwxOGZKS3dpY3Z3YTlY?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "75c19150f712bd1264c2f67e",
+      "title": "PROMPT platform",
+      "source": "ANZCA",
+      "date": "2026-12-03T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUUxVHJBUjgteS1BV081d2V0bVpEZVMzTXZJY1M4YThyQkF2emFvVlJpUldvLXBoQUpvc3k1cmUyeFVNSVNNMFRxa2llZGk3T05MbVRlaFRQdE1RTmRxZU9sdDA2QXpzSm1aZjRnUm9NMjhGSzUyRHJRWVpUcjQ4VzJRdzRpZnFacml0UVduQnVJa3o1bmV0alZHYjEycW9WTlJ5V3dTcWxrQmhnY05KRVlfR1UwZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1894,6 +1927,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "ee0e7e21f9e293d0a2cc2ad6",
+      "title": "Dr Nikki Fry",
+      "source": "RCoA",
+      "date": "2026-11-12T02:54:40+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YQjdheXVvMlJxV3c1OFVxdzJlQzQtUWNDNTJNTFNVRjlTcWZyd0lZSGxRQ21HNHlPQTE3NTJaQ25pRlZnb3c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "feb6bf69ef21df7453b4971f",
       "title": "Preparing for surgery checklist",
       "source": "RCoA",
@@ -2021,6 +2065,17 @@
       "date": "2026-11-05T13:44:51+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HcTVkS1J5NmJmdld3TklxTGgxajAtTzNEendwQmF4alZNbXg4TU42dnptV01wdXFHTFpVajM0UmNTQ0psTVdMWl9CZUxWWnliQTRLMVR1aE1TZjg?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "85b9b0a048bae0457100cabe",
+      "title": "Guidance for transition to Curriculum for a CCT in Anaesthetics v1.5",
+      "source": "RCoA",
+      "date": "2026-11-05T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90Q3VYbUgwSGI4QTBvWl92a2Mzd0d6R2NmcWR6eDZKd2plbHFQTUhIOW1jX3lqNXFuMEoxbmZHZDN6OXlL?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3118,7 +3173,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 26 items (coverage not guaranteed)"
+      "status": "Index available · 27 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3126,7 +3181,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 11 items (coverage not guaranteed)"
+      "status": "Index available · 12 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -3146,7 +3201,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 15 items (coverage not guaranteed)"
+      "status": "Index available · 14 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -3158,7 +3213,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 28 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "Europe PMC research",
