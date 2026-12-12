@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-12T13:46:01.909736+00:00",
+  "updated": "2026-12-12T19:39:58.611111+00:00",
   "items": [
+    {
+      "id": "035eb6c21465e66bc9307798",
+      "title": "- World Federation of Societies of Anesthesiologists",
+      "source": "WFSA",
+      "date": "2026-12-12T16:18:03+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBsREx5TWVNMGxCcEV0TmVTTkhBYVV3Y1l0cUdtWDJrUWFzUmk2Nm00T0ZoTnl0dnZ6YlNWLXJTN0w4eVk?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "c06ee66be359f481e7a56439",
       "title": "Australian study shows up to a third of overnight trainee doctor shifts results in impaired awareness for driving home",
@@ -24,12 +35,23 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "573323e44ab720ebf433bf30",
+      "title": "Applications Open: 2027 Paediatric Anaesthesia and Regional Anaesthesia Fellowship, Mumbai, India",
+      "source": "WFSA",
+      "date": "2026-12-11T11:23:44+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONURtdFRYTzBSdWdKNXFoTkRXeTlUby1mMDVnU3BOTW1pZkFhUlhjRWN3WnpldGNhZlJEdlEyZkZGRktVSWgtSzBlNkc1Mnc4TnhjWEFpNS0zLTV5Sk5PNmZYdXIteGoyUXViVUtwa3pSdzdoS3F3QUVXNWVQM0QxS1dPZ2pJQ0NMS3BaUFp4WnBtaDZMaW1vVGdzUTR5UDNrdjRLb2xJcVNXYzU3SURxWlVEc3Zzb3JFY0NXMkZsMA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "946c7c645ec90b6a1a9f2e6d",
       "title": "Advancing Anaesthesia Education Worldwide: Education Committee Update",
       "source": "WFSA",
       "date": "2026-12-11T10:55:10+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2VpVHp5aVdHeEl3Unc2YXktZE14YklSQTdhLXNSQjhnSUVZYXJXbVp6RlhsUmRQWXVkTlFla3AtMlZUZVQxVk8xUURTZ0w3RDFyY1NoLWdWUDdTQU44cFQ5OFBLRjN1RmhiUUFqMlNoM1FXVnZvLVYwSG93UzhKWkx6bVpnbHdwV3hyelhjYkNTWFpfY2U1dVpWRDg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNxTW56VHV2Zk9qU2E2NTR6d2ZqUlhmVU5tcTV2WVhtUk9YTEZlVE5jTXNmcVRGNVJjUTZrUHNzVkI4bnprSklJcXlWQWVsVkpWX1l2UDhnSGMxNnQ2eTVDdElzUG04el9mXzNGMEIzT2o4LXFSWk80ZDNmdEM3d0dGTDE3M1J1NWRTQndwTTVRWHdHVXlqWA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -63,6 +85,94 @@
       "date": "2026-12-11T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170440/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "7982dec782e2ce8e88bd0dec",
+      "title": "Cognitive-frailty phenotyping and postoperative delirium risk in older surgical patients. Comment on Br J Anaesth 2026; 137: 1418-21.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173133/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "cd1e7ea2f29070501162bdba",
+      "title": "Continuous posterior extrathoracic fascial plane block versus continuous paravertebral block for pain management in patients with multiple rib fractures: treatment switching, implementation, and patient-centred outcomes. Comment on Br J Anaesth 2026; 136: 677-86.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173132/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "3f7683b959c0db2d1fb8cd6b",
+      "title": "Microglial activation disrupts hippocampal CA1 sharp-wave ripples via the CA3-CA1 neural circuit that contributes to postoperative memory consolidation deficits in aged mice: circuit impairment, altered brain-state architecture, or both? Comment on Br J Anaesth 2026; 137: 154-67.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173131/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "302227dbc31bd659bbdbc3fd",
+      "title": "Beyond pressure and flow: the potential role of EEG monitoring in perioperative haemodynamic management.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173130/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "a249e7222350204945c3449c",
+      "title": "Brachial plexus block techniques for upper limb surgery distal to the shoulder: a Bayesian network meta-analysis of randomised controlled trials.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173129/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "9cfa387533cac8d86cd55808",
+      "title": "Impact of pre-admission functional status on intensive care patient outcomes: from association to clinical utility. Comment on Br J Anaesth 2026; 137: 1404-17.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173128/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "41c1c305f0de9ae16f60e8ba",
+      "title": "The postponement and cancellations in elective care study: impact of emergency surgery. Comment on Br J Anaesth 2026; 136: 1925-34.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173127/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "21de220567917f71ad4939a6",
+      "title": "Peering beneath the waterline: using opportunistic imaging to detect subclinical hematoma formation following peripheral nerve blocks.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172885/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -228,6 +338,17 @@
       "date": "2026-12-09T06:43:43+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzJZbDhtakpQei1YTFF2UHhhR3Z1ZzJkUmhUbWhTcGUzcmxvN204M3c3djZyeG0wc3dYNXJLOVlCcFhaa2hxZDJTNmZxWFYxalRWY1JLU1hUNU40bzhpVTZ1dDhncXN6Yy1HZ3REbHRna2d3NDRBRlRpQlhFRGlsNEtuZm9UaGpEbzVQcE5uMEF2Z0lTSHZfMTVKSktuc3c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "07cb95ef2bc9aa3d5b9f63ea",
+      "title": "23 days left to complete 2026 CPD",
+      "source": "ANZCA",
+      "date": "2026-12-09T04:13:28+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdlA3Y25ZMThkOE55di1RMGdqT1J3dG9LUzViMEkwQUpXMkZ2M0U4YmZ2a2MtUXB0MkJCLUdoT0VMS0NqYUN3ODVWb25VUXhzTmpiMVkyYXFxRFBVS0U0NGFTZXNpNUxtQXdHZnZkUDFzYVRSUDdfVXVOeFQtMnIwUjkwNm1uMHhW?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1058,17 +1179,6 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "fe0529e0017cdbb1d18e6cc7",
-      "title": "Kaye Anaesthesia Museum",
-      "source": "ANZCA",
-      "date": "2026-12-03T21:48:59+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "c91123cd80417bb3b9328d78",
       "title": "Shaping WFSA’s Next Strategy",
       "source": "WFSA",
@@ -1086,6 +1196,17 @@
       "date": "2026-12-03T09:50:59+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFlUd0ZrVTF0MklzRHV5ZTRlRlJKWEszODVvVDVlbVJtT2NsbDZibFhObF9FZndoR2pqYUFBc2JpdF9QNWF4Nmw0MW12eC1VQ1k4RmNBeHpEcjNBcGFjNFg2MGJMZWZEUEhsUFBCT0lZOG5mZVF4QnhNVHdYX1NTNDI4dlJ0MEwxOGZKS3dpY3Z3YTlY?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "fe0529e0017cdbb1d18e6cc7",
+      "title": "Kaye Anaesthesia Museum",
+      "source": "ANZCA",
+      "date": "2026-12-03T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1652,17 +1773,6 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "dd6f465f6810e92c01cf36d8",
-      "title": "NEWSLETTER",
-      "source": "APSF",
-      "date": "2026-11-23T23:19:11+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhkaXRhQWQzRDNDYWl6Z01BbnFUYUF6eUhLdUFKNldLeXJhVFFaQ01rS1U5anZtV0tjY3hIT1FBazgtaXFwakxuWlBGLTZKYlNKT3EzNXJfUDZmaS0xeUNPbEZ4azk1Sld0U21LYWNVQ3UzOUtmeVhQdjVRbU9vN21naEZlZzd5MGJSMF9tOWJXb1lBTjl4ZkhBdWhxcDVBNkdhdnJ3?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "2531f26ff2603c44454c6e66",
       "title": "Trainees Committee",
       "source": "ESAIC",
@@ -1817,6 +1927,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "dd6f465f6810e92c01cf36d8",
+      "title": "NEWSLETTER",
+      "source": "APSF",
+      "date": "2026-11-17T22:59:36+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW1Oa0F6a29JbUlnX0x5WE16NVJzZThrWWRMTzdBaVpJcTMwSU5IWGxUVkxleFRpNW9SeFRaZUhtak9POEszXzVQUXJBc0tPTllsazlDYUJLQWN6d1NSenFjN0VmblhGUmZPV3VTWl90YnJHRVVOQlZGMnpGeW5KTVk0U2ZpRmJvSnk2V1hGZ0IxRW42T252U3BwT3RzX3FKQzhiMnQxMWtlTnc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "15fab4a9b5ea6e0882f17859",
       "title": "Complications Associated with the Use of Supraglottic Airway Devices – ATOTW583",
       "source": "WFSA",
@@ -1856,6 +1977,17 @@
       "date": "2026-11-16T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcmJWQWFaN1RXS19hYkhOOXBsenJ2V1lGcWRHVUp2SERtSjJuRHg0UTBUektBY2hWWjcyUlQySWEzMGZBX3poYzVqV3pic3pfM1hkLXlkZDlBMUo5WnpXZmxKTDVxTkRDcUNFcHcweGJLLUxqemJHN1VGVHVMWVVKYlZ3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "ea285cd2151b0732d97c3061",
+      "title": "Safety and quality monthly update - November",
+      "source": "ANZCA",
+      "date": "2026-11-16T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHFqY3NOcGJEV1Z1ZlFyTVhOMGxUQ25kSHRBSDVyUkFmY2lwbE9VMXJmdjdQakdXT0ctYTB0M0xhX09pcFFVZl9OUGJiOUhMUy1ZUnpZaWFReHo4dEhuS0FhN3NSTEJfRTRDdkYzT3lBZjY1MTY1N3VtNGxhbXgtUjVEaDlkMHlmdkE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2043,6 +2175,17 @@
       "date": "2026-11-06T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QeG5JMVFZS0pic2F5Tm9RQ3RaNlN0akFWd1NqMnFORDBHSGd5b2VBZzFmNGs2SDVFemgyTklJQnZyOXhOQkdkalNrRkpPTWRGM0drUXBXY0JBVnVZbGtHdkRMeUFJcmt4YmFUR2R1NGxUWUhtOEpDU3Bn?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "9d8a97b988c98534409b3163",
+      "title": "Anaesthesia reversal agents: investigating a presynaptic target mechanism",
+      "source": "ANZCA",
+      "date": "2026-11-06T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdVRIUjZvV3hhRGFuc3ZaamlPUGFESFJFQlp6SHNyVlctUVNYV0ZmcDkwdFhUVUVxSG1aVWc0M185WWNSSGZZaXlxcXdYVFlVeWRzNnpuVmtMLTlDYTZ5c1hOY3hUcVhVSVNjanEteXpKMUpDX1FjOXhwZ3RZWnVCRkhSU0xCcFE0Nm91aEFXelF1UFFGTHFTYkliZllyWkdxVi1VYzdoWTVBUVpmenQ0M3VJdGR4MFEtVC04ejlwdnNmZWRUN08wWGM2NnRVTG9Td2tOWjY2aVBqNHYt?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2774,6 +2917,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "43be7e1e454b776401cf3292",
+      "title": "Meet the SAS Committee: Dr Helena Smith",
+      "source": "RCoA",
+      "date": "2026-10-06T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMV1J3cmxlaTgxWWZsN3oxWEhUanJhd1BzeTRrVDFjVk9YdDZ6Z1BWWjRYT1p2VDlDM19lam9lTHhhczFYMHM0U2toNFpySmN6X1ZUZF8zN2ZpdDByZUNiUEdEbmZNRW1OSXc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "d854169a7fa8233ea9a1db6b",
       "title": "Algeria",
       "source": "WFSA",
@@ -3173,7 +3327,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 27 items (coverage not guaranteed)"
+      "status": "Index available · 25 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3185,7 +3339,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 22 items (coverage not guaranteed)"
+      "status": "Index available · 21 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -3213,11 +3367,11 @@
     },
     {
       "name": "WFSA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 29 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 99 records"
     }
   ]
 }
