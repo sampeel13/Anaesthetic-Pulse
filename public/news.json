@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T02:04:39.532885+00:00",
+  "updated": "2026-12-12T08:02:56.248932+00:00",
   "items": [
     {
       "id": "c06ee66be359f481e7a56439",
@@ -30,6 +30,17 @@
       "date": "2026-12-11T10:55:10+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2VpVHp5aVdHeEl3Unc2YXktZE14YklSQTdhLXNSQjhnSUVZYXJXbVp6RlhsUmRQWXVkTlFla3AtMlZUZVQxVk8xUURTZ0w3RDFyY1NoLWdWUDdTQU44cFQ5OFBLRjN1RmhiUUFqMlNoM1FXVnZvLVYwSG93UzhKWkx6bVpnbHdwV3hyelhjYkNTWFpfY2U1dVpWRDg?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "a825e9ba675904e520b524b4",
+      "title": "Annual College Tutors' Meeting 2027",
+      "source": "RCoA",
+      "date": "2026-12-11T09:14:38+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NQWE2S1pmVTBZZ2RuaDB5aFpyYXZrVjFQeXU3SDhFMHU4MmZ5UmF2TVJLZHQ1RDRmUF92aVIzUTlfYjlJazFIS3FXVzBoUk1kMEx1aVhmLWVRQkVxYXl1YVVwWm5kT1BTMFZXV1BjVnl4UQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -560,17 +571,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX09JQjQwTWxVYmljV0ZuUjZXS1NLZTdCRzVKb251TlBDVjZZSEFOSEZpdV8zRy1mXzJUWFgtazFRQm1KQS1KeDdvWHRoUUJXRVdDOGlwN0VQMDlraGs4MzFSTFkyUEFWSkpqTWl4UUloTjhwQ0I1Sndic3JvZ1ZXOGtYc0k?oc=5",
       "summary": "",
       "category": "Safety",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "dd6f465f6810e92c01cf36d8",
-      "title": "NEWSLETTER",
-      "source": "APSF",
-      "date": "2026-12-07T18:50:52+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkhxUHVlOGd4blA0a1hvODh6UHlkby1INTRfNms0ekFQcDd1WTdaQ0ZuSzUyRUx2MUtYU0tNVXZubUl5MlpOOHdRbkpxTDdxUnNxWWE5R2ExZzJZRkVGME1QOUxSSWl2dHE2dzdEUDRyWkQ3ZGFmRlVMRVFnZjI0UGNpc3pfV08wckk0VC1XMm9VVWM?oc=5",
-      "summary": "",
-      "category": "News",
       "linkLabel": "Open indexed source"
     },
     {
@@ -1619,6 +1619,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "dd6f465f6810e92c01cf36d8",
+      "title": "NEWSLETTER",
+      "source": "APSF",
+      "date": "2026-11-23T23:19:11+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhkaXRhQWQzRDNDYWl6Z01BbnFUYUF6eUhLdUFKNldLeXJhVFFaQ01rS1U5anZtV0tjY3hIT1FBazgtaXFwakxuWlBGLTZKYlNKT3EzNXJfUDZmaS0xeUNPbEZ4azk1Sld0U21LYWNVQ3UzOUtmeVhQdjVRbU9vN21naEZlZzd5MGJSMF9tOWJXb1lBTjl4ZkhBdWhxcDVBNkdhdnJ3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "2531f26ff2603c44454c6e66",
       "title": "Trainees Committee",
       "source": "ESAIC",
@@ -2120,6 +2131,17 @@
       "date": "2026-10-30T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTElFWExOTU5wRjhLck9WOGpqMXdxaF9Famktajdab3l6WHA2RHpoWXNxWVVkX0NQeUhWZXRBRDZnbV8wYkZGUEtJT1BXMU5pVFpjZTdRWmloRUlaTmRsd1BPSDR1bUhHb09ET29OVG9KcGZOZEttaTM3eGQ5ZVIwY3Uxcw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "3c2275c8b20bcc69dc7284cb",
+      "title": "End of Life Care / DNA CPR",
+      "source": "RCoA",
+      "date": "2026-10-30T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KdDg3VFgzbTRwYnI1NWJ0dHNUNXhsQzRld1hTODFJSU5YR09WbXUxbVlsOW91M2ZMZGFKWlFtZHpvTXlOWHV0TldBTGZJa0xDTkdTX3VfLVczUzhrLXpKMXhLRV9tMzRzeWVIZnJBM3p2TG96c1FKRzZWdVM?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3071,6 +3093,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "61d4ee18800d76909670c27a",
+      "title": "Nominations open for RCoA Council vacancies",
+      "source": "RCoA",
+      "date": "2026-09-15T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nTkhPeUNNdWh6Wnl4UGhVRXBIYmNsLXJXU3UxZGFfX3UySkhkZWlobWZFMDRMYzRubGRiQWE1T0RuazZoVGItQ2VNOFlVZHA5R01XUklpUUkxWTFyWnBqOEc1bG8zWDN3SGNDT09VVFNrWUVPbFE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "b9ec5f85520d69230581b657",
       "title": "ASA and Pacira BioSciences Strengthen Strategic Collaboration Focused on Education, Quality Improvement and Patient Outcomes",
       "source": "ASA",
@@ -3129,7 +3162,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 99 records"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
