@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:09:24.037719+00:00",
+  "updated": "2026-12-13T08:26:48.113682+00:00",
   "items": [
     {
       "id": "035eb6c21465e66bc9307798",
@@ -1179,6 +1179,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "fe0529e0017cdbb1d18e6cc7",
+      "title": "Kaye Anaesthesia Museum",
+      "source": "ANZCA",
+      "date": "2026-12-03T21:48:59+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c91123cd80417bb3b9328d78",
       "title": "Shaping WFSA’s Next Strategy",
       "source": "WFSA",
@@ -1196,17 +1207,6 @@
       "date": "2026-12-03T09:50:59+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFlUd0ZrVTF0MklzRHV5ZTRlRlJKWEszODVvVDVlbVJtT2NsbDZibFhObF9FZndoR2pqYUFBc2JpdF9QNWF4Nmw0MW12eC1VQ1k4RmNBeHpEcjNBcGFjNFg2MGJMZWZEUEhsUFBCT0lZOG5mZVF4QnhNVHdYX1NTNDI4dlJ0MEwxOGZKS3dpY3Z3YTlY?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "fe0529e0017cdbb1d18e6cc7",
-      "title": "Kaye Anaesthesia Museum",
-      "source": "ANZCA",
-      "date": "2026-12-03T08:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1443,23 +1443,23 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "c00020619974bf27f1a640e2",
-      "title": "Preoxygenation in Anaesthesia: Physiological Principles, Contemporary Strategies, and Recent Innovations",
-      "source": "WFSA",
-      "date": "2026-12-01T16:59:55+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnpTTE5xR21uX0JCdFRqVjQ2bDBWZXBBZzRPc1I4Ymg0cUNieE1SUmFqZGZkYUlDeUltbDRpTk1OOWV6Z1VzNmowOFJIXzBSbkxpZFA2YUhYNU9YNlM3RnpXYWtWUHNQZDhMaWRuWWh6NWIwWWpvRm8zXzdDaDgwcGdNc2kzREtwcUI3clpiYlBQcEptYnhad1BnSG1ESnFuM1BIV0hjM0F5TVlIRDZUVkdQZjEwb1VVOERQOFh6OXE5Qjk2LUZGN2NWRW1IY2tnZEVr?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "aced7c839f9c7a91424f2397",
       "title": "New pension changes for members in Ireland",
       "source": "Association of Anaesthetists",
       "date": "2026-12-01T13:24:22+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOGpaRGc5WGNWSno4a2RXc0xycjhUWGdmdkZBWGQwRm5oTFhBZmJqdzhyc196b3JSeUhGU1NCXzh0ZTg1NG1iUzFrc1RDX3M3ekpkSjNHbFFJZnNQanhyM3g1dUlhbGtWMWJzSkV2R09sME9KMS1heFZ6WU1udkJnSUtjd1pPVmZOWmZkRVIyLW9ndnhqRmc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "c00020619974bf27f1a640e2",
+      "title": "Preoxygenation in Anaesthesia: Physiological Principles, Contemporary Strategies, and Recent Innovations",
+      "source": "WFSA",
+      "date": "2026-12-01T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnpTTE5xR21uX0JCdFRqVjQ2bDBWZXBBZzRPc1I4Ymg0cUNieE1SUmFqZGZkYUlDeUltbDRpTk1OOWV6Z1VzNmowOFJIXzBSbkxpZFA2YUhYNU9YNlM3RnpXYWtWUHNQZDhMaWRuWWh6NWIwWWpvRm8zXzdDaDgwcGdNc2kzREtwcUI3clpiYlBQcEptYnhad1BnSG1ESnFuM1BIV0hjM0F5TVlIRDZUVkdQZjEwb1VVOERQOFh6OXE5Qjk2LUZGN2NWRW1IY2tnZEVr?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1784,6 +1784,28 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "c7314aba4adb2a5799c1c126",
+      "title": "PATRN Swift Surveys 2027",
+      "source": "APAGBI",
+      "date": "2026-11-24T15:12:15+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORzJWdWdtNE5fbXphaXBiS0RrUWI0NkdwYkM2cHJIWmtJek81UGVCd2QtRnNhSzdtRXdxLXpSa19fSE52VmU2LXIzd1EyczNnNlhCalQ5bjRLZndkZ1hJdFhDYTQ4dV9LRWxFZDVjWVJybWQxQUxjaTVOakxvb1EtRg?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "dd6f465f6810e92c01cf36d8",
+      "title": "NEWSLETTER",
+      "source": "APSF",
+      "date": "2026-11-23T23:19:11+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhkaXRhQWQzRDNDYWl6Z01BbnFUYUF6eUhLdUFKNldLeXJhVFFaQ01rS1U5anZtV0tjY3hIT1FBazgtaXFwakxuWlBGLTZKYlNKT3EzNXJfUDZmaS0xeUNPbEZ4azk1Sld0U21LYWNVQ3UzOUtmeVhQdjVRbU9vN21naEZlZzd5MGJSMF9tOWJXb1lBTjl4ZkhBdWhxcDVBNkdhdnJ3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "2531f26ff2603c44454c6e66",
       "title": "Trainees Committee",
       "source": "ESAIC",
@@ -1933,17 +1955,6 @@
       "date": "2026-11-18T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMm00UlozS3BmUUVQZlJpd0JpaWJzZURmM2FvQ1AtZ0hNZHFNQUQtc0c4dXp5Qjh0dWZxakdqaTgxNHFWVGl4YzBoVWxycWkwOHQ0QzNhVzZFRDFDUDVxemUzRFFuNHlsT3Z0Rkc5LTNVVjRQM3E0Tmd2WlYtSHpVNmVQVDg5RGRZdzZYRlFfaFNHOTNfdG84MjFIRGhaZzFCbTVsQVpyNDNabmFVMkFmT19yLVk3LTJzcVNnNFBtMzh3NFNzN3ZNSHBaTTlnWVNyWmwzMkV1cDlHM09mYnlBODZUNWRzRGc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "dd6f465f6810e92c01cf36d8",
-      "title": "NEWSLETTER",
-      "source": "APSF",
-      "date": "2026-11-17T22:59:36+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW1Oa0F6a29JbUlnX0x5WE16NVJzZThrWWRMTzdBaVpJcTMwSU5IWGxUVkxleFRpNW9SeFRaZUhtak9POEszXzVQUXJBc0tPTllsazlDYUJLQWN6d1NSenFjN0VmblhGUmZPV3VTWl90YnJHRVVOQlZGMnpGeW5KTVk0U2ZpRmJvSnk2V1hGZ0IxRW42T252U3BwT3RzX3FKQzhiMnQxMWtlTnc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3322,23 +3333,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "b9ec5f85520d69230581b657",
-      "title": "ASA and Pacira BioSciences Strengthen Strategic Collaboration Focused on Education, Quality Improvement and Patient Outcomes",
-      "source": "ASA",
-      "date": "2026-09-14T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPODFYOWhrWUsxQjdlUm9yWi1pQ2R0cVdTVk93VzlETEx0Wk52Q3VBQXdZaFpZQVotejNKMEI4Wm5jdGpFT3pqZGpVTmd3ZmpCdG1mMW9vS3RZekpHeFVFUEhUMDhSZlNGSDBQMUlDMlBCNy1iMFlaOVVPTEZsOWNUM3NIVllKcmdjbUJXWVdCQ2ZiczlwOUc4aE5BOWpkc1pjNDdCOWlDc2FhcWhwWTduUS1pVTJ1bi0yZ2VjUXo1RnNkelNSRXp2b05MS0VISGtrWmtvRm5BcngxeFh1dkkydnhxZXpZaVprbWVic3BzVGRWLXpHUnhrUWQxTENTcVFvenlHUmpOd1R1Xzd3SmRQMGwtWFc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 25 items (coverage not guaranteed)"
+      "status": "Index available · 26 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3350,11 +3350,11 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 21 items (coverage not guaranteed)"
+      "status": "Index available · 20 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
-      "status": "Index available · 0 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "OAA",
@@ -3362,7 +3362,7 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 6 items (coverage not guaranteed)"
+      "status": "Index available · 7 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
@@ -3370,7 +3370,7 @@
     },
     {
       "name": "APSF",
-      "status": "Index available · 5 items (coverage not guaranteed)"
+      "status": "Index available · 4 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
@@ -3382,7 +3382,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 99 records"
     }
   ]
 }
