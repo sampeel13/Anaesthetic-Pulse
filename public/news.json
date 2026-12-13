@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:52:05.052756+00:00",
+  "updated": "2026-12-13T19:39:44.785511+00:00",
   "items": [
     {
       "id": "035eb6c21465e66bc9307798",
@@ -3349,7 +3349,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 25 items (coverage not guaranteed)"
+      "status": "Index available · 24 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3381,7 +3381,7 @@
     },
     {
       "name": "APSF",
-      "status": "Index available · 4 items (coverage not guaranteed)"
+      "status": "Index available · 5 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
@@ -3389,7 +3389,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 30 items (coverage not guaranteed)"
+      "status": "Index available · 29 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
