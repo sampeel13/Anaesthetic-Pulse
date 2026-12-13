@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:39:58.611111+00:00",
+  "updated": "2026-12-13T02:09:24.037719+00:00",
   "items": [
     {
       "id": "035eb6c21465e66bc9307798",
@@ -1685,6 +1685,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "0012bee834ef2bd144853b05",
+      "title": "Perioperative care for an ageing population - ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-11-28T14:52:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcEZMRGhGQVNWOXQycFZSeHZMZ09VMDBXa0haazJSd3FMRkxuNkVmNDkwWGhWSHBCXzRaRGV2Y2paZ2VnSlNIYXpVN05nR1dpaFprWUxWR1doMHcwTFAzbmtEOF9qaUZ0bDJ1d1Y0NUZla3pNZVlRLTFRMHpYM3h6eWthdUVCZHlmSGZnRWFRa3dyeTBzWGoyeGFpbkNUT1FlY2gzdF9EMng5cWdWWEo5cVZVek04VDVEZUtSeFZLSHFMdXhTVEtodjdjbS1taVAwdXp4YmpuRUl6Zw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c089788c34151c2bf5f5784e",
       "title": "Effects of fentanyl on diaphragm muscle force in patients undergoing knee arthroplasty: quantifying regression to the mean in diaphragm shear wave elastography. Comment on Br J Anaesth 2026; 137: 858-67.",
       "source": "British journal of anaesthesia",
@@ -3335,7 +3346,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 12 items (coverage not guaranteed)"
+      "status": "Index available · 13 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -3367,11 +3378,11 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 29 items (coverage not guaranteed)"
+      "status": "Index available · 30 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 99 records"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
