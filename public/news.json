@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:26:48.113682+00:00",
+  "updated": "2026-12-13T13:52:05.052756+00:00",
   "items": [
     {
       "id": "035eb6c21465e66bc9307798",
@@ -1179,17 +1179,6 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "fe0529e0017cdbb1d18e6cc7",
-      "title": "Kaye Anaesthesia Museum",
-      "source": "ANZCA",
-      "date": "2026-12-03T21:48:59+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "c91123cd80417bb3b9328d78",
       "title": "Shaping WFSA’s Next Strategy",
       "source": "WFSA",
@@ -1207,6 +1196,17 @@
       "date": "2026-12-03T09:50:59+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFlUd0ZrVTF0MklzRHV5ZTRlRlJKWEszODVvVDVlbVJtT2NsbDZibFhObF9FZndoR2pqYUFBc2JpdF9QNWF4Nmw0MW12eC1VQ1k4RmNBeHpEcjNBcGFjNFg2MGJMZWZEUEhsUFBCT0lZOG5mZVF4QnhNVHdYX1NTNDI4dlJ0MEwxOGZKS3dpY3Z3YTlY?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "fe0529e0017cdbb1d18e6cc7",
+      "title": "Kaye Anaesthesia Museum",
+      "source": "ANZCA",
+      "date": "2026-12-03T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1900,6 +1900,17 @@
       "date": "2026-11-19T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNNklKU3ZWY0VjSldsdVBvbmFfZmZyek9lVEJXaGhGMGh1Nm4wb2haRmpnUXBqMV9Oeko0cGhCRVEzYi1CX1ZWNldtdk05RFpjRkxVZF85YUI5TGx6TE9mZFoxLXZSdG1tWlc0cmdudVdqVXE1cGJ3ZkZaTkp2Sjh1WWtzTWVZN3ZFeFJVQS1lZVVFQUkyOHo3b19BYmhkLW1mLUNjcjhVelp0TUp2cFRwZ242dGdqOUdubUJlSGRDRU41dHd0Y2V4WXFSMWlmOUFZeHFJNTFVOTk3TEJOUHgtVUxVQTVOdnNEanpUYlNXaVNMV3J5YWRQSGRzUjExVW91SGt3WW5PeXN4THBqbENwalN5YW5IREZVZjdlLWZ3N2NkeGdDRUl4Y3g5ZW14NVlRU1ZBSEF3bnRTdGR1UW5wVTRXUVRfbjZLRDF3QW8xQlhnOTRaNjBJUmdVM1lfaDlpZHlHNWdpbmJndHpzREdSNXQtc0JBRTUtc0N1aVhPVDJQcG0xT3c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "356cd6791e1e530b25454698",
+      "title": "Anesthesiologists Urge CMS to Preserve Critical Safety Standard for Medicare Patients",
+      "source": "ASA",
+      "date": "2026-11-19T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmZfZGh6N08yUnk3eDloN0NZSWZLTzljMHB4ZFNoVElfaUVXbzMwVGdaamU0QmdEVGRvV1V4TWhhZ1lRajJUd043MHpvbENkQzU2bmJ5dUVVNEpqeHJGME9UY1lqaHBnMjQtbHhSTUEydF81SlFtZDBZSU9RVk5NTlJVdTFkbWRGVEhhVjZtaWFOR2FOTGpGWlFxM1J5WVNRZ1hKbXd5WGV3eW84VVNsR2lxUnI2QTRDUHdmenFWMDNYUjZ5eXJaeTZwb2tkRldFSWtEN19GMUYzU0l5Y3JLTERR?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3338,7 +3349,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 26 items (coverage not guaranteed)"
+      "status": "Index available · 25 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3350,11 +3361,11 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 20 items (coverage not guaranteed)"
+      "status": "Index available · 21 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 0 items (coverage not guaranteed)"
     },
     {
       "name": "OAA",
@@ -3382,7 +3393,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 99 records"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
