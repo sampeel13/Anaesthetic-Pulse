@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:39:44.785511+00:00",
+  "updated": "2026-12-14T02:11:18.562971+00:00",
   "items": [
     {
       "id": "035eb6c21465e66bc9307798",
@@ -51,7 +51,7 @@
       "source": "WFSA",
       "date": "2026-12-11T10:55:10+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNxTW56VHV2Zk9qU2E2NTR6d2ZqUlhmVU5tcTV2WVhtUk9YTEZlVE5jTXNmcVRGNVJjUTZrUHNzVkI4bnprSklJcXlWQWVsVkpWX1l2UDhnSGMxNnQ2eTVDdElzUG04el9mXzNGMEIzT2o4LXFSWk80ZDNmdEM3d0dGTDE3M1J1NWRTQndwTTVRWHdHVXlqWA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2VpVHp5aVdHeEl3Unc2YXktZE14YklSQTdhLXNSQjhnSUVZYXJXbVp6RlhsUmRQWXVkTlFla3AtMlZUZVQxVk8xUURTZ0w3RDFyY1NoLWdWUDdTQU44cFQ5OFBLRjN1RmhiUUFqMlNoM1FXVnZvLVYwSG93UzhKWkx6bVpnbHdwV3hyelhjYkNTWFpfY2U1dVpWRDg?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1885,6 +1885,17 @@
     {
       "id": "2f67da898463d8bbab59ffb2",
       "title": "PATRN - Submitting a Swift Survey 2027 - in progress TRIAL",
+      "source": "APAGBI",
+      "date": "2026-11-19T15:26:58+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBubmVpM3JZS3MwdFZTRDlGcmpSajZGRVc3NzZlTVp6Y1pmaDVQX2dQMUhhVm9OaHVDSmFJeURPQzZxakUwX2hsa1RqXzI5S3E1QUxkb0ZLa3ZrSHlRRzliRElYbGxjUVRUdWIwc1pQTElkeUNWb3Mw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "7104d0fc9087436ba3e94e3d",
+      "title": "patrn-submitting-a-swift-survey",
       "source": "APAGBI",
       "date": "2026-11-19T15:26:58+00:00",
       "dateLabel": "Search index date",
