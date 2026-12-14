@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-14T14:20:14.891902+00:00",
+  "updated": "2026-12-14T19:47:47.981168+00:00",
   "items": [
+    {
+      "id": "da94f7be0470b32187f98c0a",
+      "title": "CPOC endorses new NHS England DrEaMing Implementation Toolkit",
+      "source": "CPOC",
+      "date": "2026-12-14T14:06:33+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN1RDRGlQQmRBY0NaZG9MUDFuMGxkRkl3VDEyWkU2MGFVZHdQaFhUT3BsZno1ZkFpX2JYQ0dOZWlncWZ3Y2JxenF4Z0tHWHBKZEdCUTFYYmNGdG5xUWxIN29yWC00bUJScS1WcFpaV3gzTC1rXzFDZV9NOWpQZEU2SGgyTUFGTnlFTmt3T3NuTnMwV2NLLU5QQ1FYWl9Kand2QzM5UGFZLVl5ejA3SEVMRWkyN0RnWGdp?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "6306dae209ff7dcb44b150b9",
       "title": "Thank you to our 2026 POM contributors",
@@ -11,6 +22,28 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "93a5ff0d3ceaed72eb774362",
+      "title": "Five-minute survey - Australia’s first perioperative medicines resource",
+      "source": "ANZCA",
+      "date": "2026-12-14T04:46:52+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZEcyYngwY0xBQ0hkaWpSOXE4OV94VFpxNldqbm4wNUVQMEUwZXNhcWVMTUZTbWJxdmpFZjVrWXRrVlN6Wmg5YUZocWs0MmNHdDdrT1JXaHBwVUFKMWlUNmJTVGF2cTRzd3QxNmNENTJIZlk1TWJocnlmclJlVlliWFhYN3VYQkhFVjdPSkFoTDdTMXdrTk1NQzA5Z01zeXNaSk1fYlIyNVpZdGx4MjhUdnZTS1BZZUdKUzE4eVVMWjZmZ1k?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "4d7bf85f43cce78263986df9",
+      "title": "Individualized Mean Arterial Pressure during Cardiac Surgery: The OPTIPAM Randomized Clinical Trial.",
+      "source": "Anesthesiology",
+      "date": "2026-12-14T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42993977/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "035eb6c21465e66bc9307798",
@@ -1721,9 +1754,9 @@
       "id": "0012bee834ef2bd144853b05",
       "title": "Perioperative care for an ageing population - ESAIC Academy",
       "source": "ESAIC",
-      "date": "2026-11-28T14:52:10+00:00",
+      "date": "2026-11-28T14:23:14+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcEZMRGhGQVNWOXQycFZSeHZMZ09VMDBXa0haazJSd3FMRkxuNkVmNDkwWGhWSHBCXzRaRGV2Y2paZ2VnSlNIYXpVN05nR1dpaFprWUxWR1doMHcwTFAzbmtEOF9qaUZ0bDJ1d1Y0NUZla3pNZVlRLTFRMHpYM3h6eWthdUVCZHlmSGZnRWFRa3dyeTBzWGoyeGFpbkNUT1FlY2gzdF9EMng5cWdWWEo5cVZVek04VDVEZUtSeFZLSHFMdXhTVEtodjdjbS1taVAwdXp4YmpuRUl6Zw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNb3pqb1NtVXo2YS1DWkhiTUtvRlkydGlQbVc5YjU5d19xbGpEa2lEWDN4NnA1NVdENzZsQ1Z3bVAwcm9ZcmtyZHVUT051UVBVQmxyeXFfbkpRZlNheThFek1rUFFucHFXR1VQaWk2eWFnTmlPSW8yYzV1S2JJdlpBWUFnQVBCM0tsQy04YXg0Q0JsTThNanNSRHdUVXlsVENHZWZfaVR5Yjh2RjZZaTQtTks0eWhVZnZVMmdlZ2xjbFpUZkhDcllwN2FkT2RyQnpCS2FFQ1lZU3plZDBTaFFrWjZHRGFuN0JNeDJpbDMzWXdDc2IxTXFrYWtWQlRfUlppanFwbTdoeUU5UWZVYWJRMFJwVmY1V3JwZTloWkRCS0FyX3dqR3Z3?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3476,7 +3509,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 14 items (coverage not guaranteed)"
+      "status": "Index available · 15 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -3492,7 +3525,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 99 records"
     }
   ]
 }
