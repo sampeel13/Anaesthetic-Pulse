@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:57:27.129180+00:00",
+  "updated": "2026-12-14T14:20:14.891902+00:00",
   "items": [
     {
       "id": "6306dae209ff7dcb44b150b9",
@@ -211,6 +211,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "0e05f29d048885e35246ffdc",
+      "title": "Applications Open: 2027 Pain Management Fellowship, Hyderabad, India",
+      "source": "WFSA",
+      "date": "2026-12-10T12:40:54+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTdEN1pjMEVpd0tjNV9VZVdmeVBhbE50OGhPS0VLY29XRmtzYmlHN0pqeGs0MGlVd2tTRHBZck53SkkwaVZzT21FOElBbHotNHFRNW5NSHRCSlJPeXZlX1E0VFRaR1Q0dkcxSDB3WVF3Q0E1VFdDSFh6cWs3eURUV3dYTkMzTk5FR0lWMjBqS0xfMWRQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "62a03cfbfdc37326a0a98aa7",
       "title": "Applications Open: 2027 Paediatric Anaesthesia Fellowship, Belgrade, Serbia",
       "source": "WFSA",
@@ -228,6 +239,17 @@
       "date": "2026-12-10T09:26:45+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WWTVoR09UZ2tjQUcxdWhqalpjanpQdVJZWXFGdHdLQl93S1hXaFg4d2E5Y1FkOXllVjNMd3k3LS1ETXFTc1J0cFltcERSMkUxX1JfZ2hBc3h1NEZDS0YxaA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "0408bec1208f38d9c0b5b19e",
+      "title": "Unconscious bias: Resources",
+      "source": "ANZCA",
+      "date": "2026-12-10T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFM01Gb2dvYUZIb3lpX1VYTFZFaEJ6QlZGT3d1bnU2cmowQTdyVDZSdm5XVmY0OVdJWnhzcW9EQUZqajBiMmFLSDJFUQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2510,6 +2532,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "0bb5b87ea9200d1de8b7a7ca",
+      "title": "RCoA welcomes the release of additional specialty training posts",
+      "source": "RCoA",
+      "date": "2026-10-23T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzdSbF81WU81Z1dhMmhiWjkxMGFwQ1k2ZkdRMkYtOFMzdVVEQ2loUldVSVF6LVBKTjRNY0otMWRsOWE2elJKdEdrUUhwTHpqQ1V1UFVmdEJhNW9WdjBIUWU0V0IxT3c5ZUVBaGVnZXdENDRhb09vSFhnMU8zWVlHS0FmVVp1cDMtd09vTUtR?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "832b90370d0f95904950c521",
       "title": "Webinar: PBM Awareness Week: SABM-WFSA Joint Webinar",
       "source": "WFSA",
@@ -2972,6 +3005,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "920fa03ed61274dc11b77439",
+      "title": "Anaesthesia gap assessment for the Dual Training Recognition Process",
+      "source": "ANZCA",
+      "date": "2026-10-07T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPa2FOclhHY2o0amRpNjVEcGVGTG9GWmpOQUFmWWtBaVlWcG1uS3RBUzVoZE1uOWJsZlk4aUZNa2dGOGNvYktQNy1LTlVfMkhmYXZHeHFuQm1kM1ZPOUh1aEVocUpuSFBKU3d1ZEdzY0I4M0htSjRZVEhQTF9XVUlYV3VqTFB0UVBFdmczNU5RYzBZU3FYWVZ0OS1JNGlkWFlPaUFtVWFuQkRyR1BCTW5sQnBqZUFIYkhmaUNvcTB2a2duakxmRzVIYVBQbzRTQXBxbl96V1ZSV2lqLTlYUEh5Ym9zTVk2NTRQU3NQMEFQSTUxeGRFQUQzYm1kRmNLcmt5dDU4anVvMVVXU09IaHhRbi1TTTFVLXR0b3pRU01GMzc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "cbad63603009c8234d7ee708",
       "title": "First national guideline launched to improve care for people with Parkinson’s having surgery",
       "source": "CPOC",
@@ -3399,23 +3443,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "b523884f53bcbaf93f57c77d",
-      "title": "AaE: Advanced Educational Supervision 2027",
-      "source": "RCoA",
-      "date": "2026-09-15T13:09:51+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yUXRzQlhsMElJMnEyWlh1VjdZVGFuZ2JRaFVzamtVcHhBR2RrYUJyR29HNEdvallueUtMYWxUT1B1bWJRYVlTdFh2S0NyMXYwc2x3UE03VnJPb2s0QTFLbVR1SXM0UlVQajhhdWNuWVRWOXRISlE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 29 items (coverage not guaranteed)"
+      "status": "Index available · 28 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3459,7 +3492,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
