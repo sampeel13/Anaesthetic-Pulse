@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-15T14:08:48.134111+00:00",
+  "updated": "2026-12-15T19:51:16.082460+00:00",
   "items": [
+    {
+      "id": "eb1b1034dd33443d221f09f3",
+      "title": "TIMING ELECTIVE SURGERY: SUMMARY OF RECOMMENDED DELAY INTERVALS FOR COMMON MEDICAL CONDITIONS – ATOTW585",
+      "source": "WFSA",
+      "date": "2026-12-15T14:12:04+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZVpUa0hPSmxIMVNaeVk5WWc4S3JUTlpSSDYzS3ppVHZHaTNvd1pDd2lJWkZZV0ZtTTNVSUZTd0YteHZYNXFOSnZhRlZ0Rkp2YWZwc1pQZzRiaTdiMWxWQmVzTjlxZlRoUHNiV0RmWFZSX05ybEdweEtzcXRoSnozQjJqZlhZZ08yT1ZVem5qSVlvVlV1cXVZSUhNdG5zNTllUmtyTVgzRVRyeVdSakFSTGhRZ21EZTBIRGxzYTEzVm9laU9UcldNNFEwQXd4a00wSkE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "b2dc4c4aa9c884bfa6fc8aa0",
+      "title": "Response to the Leng Review consultation on the draft clinical protocol for PAs",
+      "source": "RCoA",
+      "date": "2026-12-15T13:53:38+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSmwtY0lkMG9TLWtoV1NCOGJ6aG10U3lldWcyVmlxMDA4U3dMTDhFaHlwOWlfSmN0X3ltSWdjWU5SSm5hb0FkX2JSS1RBWktIcUhPWGxOenNnWWNoRHlwOGlkMnQxc1BwTWJNT2wwQVJhMjVkY08tOEF5UDNTSGUtWWdqWFFyazYxTWY0YWxOdWxSMGc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "1bb3c708447beba42f784243",
       "title": "Timing Elective Surgery: Summary of Recommended Delay Intervals for Common Medical Conditions",
@@ -1559,6 +1581,17 @@
       "date": "2026-12-01T20:17:14+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0txTkZxUTJFVUo4NU1TeVJBWW9TdHU2Rkc0eEdxRUZEMHpwTkFtZGNNR2Z4ckZIeEQtZlF0ZWx0UlhRZVNMRTdHWEpKbnZQRU1sdW5WZHJ4LXFra0VESzJFMzR2RnY5MXpQWHBvTFhzRE1zWDhTbFdhNlpObV9XOTZGNVJiSEtOd05NVVRUcV94c0hPeWxWX09kVm1VZF9P?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "4c0b3c1b7b2e2e423da79bc0",
+      "title": "Event Display",
+      "source": "ANZCA",
+      "date": "2026-12-01T17:22:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUWdlbWV4UUtnTHcyZXd6dEFWYklMeFljTjRRd3JlQ2Z6RkRWaFFIb3pBcE5TeE9HSk9BcjdvZVZUVWI2Um02UTV6ZnNiNS1BdUdjekpxVGNvQm8teDBkZk9SNUpzYmNNNTh1bHdJYUZ5eFRzZ0RvQl93aEJjM1pjd0l2SHJoNzlIWTkwVUgwbWxPQXZzV2Zj?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3516,7 +3549,7 @@
       "source": "RCoA",
       "date": "2026-09-17T07:00:00+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2amJTSFAwM2hUYXQ4R3RQbW5WZDVtYkE2VW9Jb3NxWDdnU1dNb3VUU3dsWkx4dkgyVHVhMFAzNVZScTlPX2cyVWxNOWFyMm9uNURLU1pYNkt5aGJpdG83Z25ldw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Kcm8zcjlPLTFJV0QtZWNTYVJBVWg1Z19lX3VpeU1iMlBSNllXb1lESDNZcTJBZWhTeFBUcm1zVGlmaE94UW1TZnAwdld2dThXbTl3TFp3czdkVnVtZnZOMmpfWHZxY095?oc=5",
       "summary": "",
       "category": "Safety",
       "linkLabel": "Open indexed source"
@@ -3547,7 +3580,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 27 items (coverage not guaranteed)"
+      "status": "Index available · 28 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3555,7 +3588,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 12 items (coverage not guaranteed)"
+      "status": "Index available · 11 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -3575,11 +3608,11 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 14 items (coverage not guaranteed)"
+      "status": "Index available · 13 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
-      "status": "Index available · 5 items (coverage not guaranteed)"
+      "status": "Index available · 4 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
@@ -3587,7 +3620,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 29 items (coverage not guaranteed)"
+      "status": "Index available · 30 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
