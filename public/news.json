@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-14T19:47:47.981168+00:00",
+  "updated": "2026-12-15T02:05:00.556440+00:00",
   "items": [
+    {
+      "id": "42e093bf1c7be1d2b980a0a5",
+      "title": "Evaluating the Impact of Clonidine and Midazolam Premedication on Emergence Delirium in Pediatric Patients",
+      "source": "APSF",
+      "date": "2026-12-14T18:53:52+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0RxUTRLeEJaak1DXzl3M3NYSkRnQmJkZTNDakM3LV9FaUxGN2NiQnQ5XzN1dElMWEJPU1kzdDZlLTNQOG5qTVpoVWt5cFhraUhreUxwYU9xZUx0RnhEVFdpSGVtcFlEUnoyMzB2NFJDM0JWUGdHU3pmWEZ2TjRORVRoRXpneWM1blFtb2EtbUc0SzRLeGw3T3FjS1pjdmVGXzhR?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "da94f7be0470b32187f98c0a",
       "title": "CPOC endorses new NHS England DrEaMing Implementation Toolkit",
@@ -41,6 +52,17 @@
       "date": "2026-12-14T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42993977/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "dc7e068cb0439bf33029df40",
+      "title": "Poorly Adherent Cerebral Oximetry Sensor Mimicking Progressive Unilateral Desaturation.",
+      "source": "Anesthesiology",
+      "date": "2026-12-14T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183148/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -758,6 +780,17 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX09JQjQwTWxVYmljV0ZuUjZXS1NLZTdCRzVKb251TlBDVjZZSEFOSEZpdV8zRy1mXzJUWFgtazFRQm1KQS1KeDdvWHRoUUJXRVdDOGlwN0VQMDlraGs4MzFSTFkyUEFWSkpqTWl4UUloTjhwQ0I1Sndic3JvZ1ZXOGtYc0k?oc=5",
       "summary": "",
       "category": "Safety",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "dd6f465f6810e92c01cf36d8",
+      "title": "NEWSLETTER",
+      "source": "APSF",
+      "date": "2026-12-07T18:50:52+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkhxUHVlOGd4blA0a1hvODh6UHlkby1INTRfNms0ekFQcDd1WTdaQ0ZuSzUyRUx2MUtYU0tNVXZubUl5MlpOOHdRbkpxTDdxUnNxWWE5R2ExZzJZRkVGME1QOUxSSWl2dHE2dzdEUDRyWkQ3ZGFmRlVMRVFnZjI0UGNpc3pfV08wckk0VC1XMm9VVWM?oc=5",
+      "summary": "",
+      "category": "News",
       "linkLabel": "Open indexed source"
     },
     {
@@ -1872,17 +1905,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "dd6f465f6810e92c01cf36d8",
-      "title": "NEWSLETTER",
-      "source": "APSF",
-      "date": "2026-11-23T23:19:11+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhkaXRhQWQzRDNDYWl6Z01BbnFUYUF6eUhLdUFKNldLeXJhVFFaQ01rS1U5anZtV0tjY3hIT1FBazgtaXFwakxuWlBGLTZKYlNKT3EzNXJfUDZmaS0xeUNPbEZ4azk1Sld0U21LYWNVQ3UzOUtmeVhQdjVRbU9vN21naEZlZzd5MGJSMF9tOWJXb1lBTjl4ZkhBdWhxcDVBNkdhdnJ3?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "2531f26ff2603c44454c6e66",
       "title": "Trainees Committee",
       "source": "ESAIC",
@@ -1949,17 +1971,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "ab6fec9ce3ac601a2709d614",
-      "title": "Specialist access and affordability inquiry public hearing representation",
-      "source": "ANZCA",
-      "date": "2026-11-19T23:07:07+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXFBLUt3SUoxd3pnQUpKS1lkUzFYUnU0eURQcXVXZENlRVh1X0ZLOVhaSTNvZ0lDRHpUNzh6S0tVOXNlTTZEUWVFWXIwNTg4aVFCeEYtejFxWnlXdzdLMXBGdzNjUTVaN25yUWZESzM3SjlCQ1BmN3Y4cHFzRHg1Z0RWamQzVndJWW80ME5sTk5zWnM1eXRHeUY0U2d0OEppWlJBQmtqa2tLZ2RfY01xVFRwRXN2RktzNUNjREFn?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "2f67da898463d8bbab59ffb2",
       "title": "PATRN - Submitting a Swift Survey 2027 - in progress TRIAL",
       "source": "APAGBI",
@@ -1977,6 +1988,17 @@
       "date": "2026-11-19T15:26:58+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBubmVpM3JZS3MwdFZTRDlGcmpSajZGRVc3NzZlTVp6Y1pmaDVQX2dQMUhhVm9OaHVDSmFJeURPQzZxakUwX2hsa1RqXzI5S3E1QUxkb0ZLa3ZrSHlRRzliRElYbGxjUVRUdWIwc1pQTElkeUNWb3Mw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "ab6fec9ce3ac601a2709d614",
+      "title": "Specialist access and affordability inquiry public hearing representation",
+      "source": "ANZCA",
+      "date": "2026-11-19T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXFBLUt3SUoxd3pnQUpKS1lkUzFYUnU0eURQcXVXZENlRVh1X0ZLOVhaSTNvZ0lDRHpUNzh6S0tVOXNlTTZEUWVFWXIwNTg4aVFCeEYtejFxWnlXdzdLMXBGdzNjUTVaN25yUWZESzM3SjlCQ1BmN3Y4cHFzRHg1Z0RWamQzVndJWW80ME5sTk5zWnM1eXRHeUY0U2d0OEppWlJBQmtqa2tLZ2RfY01xVFRwRXN2RktzNUNjREFn?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2505,6 +2527,17 @@
       "date": "2026-10-28T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUFDbVFZTVBBdmxySTJ0Q3NJY3BWb0VMdzZXWlBZRFlPV2V1ckRyc0xMWXYzb2VBMVliTXlDM0VWRjk4LTR5UUZMV2NCQ0pWUjhzb2Y5QXFTdGtkM3YzYTV0OWdaUjh6S0RBNjJHUUxKUEpSbEk3VklTcWVKMG5uclBVX0FrMkZoUExPSjMzc01TdWFiVTdqTjh4b2dFRTRHOWREMDNuUG0?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "b0e81d7e5223e02a4f06431b",
+      "title": "Ready, Steady, Recover: Joe Wicks The Body Coach helps children get surgery ready",
+      "source": "RCoA",
+      "date": "2026-10-27T14:27:18+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3hIeDhBUmlodXU5MDdDaDRXcmlyVVJwTWtpRHRiNEdaYThScDNreXFyWnAwQkxVLUlwZnNadE5BX3dBaUZIbUdRUE5GRnlHc2I2eWUzN0U5UW5qTWJVbmEyTDN4N1pqSjlmdnNqVjZFMkUyYkdfeGxvbk53bWcyOS1MVERDTzE2QUVHYnlZREM3alBxamZNRm15aGt6NzA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3121,6 +3154,17 @@
       "date": "2026-10-05T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczVFTmFNVHRBQWQxdEdnX1I0VVZXUWZENFNUa1FVS3RJXzZNMzhoUDEzUVZibmx1NVhpdlpYY0MxOFFzTU5NNGtDMWdwYXFHTmIyV19IV1pWMC10Z1lKS09JeVNoLTVCdmhyeTJ3SjVoeWdkbzlvVVZDX3FhVmZrRW1oZW8zVWxmQl9yUngzZEJBSjdFaWZtaDdtdU1QTEtUcHhQN0tXcThUb3paUThmRGdaVXFBaERuUlBvLWdCMA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "61178cb4db46e5ee956d24f0",
+      "title": "Monthly media digest: October/November 2026",
+      "source": "ANZCA",
+      "date": "2026-10-05T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObmhSSzRNMkVGRC1TNzh6M2tuMHluZGNnMFN6WU9yeFMyYjlnV3ZMVHVBNHBqbGtMVzdnN3RzejlVY2dhWV9FZDRIdGdLOHJuVkxURmQtVl91bXZGSTRDOUtYMTZsRkdkWVlTNkRTdkRpUXI3Z3p3eVJITzA4V2xfeWliU3FSLWlVdjYwdGVibi1LbnUw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
