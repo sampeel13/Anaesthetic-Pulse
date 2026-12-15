@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T02:05:00.556440+00:00",
+  "updated": "2026-12-15T08:25:20.831467+00:00",
   "items": [
     {
       "id": "42e093bf1c7be1d2b980a0a5",
@@ -3525,7 +3525,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 28 items (coverage not guaranteed)"
+      "status": "Index available · 26 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3553,7 +3553,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 15 items (coverage not guaranteed)"
+      "status": "Index available · 14 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -3569,7 +3569,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 99 records"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
