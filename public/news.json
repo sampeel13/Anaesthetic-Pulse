@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:33:19.330928+00:00",
+  "updated": "2026-12-16T07:26:54.809979+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -57,17 +57,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "6306dae209ff7dcb44b150b9",
-      "title": "Thank you to our 2026 POM contributors",
-      "source": "ANZCA",
-      "date": "2026-12-15T07:47:39+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UOWdSVmYyR0JtLWxWMkVPVkdHb1lBdWFUeVB0SmlkclRzeFdmRE1PUmFjNnViUjVfb3FmUU1XNWlzNkZSR21pdWtYZGFCYXR2NE1nVjlJSUZrSEdjSmdoWjdpaXdIYVFHMWxDaEFMVndDWWQ0cXNJ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "42e093bf1c7be1d2b980a0a5",
       "title": "Evaluating the Impact of Clonidine and Midazolam Premedication on Emergence Delirium in Pediatric Patients",
       "source": "APSF",
@@ -85,6 +74,17 @@
       "date": "2026-12-14T14:06:33+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN1RDRGlQQmRBY0NaZG9MUDFuMGxkRkl3VDEyWkU2MGFVZHdQaFhUT3BsZno1ZkFpX2JYQ0dOZWlncWZ3Y2JxenF4Z0tHWHBKZEdCUTFYYmNGdG5xUWxIN29yWC00bUJScS1WcFpaV3gzTC1rXzFDZV9NOWpQZEU2SGgyTUFGTnlFTmt3T3NuTnMwV2NLLU5QQ1FYWl9Kand2QzM5UGFZLVl5ejA3SEVMRWkyN0RnWGdp?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "6306dae209ff7dcb44b150b9",
+      "title": "Thank you to our 2026 POM contributors",
+      "source": "ANZCA",
+      "date": "2026-12-14T07:50:44+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNlBjYWpNSWpWenV4QkM2cVNsem9yYXNWWkRBeWMtNFpib0lQdDhrRE83R0N5OXkyZ1IxTzlWd1RhMXc4dWxsVnBtT2hkRTFJejlDdVlQYkdyczU2c0pGLTlZbE5jSko2aHZiSFpBYTRfeXNQZGg3YWcyOVBsMU94cXh5ZFR3eDhXTjEzbUJndw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1377,6 +1377,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "34bf67bc51ce77c868b1e43a",
+      "title": "AOLC Journal Directory: Anaesthesiology, Perioperative Medicine, Pain & Critical Care",
+      "source": "WFSA",
+      "date": "2026-12-03T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XcDZNaWJ6bnFkUi1zVkV3S0d1bkZrSkljTE1hd1ZvdC1ZWWhrT3EtclNTdFRjTXBDcFdubGNFdjhPR19yQVJrZUZlaXV1V2ZvbWY0blpSWnpzTkU?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "084bcd36a4cfc2671b92ff36",
       "title": "Deep vs. standard neuromuscular blockade and intra-operative safety in complex laparoscopic surgery: a multicentre randomised controlled trial.",
       "source": "Anaesthesia",
@@ -1740,6 +1751,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "e6020a4a09910d119eb20404",
+      "title": "Pilot Sites Begin Transferring Data to New NACOR Registry Through Epic Integration",
+      "source": "ASA",
+      "date": "2026-11-30T18:56:44+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1RUX0kwWTYzcnE4Q2U3Y1JiWEpRYVd6Vi1NaktaaHhZamQ2MzVXa2t4WVRUajNzbUdrNWw4WVQwYkFIR01feWZITzB4QkdPd3RzNHl4VWowR1VuY2RKNkI2dFlOMHBjQ1FNZmJDOUZ2MDZKZnducURhWWhlUDhmQ2h5ZUwzcEgzbGtyRVhKenYyVzd5Y0JjbkR6SVB3VDZMNDQ0eW9BNFgwZmVHNVgtdXNBY1AzWW1fRnRGUWpBbmVQcXJyMUVpSnhKZmZONm54OEVOM2xYd1lBTmtjOUE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "96f0cac9f454d86add00b7b2",
       "title": "Webinar: Getting Ready for the New Primary Clinical Performance Exam, February 2027",
       "source": "RCoA",
@@ -1754,7 +1776,7 @@
       "id": "49fef5fcf8db506cfeeedde6",
       "title": "CPOC Response to ‘Food and weight management: modernising obesity treatment,’ a report by the Health and Social Care Committee",
       "source": "CPOC",
-      "date": "2026-11-30T08:00:00+00:00",
+      "date": "2026-11-30T14:24:33+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNW9MVmUzNkRUZzF6dHFldVdSWmlndHRQeU9pV0RORTdIQXIzanJackVBQTNGZ0ZMRGhpYkp2UXMya2w0THVTbGhZVXk5ZFVISFhuYWRnZ2xFSEpTMHVJbWlpMjBHTDJ0RC03RllKLXIwUk4wLTgxQm9GajBvVjY0cXZPYUlicE5Vd1RmMzdkTExoeFl5MXFKUFdNeWJXM2NpM1BocWV5UjJkQzk4YU0tbWxCTlB6SDFyN2Q0Ug?oc=5",
       "summary": "",
@@ -1856,6 +1878,17 @@
       "date": "2026-11-28T14:23:14+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNb3pqb1NtVXo2YS1DWkhiTUtvRlkydGlQbVc5YjU5d19xbGpEa2lEWDN4NnA1NVdENzZsQ1Z3bVAwcm9ZcmtyZHVUT051UVBVQmxyeXFfbkpRZlNheThFek1rUFFucHFXR1VQaWk2eWFnTmlPSW8yYzV1S2JJdlpBWUFnQVBCM0tsQy04YXg0Q0JsTThNanNSRHdUVXlsVENHZWZfaVR5Yjh2RjZZaTQtTks0eWhVZnZVMmdlZ2xjbFpUZkhDcllwN2FkT2RyQnpCS2FFQ1lZU3plZDBTaFFrWjZHRGFuN0JNeDJpbDMzWXdDc2IxTXFrYWtWQlRfUlppanFwbTdoeUU5UWZVYWJRMFJwVmY1V3JwZTloWkRCS0FyX3dqR3Z3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "fb4ff05a0b0170393b4702da",
+      "title": "AI in Anesthesiology: Preparing for the Future",
+      "source": "APSF",
+      "date": "2026-11-28T13:08:48+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyU2RJY3pQSkh2WDFOZTVsNjRCYnJyZFVVX0ZHemkxM3Z1M3V0dmtqRnh2VUdzbFJGRzFiQmxKZEw4MGtlZjdvMlVIcGZKWk5IRmIxNEc3QUlMbU11bFJmLWdLNlNYVU1ZY3BQdnJn?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2208,6 +2241,17 @@
       "date": "2026-11-14T18:34:54+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMU53QUxaWEdoWXlPVnFabVg0Q1l3amxvczBMSG5rZHVkTzdwR2hkTmIxX1FTcXNvVEtlVUZqbk4tVWtCSXcxazlCTG1fYkNnWTBNbWs3bGcxRHJKaFBrRHRRckV3ZXhUbFlXZVFyNGpyZ0NIWGc5c3VyZUU4NGtWUTFwRzdVemRHQTQ4OTNsbDdsQ2JMNnppRkpzZUdjZzI0SW45WWJxTnlCSW5sWUQ0ZE40MGdYYUVlT00zc1ktelFuUi1jT3VUOTJGMThVd0ZlR0FrR1BiSEs3N2RmckdtLTlXT2s0V2wtb2NZbVR2anRFbWtYTHFiNTVUb0oxNUpKSGRXUEdLNDhBUE5sNVNoMk9xX2JhQURwMVQtZk84enM4QVNwRVYtYVlaMnJjcHF5Z2c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "fb7a6ffd60a5118b2f40304b",
+      "title": "National Calendar",
+      "source": "ASA",
+      "date": "2026-11-14T14:14:26+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UX0VKRjVpQWtlZ0lrY3NsYzBvU3FlbTJpVU5wRExKWlk1WnFRMzAtam55eEl5Zzk5ZmxDM1pvbmxZZTkwLXJHUG4ycEh4Tkc0M3J0NktERXhvYWJRSG5DcTNISGtNUQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3489,6 +3533,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "c86ac917659b6efd38a6adb3",
+      "title": "Australasian anaesthesia 2027: invited papers and selected continuing education lectures",
+      "source": "ANZCA",
+      "date": "2026-09-20T01:23:19+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fbWNwd1JlZXdjVml2VG1jWGNwampURDJaQ3BJNUhra0V5VHZ2WmZ3UXVVM3JMLU5yN0s4LWU3ZjZvWVY0WjhhbWVSVVVLVlpIbXBhSXlwMlhnSndUcjJvYUVTTGZQVkw4NUpHa0tvUWExeDF6a21teF9B?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "a8af40c5a88a6186823c1941",
       "title": "How to book",
       "source": "Association of Anaesthetists",
@@ -3553,67 +3608,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "411ec86609ce97ccf4dd18c9",
-      "title": "Safety and Quality Update - September 2026",
-      "source": "ANZCA",
-      "date": "2026-09-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnVXeFh5YmFaZFNBc1RvcjBFTXFiT3NjeklVdE11T2s1RHVLRzNCYWdiRnoyS3JLQzdFWlpfQ1FSUlRaSzVKdGxuVnZ6OTlkSXlVd2NvUkw0LVpqR0dpSXVzdWNZN1BqS2pTX1hscUFYMnhhLVI3WGJvR3F0ZTdpUGc3YVdITDl3WHA0?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "925b7f58f52744155e38c68d",
-      "title": "New RCoA Exams approved by the GMC",
-      "source": "RCoA",
-      "date": "2026-09-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zUnVCREVJcXVqMjNmNjEzSXpkRWhIak41M0YxWXNnU0NvVE9EZGZoMlFjNzBTRFNkNHV1M3hXQ0tGQkRYZ0drdTNtaXUzWWZoTnJEcHN4bkpITWxobGpxWA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "932414536f8c11ffa073fc6a",
-      "title": "World Patient Safety Day 2026",
-      "source": "RCoA",
-      "date": "2026-09-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Kcm8zcjlPLTFJV0QtZWNTYVJBVWg1Z19lX3VpeU1iMlBSNllXb1lESDNZcTJBZWhTeFBUcm1zVGlmaE94UW1TZnAwdld2dThXbTl3TFp3czdkVnVtZnZOMmpfWHZxY095?oc=5",
-      "summary": "",
-      "category": "Safety",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "c8e6a9b60e4c7b563a70f179",
-      "title": "Anesthesia Intelligence: Where Predictive Care Meets Human-Centered Innovation",
-      "source": "ESAIC",
-      "date": "2026-09-17T03:44:38+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSEZpNHdyQlZPYTdidjBHajFON3JiSjZpMFY1MzgwXzNTLURRaUVDUHdrY09hckl0ci0wdXVhZXVQX3BqanR4ZXF4cDFTdndwN2JfLVZQajhKbldxVUU1Q1d3NmxrMHV5dkw5UGNwcDF4UlhULUNWV0x6OVJWSVlDTkZXbmhxaEpqbXdNdlhpNzFtOGFLNzFCVFJONTg?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "6300b28eb4e2b03de411d710",
-      "title": "What Did I Miss? Helping Second Victims Make Sense of Adverse Events",
-      "source": "ESAIC",
-      "date": "2026-09-17T02:13:38+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzVuelFCYVRJb0dTMHJSUWhEbHU1dE9NeHBZdWV2aDFWSUYzWG9TSTN3U2pmNF9VaEZNY0Q4VnNSNnVzTDdObmdvX3ZvVkROZ3AxODZ5RHc1TG9iWjJHaUJWLVAzdmNiamtzQ1JFYmtQRXhTZW9YWWNHUnVnZTVsUm4xaTVoZ0tPWGU3am9qSQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 29 items (coverage not guaranteed)"
+      "status": "Index available · 27 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3621,11 +3621,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 11 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 21 items (coverage not guaranteed)"
+      "status": "Index available · 22 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
