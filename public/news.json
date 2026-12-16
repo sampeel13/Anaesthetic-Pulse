@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-16T13:23:28.971070+00:00",
+  "updated": "2026-12-16T19:04:47.420479+00:00",
   "items": [
+    {
+      "id": "d5590c69cd296f025060c977",
+      "title": "RCoA welcomes NHS plan for faster surgery recovery",
+      "source": "RCoA",
+      "date": "2026-12-16T13:49:55+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qSThTUXUtazdJaG1QaExCMXZ6emhobVRZbWJ0RDVNSFVlWmdnejBER1V1LUU4ZC10WVZKMGREZjVCX240WGVRLTktUUFBM2NaZGNIcUJzeUxyU193WFJTOFBOUlpSenBadlNBSm56UTl4Q3ZkU3VBTHVNWEo3cVU?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "d396e5cb26df5ba6ab2dd469",
+      "title": "Election to RCoA Council 2026: results announced",
+      "source": "RCoA",
+      "date": "2026-12-16T13:49:55+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SGdaV24zNE0wYjh0SVJMazdUMkdSbmNOY0ZWNmVkS0NlX0VPWDBlaHR3b2JzbTZKZVRpS0pzRjN4cWdBcmNNVU1wT2dqTlRISTNlaU9YRnJ5cm9aZ1Y5NlBOSjBzNzQ1YXRtcXdxNnBhSlY5dk9ickhIOW4?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "281cd1e5e04ddcaa154cedd0",
       "title": "ANZCA Council meeting update December 2026",
@@ -33,6 +55,17 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "bc3eb5bab8464a77c9ace0e3",
+      "title": "Intraoperative Noise Isolation and Postoperative Nausea and Vomiting after Gynecological Laparoscopic Surgery: A Randomized Controlled Trial.",
+      "source": "Anesthesiology",
+      "date": "2026-12-16T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43001736/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "8e4cf8752b2090a835583326",
@@ -101,6 +134,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "24f2e47c591955fb66ec355e",
+      "title": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis.",
+      "source": "Anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189071/",
+      "summary": "",
+      "category": "Guidelines",
+      "linkLabel": "Open PubMed record"
+    },
+    {
       "id": "42e093bf1c7be1d2b980a0a5",
       "title": "Evaluating the Impact of Clonidine and Midazolam Premedication on Emergence Delirium in Pediatric Patients",
       "source": "APSF",
@@ -151,6 +195,17 @@
       "date": "2026-12-14T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43183148/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "1cce32ff904ef1848399c338",
+      "title": "Socio-economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population-based study.",
+      "source": "Anaesthesia",
+      "date": "2026-12-14T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186643/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -327,6 +382,83 @@
       "date": "2026-12-11T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172885/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "6c307fcf01d5751c00711afc",
+      "title": "Anesthesia Dreaming in the Operating Room: Reply.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186127/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "96b10a9a96800a077dbdcf86",
+      "title": "Anesthesia Dreaming in the Operating Room: Comment.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186126/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "877128a80395a0ec0c0265ae",
+      "title": "Deep Spinal Infection after Epidural Injection: Reply.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186112/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "0549e5d8ffa43954e81a87bd",
+      "title": "Deep Spinal Infection after Epidural Injection: Comment.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186111/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "871fe5a23a24ecc73f97b584",
+      "title": "Recovery Room Monitoring Predicts Delirium: Comment.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186000/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "f8acb79c7d6ccca811f0cab4",
+      "title": "Postoperative Opioid Prescribing Patterns and Opioid Use Disorder Incidence after Major Surgery.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185931/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "a090c7eec9392963f9e579ad",
+      "title": "Awake Tracheal Intubation: A Narrative Review.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43185912/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -640,6 +772,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "3609a60789f82e615c529cc2",
+      "title": "Programmed intermittent epidural bolus for labour analgesia: Finding the optimal combination of intermittent bolus volume and time interval in nulliparous women using randomised pragmatic sequential optimisation.",
+      "source": "European journal of anaesthesiology",
+      "date": "2026-12-09T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186023/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
       "id": "ca58c174c0e878d2e093ec27",
       "title": "Less Than Full-Time (LTFT) Matters",
       "source": "RCoA",
@@ -679,6 +822,17 @@
       "date": "2026-12-08T07:25:56+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHBoZThtS1ZtVWViN1NyN0p3LTJCVjhVenNWT0pjWlRtTFJqMTNlWFliOVJTYXdkenlsR3F3NHV0cUhNb2xqX1FKWVFYenVNT1ZwdTlaSkIzNjlMUk81UUlQZjJjNG9NaDA2WWNTR2ZIOUxTN2tXUURMOEJOT05IS096dVBnZHgwVnB1RFFZTlNGdndoVFJWSGJHV2ZJekdBdWI1MzBCaXB4Zw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "fd0ff373b04db4a8d7400a7e",
+      "title": "2026 Medical Training Survey now out",
+      "source": "ANZCA",
+      "date": "2026-12-08T04:18:08+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90c0QwcUJGb1lSeFJuYW1xcTU1dEhwQmJpX2pLWU9JbmxzcldHX1dqX0EwODFPYU55RjZiY2pJWE95ekx6T0FPX2oyeDgwekZOakpvNEtKRXI0cTZZa1dRSjd0RzcwbGhJR2xLVzB3?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1366,6 +1520,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "248821bb0594e1de2edecb54",
+      "title": "The London Declaration: high-quality perioperative care transforms lives.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-04T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139672/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
       "id": "c91123cd80417bb3b9328d78",
       "title": "Shaping WFSA’s Next Strategy",
       "source": "WFSA",
@@ -1496,17 +1661,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "248821bb0594e1de2edecb54",
-      "title": "The London Declaration: High-quality perioperative care transforms lives.",
-      "source": "European journal of anaesthesiology",
-      "date": "2026-12-02T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142723/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
     },
     {
       "id": "716dcdf280a1e2b5a4ba03df",
@@ -1663,6 +1817,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "c6e330a2acfd26ae90c224a9",
+      "title": "Country Eligible for EDAIC Part II Not eligible for EDAIC Part II",
+      "source": "ESAIC",
+      "date": "2026-12-01T09:59:27+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb09XWHF1OWlUcmlCWWhPUE8wa0tHWUxxaFl3RGhlQVdZTjNnTnNiY3hkRXJvRkZJbmF4TEtSMDNLQlFXbGRCYk55ZDlYc2x3M2NOanMzaXdaR0xmWFYyZDl3d0xfejBXSXljWEhrUFhRUFduLVluRzNIaG5rQ1QwV0o2Ym9icHZKRjlZTmszRXE5NUlBMXF4MW1Xb3ZYUmNhckZxRWxqeDR1dzVLTTVQZjVLVQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c00020619974bf27f1a640e2",
       "title": "Preoxygenation in Anaesthesia: Physiological Principles, Contemporary Strategies, and Recent Innovations",
       "source": "WFSA",
@@ -1809,7 +1974,7 @@
       "id": "49fef5fcf8db506cfeeedde6",
       "title": "CPOC Response to ‘Food and weight management: modernising obesity treatment,’ a report by the Health and Social Care Committee",
       "source": "CPOC",
-      "date": "2026-11-30T14:24:33+00:00",
+      "date": "2026-11-30T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNW9MVmUzNkRUZzF6dHFldVdSWmlndHRQeU9pV0RORTdIQXIzanJackVBQTNGZ0ZMRGhpYkp2UXMya2w0THVTbGhZVXk5ZFVISFhuYWRnZ2xFSEpTMHVJbWlpMjBHTDJ0RC03RllKLXIwUk4wLTgxQm9GajBvVjY0cXZPYUlicE5Vd1RmMzdkTExoeFl5MXFKUFdNeWJXM2NpM1BocWV5UjJkQzk4YU0tbWxCTlB6SDFyN2Q0Ug?oc=5",
       "summary": "",
@@ -3635,7 +3800,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 27 items (coverage not guaranteed)"
+      "status": "Index available · 29 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -3679,7 +3844,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 96 records"
     }
   ]
 }
