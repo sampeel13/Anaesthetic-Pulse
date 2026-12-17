@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-17T01:25:23.405642+00:00",
+  "updated": "2026-12-17T07:26:12.901588+00:00",
   "items": [
+    {
+      "id": "6c8109b78f9b3d30cd1a2dd2",
+      "title": "Policy recommendations",
+      "source": "CPOC",
+      "date": "2026-12-17T04:27:56+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BZUh5ZVYwMHVkQW5vOUlleW5XXzRQUDNTNW55MGRYSWhpYmdWODg4S3VmU3gzclgycUlOSlhja0w1bVRiaGhzaHpDRlFreDZrb3Jwblk4ZzZURmtPaGxWcTVJSGJ6eUpoMzlv?oc=5",
+      "summary": "",
+      "category": "Guidelines",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -52,6 +63,28 @@
       "date": "2026-12-16T13:49:55+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SGdaV24zNE0wYjh0SVJMazdUMkdSbmNOY0ZWNmVkS0NlX0VPWDBlaHR3b2JzbTZKZVRpS0pzRjN4cWdBcmNNVU1wT2dqTlRISTNlaU9YRnJ5cm9aZ1Y5NlBOSjBzNzQ1YXRtcXdxNnBhSlY5dk9ickhIOW4?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "80d71954eb728003ca7028ea",
+      "title": "Dr Donald Masters Brown",
+      "source": "RCoA",
+      "date": "2026-12-16T13:49:47+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFZaV19zcUItWF9qcmpsU2hFek5mX2JUcjlCSE0ta0V5Q0M4SV8tRFEwNXVlVV9hRm1JcjBSUHRsMjBxMENoMlNRejBsc21fUUdtd05IQTFodkxxRjYwS1RPbjhjNjFRTFV6N1JxM0J1WXhUZ3hCWEJRTG5pRl9hZ0hTUUo?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "16468da4ceca5d84a67d06a2",
+      "title": "Dr Carl Henderson Bulcock",
+      "source": "RCoA",
+      "date": "2026-12-16T13:36:51+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnlCay13S1BUNjY4WWM4U2RnNE9vYUNKSkxoMWZZYk5JRXRqMXFHejFXVVlqSW1WeXJaVkVsR1hTcVhQUi1hREh0SDFub2FxYzFWU1VHQkVFQkpXY01uX2w1YmtJRFZMOXYxQTZkT0NCOHFmNTlBMVFxMk9WTXJQZnRHX1hjM00?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1237,7 +1270,7 @@
       "id": "2395ebb70dd76a520d6b6c39",
       "title": "ROCKet trial findings published in The Lancet",
       "source": "ANZCA",
-      "date": "2026-12-04T04:39:08+00:00",
+      "date": "2026-12-04T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDNmRUNvbGRWaXhjNk5NdTQ1NEE2eTVXbFJtcHNzcldSVXhRRHJJLWk1OENTNlowMmMycXktbEVOOEM3U0tZbUJWTzJoM0xuRnljZ0lZODZPYlZIVzJhMUNDVlRPOFR2UTk4TUI2R1AtWUVhbER2eWtmTXR0Q0dvSVlmQ3FDY0dFMktmMTNKTEdldmFI?oc=5",
       "summary": "",
@@ -2356,6 +2389,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "ffe6ec23f98dff77a33da95c",
+      "title": "NNSWLHD Visiting Medical Officer/s Specialist in Anaesthesia",
+      "source": "ANZCA",
+      "date": "2026-11-18T15:03:33+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3VrZUV3SXhNUEFyel8xUGlILWlkajRIU0Y2cWF3TWZMWVpMWVZrMkN0dk1HNVZ3ckMwS0h6cXFmRHV3aVdFQk9aZ0NwbG5oVklCRzNBbkpIalBPQTYtN3lKRmp4bmdLSWRPOHZ0eVJQc09aamlkNzNSdVRuTDJHU0RpWUd5MXprQjRuMVNOV1dJdWc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "1dfe815aab444e228dbdd681",
       "title": "Webinar: Oxygen Is More Than a Commodity: Building Safe and Sustainable Oxygen Systems",
       "source": "WFSA",
@@ -2538,6 +2582,17 @@
       "date": "2026-11-12T02:54:40+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YQjdheXVvMlJxV3c1OFVxdzJlQzQtUWNDNTJNTFNVRjlTcWZyd0lZSGxRQ21HNHlPQTE3NTJaQ25pRlZnb3c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "c6580fa7ffcce10c0afc424e",
+      "title": "Preoxygenation in Anaesthesia: Physiological Principles, Contemporary Strategies, and Recent Innovations – ATOTW584",
+      "source": "WFSA",
+      "date": "2026-11-11T18:39:08+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTGV0d1hPeG0wMHExaHJpcTVqeEVHa2Y5Q0hlOTJkZzdSUHR0WDRrTkl6bVdyUFpVeHE5bDQxNlQyWjZNRGNUTkROamhTLUpWV0JFdURoSENsVkUybkhKS0ZFRFVtZ2c3d3IzY0ZUcXdiZk80TU1BR1J3OGJFdkVQLVdTXzVGbmdYZWJZUU41WFdJZVJmT05VUk9FeWhrNnBwY3NfWW9oZW13SXQtQWlNQ0cycTFYbEpqYlNPVVViczFTck9BLUtqNGRXaVpuSFpfdmc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2972,6 +3027,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "364fdff8f00913042d65b395",
+      "title": "To operate or not to operate? That is the question",
+      "source": "ANZCA",
+      "date": "2026-10-22T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUpZT0tKdGpyLTJabXlXUjRxRkZXY3p6S0dnaFkxOW9LNjdsYVRCTFNlaFJvbFRzN3hyXzZtUXE3X19VUjhFMFRUQ1BHX0U0LXNwcVJ2ZXVGWHRBeDJBREljYkVyUE1KVzJDeHpEbVZDYlRBNzYyMS1OTV82czViMUlLa3kyUDRySExXZzJQX2s2OUFyVXlaMW52eERBOWRGY2huZUhxLVg0Nzd5WlRLb0Y0bWhTd3ZYU0Q3bnV1QVYyOFlEQVloWHkwN3p6S0JCOWROUjB5cmo3T3h4dTFBbnZqMDFGdw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "bb597d470fcde70823c62736",
       "title": "American Society of Anesthesiologists Names Jeffrey T. Mueller, M.D., FASA, New President",
       "source": "ASA",
@@ -3231,6 +3297,17 @@
       "date": "2026-10-16T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VTkZNaDVmV3lUdzZVbl9jNmt0NmtMeFctYVAwRXJMQkp0MVR3cERndFJIX2ZqYVJBMl9GYWlOSURNMHlCQnVlR2hfVWJhQmRxbmRaODdSN2p3Ny11RGtkWkJhSWQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "4c1447224b5e20040c01beae",
+      "title": "Delivering babies – obstetric anaesthesia",
+      "source": "RCoA",
+      "date": "2026-10-16T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHpKZm41cmtJX2pnb3FUS2JlajBub3pMMU9ONHFmWnVEV005U2EwdW9LVFROaTRIUWl1VE4wc1UyanBQQWZGTVowUktlel9OMkRZSlo2ZWZ3R2IyeEZoclNhRlFyTHJtTk9IWXdnN3I3R2ZIQnRUZWdPTHk1eGJxTG55QzZKY3l2bFRYckFBOTNUbElUb0tBallHUF83UWFES084Z3NGT0tudkhLTkZjbzdTcnZyb0E?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3555,17 +3632,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "364fdff8f00913042d65b395",
-      "title": "To operate or not to operate? That is the question",
-      "source": "ANZCA",
-      "date": "2026-10-02T06:21:38+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORUpZT0tKdGpyLTJabXlXUjRxRkZXY3p6S0dnaFkxOW9LNjdsYVRCTFNlaFJvbFRzN3hyXzZtUXE3X19VUjhFMFRUQ1BHX0U0LXNwcVJ2ZXVGWHRBeDJBREljYkVyUE1KVzJDeHpEbVZDYlRBNzYyMS1OTV82czViMUlLa3kyUDRySExXZzJQX2s2OUFyVXlaMW52eERBOWRGY2huZUhxLVg0Nzd5WlRLb0Y0bWhTd3ZYU0Q3bnV1QVYyOFlEQVloWHkwN3p6S0JCOWROUjB5cmo3T3h4dTFBbnZqMDFGdw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "3483fd553c84cd2b00bd0d2c",
       "title": "ASA Urges Aetna to Remove Barriers to Care for Patients with Chronic and Acute Knee Pain",
       "source": "ASA",
@@ -3795,17 +3861,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "7f76f6a6c08f3332797ad9db",
-      "title": "The Patient Safety Ambassadors Programme",
-      "source": "ESAIC",
-      "date": "2026-09-18T01:38:19+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BUUpBZ25VbjR2TXRLVXRRazZONTB1eS1LOTFWc0MyT0VOcjR6ZGpyQmdGdUE2VnJFaTkyYjNNX0Q4bEJVV1dhRVd2QUlLWHlHUDZBbTRJREtrQ3ZQZkQ4ZzA2YnF0Vi1oX2w4?oc=5",
-      "summary": "",
-      "category": "Safety",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -3815,7 +3870,7 @@
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 15 items (coverage not guaranteed)"
+      "status": "Index available · 16 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
@@ -3839,11 +3894,11 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 15 items (coverage not guaranteed)"
+      "status": "Index available · 16 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
-      "status": "Index available · 5 items (coverage not guaranteed)"
+      "status": "Index available · 4 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
@@ -3851,11 +3906,11 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Collection unavailable · TimeoutError"
     }
   ]
 }
