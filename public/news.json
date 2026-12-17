@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-17T07:26:12.901588+00:00",
+  "updated": "2026-12-17T13:22:15.238522+00:00",
   "items": [
+    {
+      "id": "c208dceeb1afe4606b065261",
+      "title": "RCSEng Publishes a 'New Deal for Surgery' Action Plan for Surgical Recovery",
+      "source": "CPOC",
+      "date": "2026-12-17T10:58:14+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3Rab00xM3ZMRHg2RE5KODJTTUQ1OGxJQnVXTHdOSnFQbHhOck5wemNoaFh5amo2X29jRmZ5aFp4RjJLcVBiYmlMRW9adGt1YnJnN2Y0dDF6LWM2dTg1Zk9YVVdnVmQwczZtdkVtdENxRzZaNm92RmxUdlJBeXR2bDBLZHVNZHUtRGZhM1Yyd0xxdw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "78ad5e3f1a998bcbc1a29081",
+      "title": "Resident Network of Perioperative Leads",
+      "source": "CPOC",
+      "date": "2026-12-17T10:57:57+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xSS1VZ3E3aXpFZ3l4YXo3YWZXUDFYN2dOSEQxY01YWkVtSmlQVzZsRFNsM1p4bUUxbTk3TkN5Vm9tMWNmbXZwQjQzR3ZnaFRUODE3WVljc1c2OHVEYW5uVVJ4NHo3OUJEY1JCeXhIWTNwX2Z1QkxUUA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "abf0237cd6be4be72d86b378",
+      "title": "RCoA calls for corridor care in post anaesthetic care units to be recognised in NHS reporting",
+      "source": "RCoA",
+      "date": "2026-12-17T10:48:19+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2QydkstSVJRMDd3NmlqYjhOWnV4WFlnUXpSSnJHbEdtOE1pZnZBY0JzSlpFWEJYbGdhYXNpVEc2OWstMmpwMnh6VlBLdHpWb2NPS1VCc19UOTlXZTVGTzNTRzI1MnVNWUhuUnRNejhWSWd4Z1FORVRieHhSajJpZEc1ZzVvZHZ3YUFGZkwzY3Blb01OZEoybzNFTWt0SHkxOWU3dnQ3NA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "8e4cf8752b2090a835583326",
+      "title": "asa-physical-status-classification-system.pdf",
+      "source": "ASA",
+      "date": "2026-12-17T08:59:20+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "6c8109b78f9b3d30cd1a2dd2",
       "title": "Policy recommendations",
@@ -13,12 +57,12 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "8e4cf8752b2090a835583326",
-      "title": "asa-physical-status-classification-system.pdf",
-      "source": "ASA",
-      "date": "2026-12-16T20:22:17+00:00",
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-17T01:43:13+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -178,6 +222,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "d2c8350b99c9f5f8fefd9c67",
+      "title": "Seeking participants for ANZCA Anaesthesia Trainee Selection Project",
+      "source": "ANZCA",
+      "date": "2026-12-15T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3hNb0FXQ3haNzNLeWFHcU9rZDM5bDJXLVlpcWNMV1RHZnltSWVrQV9ldVRKdmNwV3VqZHptdkxNNTN4dGRodF9EVi03UFRnUldBaVJ4SjdEb3JKNXlPSy16TzJRNVlZbzRxWG1QMVhOVVpwR2xSMnpINl9GNjRVZ0U4d3RZSXJxM2tZQ0ptWXh2S3o2ZzRJMll4YnpWc1JoOTF3V2FrSXZhWk85Tk9INHNGamw4dVk?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "6306dae209ff7dcb44b150b9",
       "title": "Thank you to our 2026 POM contributors",
       "source": "ANZCA",
@@ -326,7 +381,7 @@
       "source": "WFSA",
       "date": "2026-12-11T10:55:10+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNxTW56VHV2Zk9qU2E2NTR6d2ZqUlhmVU5tcTV2WVhtUk9YTEZlVE5jTXNmcVRGNVJjUTZrUHNzVkI4bnprSklJcXlWQWVsVkpWX1l2UDhnSGMxNnQ2eTVDdElzUG04el9mXzNGMEIzT2o4LXFSWk80ZDNmdEM3d0dGTDE3M1J1NWRTQndwTTVRWHdHVXlqWA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2VpVHp5aVdHeEl3Unc2YXktZE14YklSQTdhLXNSQjhnSUVZYXJXbVp6RlhsUmRQWXVkTlFla3AtMlZUZVQxVk8xUURTZ0w3RDFyY1NoLWdWUDdTQU44cFQ5OFBLRjN1RmhiUUFqMlNoM1FXVnZvLVYwSG93UzhKWkx6bVpnbHdwV3hyelhjYkNTWFpfY2U1dVpWRDg?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -877,6 +932,17 @@
       "date": "2026-12-08T08:03:32+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcGJIRlpEUVFOY0Ryc05fM19rdlh2SURDdlRoN1VWclVMU0ZBOGkxYmVjb1RxeFBzVjZYZGF0SWU3aUI1emc5d3UzcmFHR1EyclF6dlJXUW14YnQwTHV1Y1otendQaDJjM0xNUzdZbEVUandOY1l2MUQ4cC11R3VPSERhdzBuT2tPYjM5d0ZHLWtnQi10THc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "3e7b76d097d8f8f2e14a8977",
+      "title": "2026 MBA/Ahpra Medical Training Survey now out",
+      "source": "ANZCA",
+      "date": "2026-12-08T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90c0QwcUJGb1lSeFJuYW1xcTU1dEhwQmJpX2pLWU9JbmxzcldHX1dqX0EwODFPYU55RjZiY2pJWE95ekx6T0FPX2oyeDgwekZOakpvNEtKRXI0cTZZa1dRSjd0RzcwbGhJR2xLVzB3?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1718,6 +1784,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "bff57dfca6162d971faa5aaf",
+      "title": "BELUGA: Better to exchange ETT for LMA before extubation in children under general anaesthesia?",
+      "source": "ANZCA",
+      "date": "2026-12-02T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVDFKYnJBOGFWa0xJZ3pNWEpCWmIyOGtfaVRPYm1UVExoTU5GSDRkN3ZaMnhRR2hhdnI2RlI3RUk5SS1vZGZJV2lPMUp0NDVZMDNBWmJza1Q3LV9kTlNzcGtHMTFZV1FCSlprTHl2WWRMOEs2cFltbGF2Uk9LZkRGanZYdGpidjRsS1c0Y2M2SnN6OV9RQWMzWktjMWFadXJTY2RFU3FpRlFfakZyaklybmhDLS1Pem9FU0FQdGNTLVc2eExVZjBKWE1BQkJFeVppbFpXUWZB?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "716dcdf280a1e2b5a4ba03df",
       "title": "Association of preoperative sodium-glucose cotransporter 2 inhibitor use with postoperative cardiorenal outcomes: retrospective cohort study.",
       "source": "British journal of anaesthesia",
@@ -2290,6 +2367,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "9921374a4f5462e9f0a7c33d",
+      "title": "Why I'm excited about the launch of the CPOC Resident Network",
+      "source": "CPOC",
+      "date": "2026-11-23T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLekdyR3FnVVpodzBsT2wxQmZDd2EweWd3aVl1N3g4T3N3MDk0Q3luYjQyQllXc2VFSHZMd21BQWJMZ1ZBR3p3Vl9seFFKV1JWQlFuTzRVdDlPOW9oTVBXemgyRWoyWHlMR0Z6bXFiLTRpVm8zaVhYLXJEZmhDdk0?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "6f1e0a067f18eb6d12875e24",
       "title": "Contact Us",
       "source": "ASA",
@@ -2626,17 +2714,6 @@
       "date": "2026-11-10T11:00:57+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZVnFkOFVYc1NmT1RRRURadHBXOUFteW02MXhfb2JBWVI0R3V3bUVhdXY1cDViSF80emFJUXY4LU1sdWg4MWxZazJSLTk3SUZp?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d2c8350b99c9f5f8fefd9c67",
-      "title": "Seeking participants for ANZCA Anaesthesia Trainee Selection Project",
-      "source": "ANZCA",
-      "date": "2026-11-10T08:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3hNb0FXQ3haNzNLeWFHcU9rZDM5bDJXLVlpcWNMV1RHZnltSWVrQV9ldVRKdmNwV3VqZHptdkxNNTN4dGRodF9EVi03UFRnUldBaVJ4SjdEb3JKNXlPSy16TzJRNVlZbzRxWG1QMVhOVVpwR2xSMnpINl9GNjRVZ0U4d3RZSXJxM2tZQ0ptWXh2S3o2ZzRJMll4YnpWc1JoOTF3V2FrSXZhWk85Tk9INHNGamw4dVk?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3335,6 +3412,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "67ec2220ce82c1389684e383",
+      "title": "2027 Annual Meeting",
+      "source": "ASA",
+      "date": "2026-10-15T07:53:27+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUhrQUdrVW5ldWlMNkxmcThmdTBCNlIyREdKSWJfZkhhRDlqSlozMml1LVJTN0FTVGg1UFJLTmNYYms2THB3RE9MQW1nSEh3WHBvanBidVNBYTUwVjV1MDJQZFM0aHdqcW5zQ3pJQjRRaWhsdGRJYnRyeDNkZ0dQekFVTVYzQQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "162f63916ff7919ff6a29fa8",
       "title": "Survey shows one third of people unsure how GLP-1 meds affect pre-surgery fasting",
       "source": "ANZCA",
@@ -3632,6 +3720,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "5d898deced873fa077e2c75a",
+      "title": "Regional Advisers Anaesthesia (RAAs) Job Description",
+      "source": "RCoA",
+      "date": "2026-10-02T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBleTA2NmlMQ04xbkVYYlMyM0FkcUd6UGxQdTRnYUdieTlFa2xjVVV4V3dYMWxNUkJQU3NCbVl2QmkwMzNZQXlKRQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "3483fd553c84cd2b00bd0d2c",
       "title": "ASA Urges Aetna to Remove Barriers to Care for Patients with Chronic and Acute Knee Pain",
       "source": "ASA",
@@ -3850,17 +3949,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "7e0fabf73189be8c8f571cd6",
-      "title": "Association of Anaesthetists manifesto for the 2027 Northern Ireland Assembly election",
-      "source": "Association of Anaesthetists",
-      "date": "2026-09-18T10:45:16+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcTF0V1NJODVvUzMwaHF2bDU2WDNKUGxKZDlsWWdUbExCUGhsMGJvRDZHSGVnOTZ5YUk3NHp0bUdELU9sU0luT3ZVOHpoNUgySmVsUkVQd2g0QzJSQkRiV1U2dlNZWHdQcVFldVFNWnlmazJDX0hpT01xVFpVMW8wRVR2eUxaQm5oUndoSVk2LVNKalBlWS1rdERwVnl3dHZtRHd3R0lyX3cxYXdZaW1TOGRiNXdJM3RQd0xOTFptOGI4OG5ibVZfOE05QndIYTNj?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -3870,11 +3958,11 @@
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 16 items (coverage not guaranteed)"
+      "status": "Index available · 13 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 7 items (coverage not guaranteed)"
+      "status": "Index available · 8 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -3894,7 +3982,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 16 items (coverage not guaranteed)"
+      "status": "Index available · 19 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -3906,11 +3994,11 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Collection unavailable · HTTPError"
     }
   ]
 }
