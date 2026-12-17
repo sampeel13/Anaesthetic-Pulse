@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:22:15.238522+00:00",
+  "updated": "2026-12-17T19:08:15.259172+00:00",
   "items": [
     {
       "id": "c208dceeb1afe4606b065261",
@@ -30,6 +30,17 @@
       "date": "2026-12-17T10:48:19+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2QydkstSVJRMDd3NmlqYjhOWnV4WFlnUXpSSnJHbEdtOE1pZnZBY0JzSlpFWEJYbGdhYXNpVEc2OWstMmpwMnh6VlBLdHpWb2NPS1VCc19UOTlXZTVGTzNTRzI1MnVNWUhuUnRNejhWSWd4Z1FORVRieHhSajJpZEc1ZzVvZHZ3YUFGZkwzY3Blb01OZEoybzNFTWt0SHkxOWU3dnQ3NA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "bd445c462b7eebbc242e27f0",
+      "title": "Overview",
+      "source": "APAGBI",
+      "date": "2026-12-17T10:48:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RenFKWlJEaEljUEF0ZzBSVWdWc0VXLWFsVjE3Wmc3aXFMUGVhWlR3enRGNkhRa1FVaFZIRzFDLVZ6RjB3a1ZFTl9SbFhTNm1kV3lBNG8wMThUbTlIRXJaQngybFk4QmU5S29sSUZhOFhRZ3BDMnc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -178,6 +189,61 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "ba94d8018f193d339b16f6cd",
+      "title": "Assessing impact of supervision in aerobic exercise training on fitness and clinical outcomes: supervision, intensity, and standardised fitness effects. Comment on Br J Anaesth 2026; 137: 976-96.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-16T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199329/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "c21a02752aa9336594bc8d2f",
+      "title": "Assessing the carbon footprint of inhalation anaesthesia, total intravenous anaesthesia, and spinal anaesthesia for a single surgical procedure. Comment on Br J Anaesth 2026; 137: 1127-35.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-16T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199328/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "2147875b3ee35f2ad37fd038",
+      "title": "Erratum to 'Using predicted 30 day mortality to plan postoperative colorectal surgery care: a cohort study' (Br J Anaesth 2017; 118: 100-104).",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-16T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199327/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "cc3d8c962e35e2cf6d0d2320",
+      "title": "Postoperative hypotension in patients recovering from noncardiac surgery: estimating episode duration from hourly measurements. Comment on Br J Anaesth 2026; 137: 66-73.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-16T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199326/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "c36cf73a97bffaa20ad0e4c4",
+      "title": "The impact of neuraxial labour analgesia on neurodevelopmental disorders in offspring: effect-measure harmonisation. Comment on Br J Anaesth 2026; 136: 1534-45.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-16T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199325/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
       "id": "03e7a3a503c732500811f736",
       "title": "Other events and courses",
       "source": "APAGBI",
@@ -252,6 +318,94 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43189071/",
       "summary": "",
       "category": "Guidelines",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "caeca056cca4f6762e996a67",
+      "title": "Negative pressure ventilation during induction of general anaesthesia in predicted difficult airways. Comment on Br J Anaesth 2026; 137: 1532-4.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193257/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "9f83698e1d60d3bfaeb2e1eb",
+      "title": "Three pain trajectories after adenotonsillectomy: research findings or model-based summaries? Comment on Br J Anaesth 2026; 136: 167-78.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193255/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "b187f40b942510107c4d68c2",
+      "title": "Placental transfer of sugammadex: an ex vivo human placental perfusion study<sup>✰</sup>.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193251/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "2bda0658e090d70ab181b015",
+      "title": "Reactive astrocyte-specific AhR signaling tunes morphine antinociceptive effectiveness through enhanced metabolism in mice.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193252/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "6397babc084467ca9d454654",
+      "title": "Reframing 'paradoxical' excitation: disentangling electroencephalogram complexity and entropy reveals resting-state dynamics associated with propofol susceptibility in healthy adults. Comment on Br J Anaesth 2026; 137: 525-34.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193253/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "7676737a56849192935ccdfb",
+      "title": "Isoflurane and mitochondrial dysfunction impair astrocyte responses to norepinephrine in mice.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193258/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "d90fb53be757af28a2a932c3",
+      "title": "Predictive performance of the STUMBL score clinical prediction model: a systematic review and individual participant data meta-analysis.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193256/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "fdb61b082de8517a922f9a5d",
+      "title": "Perioperative methadone dosing: a single-centre retrospective cohort study.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-15T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193254/",
+      "summary": "",
+      "category": "Research",
       "linkLabel": "Open PubMed record"
     },
     {
@@ -580,6 +734,17 @@
       "date": "2026-12-11T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43185912/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "54b7caac04653cb4d736ba52",
+      "title": "Bridging the Impossible: The Evolution of Pediatric Cardiac Anesthesia amid an Emerging Surgical Solution for a Once-fatal Cardiac Defect.",
+      "source": "Anesthesiology",
+      "date": "2026-12-11T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199418/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -1773,6 +1938,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "ef2b3815e8b19fbdf2886891",
+      "title": "Smoking cessation",
+      "source": "CPOC",
+      "date": "2026-12-02T10:33:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN0xvTjUwd1J4TGFEUGppbGRDSmlEbjNPc2pXZHpDWURJaUhFdFdaNU8xRGpaT0FwSWxvbjdPZ2dITDd1T3FvRlBkRGxzZGlEZGh3am84cVR0aGpTSGlmZ2VWNy0weVRlVm1VZXRIc1FCNnBlaEgzWUw3OGQxM3BHUG9mN2pfVjZPazlFWjV5RTd0VVc3NlJVT1BtbmxDUQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "2379494fac430b4c166bebdf",
       "title": "Episode #335 Six Axioms For Safer Surgery From Start To Home",
       "source": "APSF",
@@ -2252,6 +2428,17 @@
       "date": "2026-11-26T20:18:10+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9faVdVcjJ0SVAwb29DS2lzdVpXZG03Q3F0RnVKV0xfR2FUTlhvcTdvdXB3Ym1xcWhMSkdxV2E2TmNPSExrTF9mbXBxVk5hOUM2RXNMRHJCZWRJTDRGbmdBTElPbHZfNEZsZXA3ME1PMlRwRGdfYkNYdUlWbw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "97caaa8c48efeb825edbf3ff",
+      "title": "Ahpra releases conflicts of interest guidance",
+      "source": "ANZCA",
+      "date": "2026-11-26T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGVXOWdlRkdaZU0yN1FSc0FBQ1NZYS1CQ0RyVU9QLXZJamhJZHU2bGJvWmdnNFNCdmI4Z1R4V1Q1Z0hsWlN4eGRjOHN6ajJwMmpZa2ZHS0Q3OHZnMjVXNVIyMUlsUUJhSFkzVDBvUTJZaVE2Q21xMDg1VDA5c2IxeFNmN3A1dUtxSThISw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3115,6 +3302,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "effd44b772792f7b3b329913",
+      "title": "WFSA @ WPRO RC77 – Hypertension control must reach beyond primary care to safe surgical, anaesthesia and critical care in the Western Pacific",
+      "source": "WFSA",
+      "date": "2026-10-21T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaG5paWc5elY0Vmk3MzdvQzBndV8yWDQya1FEMjhnUEluN1AtQ1p5Q204S3hWNjNlX3VQcHFSaHVDRk9xQWFXNDdDSDdLbHVmSUNCUVlWZ1VfX2xWVDdPN1RQUmY2V2ZfZEEybzRsRUtMYUhHZGFnTWtRU0pzLURFcGFwOUJOek5BanVkWElta3pselBDZWJVczQzYldzcWhESzYzaWRSVEVwOHJhaW5CRUJBZWF0SG5UOWpGamFuODhPcE96Z01rMzVicHFLSjFVX1dhaUIyT2RZUzc0RU15c1NIb09NODdvQjRmMzN2SktwNHM?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "bb597d470fcde70823c62736",
       "title": "American Society of Anesthesiologists Names Jeffrey T. Mueller, M.D., FASA, New President",
       "source": "ASA",
@@ -3927,28 +4125,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "a8af40c5a88a6186823c1941",
-      "title": "How to book",
-      "source": "Association of Anaesthetists",
-      "date": "2026-09-18T16:55:24+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRlYtVTVGSlJBenczbFpwcnBoRkF5bGUxZUp0NlF2V18wbFk5TmlQcXpPNmNqQkhQbjA3Tk0taS1jaGdsclVUeDEzX1pzejNHQ05QQkdlaUZHc0NzYmtvSXhMNExSVW9qZDh1eHAzNWtqS3B5UWpBa0xaajdjM1dUSE82MGVjTHkzamV3TnBfMXphcEMz?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "46fdf19ade55ddfa164e5e8e",
-      "title": "Sponsorship and exhibition",
-      "source": "Association of Anaesthetists",
-      "date": "2026-09-18T14:15:55+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVRGTlRjTFZUQXF1NkpibjZ4UktmQnRPRXF5bmN1WnIyWVFQdTRVVllXckpFWFdQQnhKeUNwd3V2ekwyWUJPemRQTFBpY2JUTTFHVTVwbEdsNkdRS2FDaUhsTlNRVnhTaHVuRVQ5V0pCTUhEaUcxNk11Mk4tanBZb0dxNHg1T05nYlRVTUZNQTZJR2oyTndpbU81MFVRZ24xcnotWFAxT1Z2elZiOEhr?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -3958,11 +4134,11 @@
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 13 items (coverage not guaranteed)"
+      "status": "Index available · 12 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 8 items (coverage not guaranteed)"
+      "status": "Index available · 7 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -3978,11 +4154,11 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 8 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
-      "status": "Index available · 19 items (coverage not guaranteed)"
+      "status": "Index available · 20 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -3998,7 +4174,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Available · 95 records"
     }
   ]
 }
