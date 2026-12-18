@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T07:30:14.753378+00:00",
+  "updated": "2026-12-18T13:17:48.261607+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
       "source": "ASA",
-      "date": "2026-12-18T00:43:40+00:00",
+      "date": "2026-12-18T10:09:20+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
       "summary": "",
@@ -162,6 +162,72 @@
       "date": "2026-12-17T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43202459/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "7fa2fd1cd7e0c11164376433",
+      "title": "Individualised positive end-expiratory pressure to minimise driving pressure and postoperative pulmonary complications in minimally invasive thoracic and abdominal surgery. Response to Br J Anaesth 2026; 137: 1593-5 and Br J Anaesth 2026; 137: 1875-6.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206242/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "cb3d64962ac937dd29a071bf",
+      "title": "Effect of remimazolam versus propofol anaesthesia on postoperative delirium in neurovascular surgery: a randomised noninferiority trial. Comment on Br J Anaesth Advance access published on Oct 29, 2026, doi: 10.1016/j.bja.2026.09.021.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206241/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "a47a38fd6ec2dcb803eb5952",
+      "title": "Recovery outcomes with target-controlled versus manually controlled propofol infusion during general anaesthesia: a systematic review and meta-analysis.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206240/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "76af334186a7c98b12401a0f",
+      "title": "Intraforaminal anatomy of the foramen ovale for percutaneous treatment of trigeminal neuralgia: an epoxy sheet plastination study.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205939/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "475feec31e28f62ddd710125",
+      "title": "Machine learning for predicting postoperative cardiac complications after non-cardiac surgery: a reply.",
+      "source": "Anaesthesia",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205930/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "9119925af2b1bda98a97dc3e",
+      "title": "Prediction of peri-operative cardiac risk.",
+      "source": "Anaesthesia",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205923/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -904,6 +970,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "c2880e257c2e63d1a890e4ee",
+      "title": "Chair sought for New CPOC Strategic Partnerships Working Group",
+      "source": "CPOC",
+      "date": "2026-12-10T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWVQa2YzZzZnNEJPOC02NlpiMHBCUGRLbmRkcjZLOFQyelJVUFB5cDFBSHBybkdBbmNwWlBVbXB2Tk1XcFlDd0dLRTBRN1FtM1hWMVhiQi02dU52Mm56b2xFaTUtWmswcXZlMmhCM2tVZjF4NFU0dVlmbGt1TXFpeVdzeGI1eVN0QmFB?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "4a7f6975807fa50f52d67998",
       "title": "Kindness and asking questions",
       "source": "ANZCA",
@@ -998,6 +1075,17 @@
       "date": "2026-12-10T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166461/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "248821bb0594e1de2edecb54",
+      "title": "The London Declaration: High-quality Perioperative Care Transforms Lives.",
+      "source": "Anesthesiology",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165742/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -1196,6 +1284,17 @@
       "date": "2026-12-08T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90c0QwcUJGb1lSeFJuYW1xcTU1dEhwQmJpX2pLWU9JbmxzcldHX1dqX0EwODFPYU55RjZiY2pJWE95ekx6T0FPX2oyeDgwekZOakpvNEtKRXI0cTZZa1dRSjd0RzcwbGhJR2xLVzB3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "fe0529e0017cdbb1d18e6cc7",
+      "title": "Kaye Anaesthesia Museum",
+      "source": "ANZCA",
+      "date": "2026-12-08T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1916,17 +2015,6 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "248821bb0594e1de2edecb54",
-      "title": "The London Declaration: high-quality perioperative care transforms lives.",
-      "source": "British journal of anaesthesia",
-      "date": "2026-12-04T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139672/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
       "id": "c91123cd80417bb3b9328d78",
       "title": "Shaping WFSA’s Next Strategy",
       "source": "WFSA",
@@ -1944,17 +2032,6 @@
       "date": "2026-12-03T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFlUd0ZrVTF0MklzRHV5ZTRlRlJKWEszODVvVDVlbVJtT2NsbDZibFhObF9FZndoR2pqYUFBc2JpdF9QNWF4Nmw0MW12eC1VQ1k4RmNBeHpEcjNBcGFjNFg2MGJMZWZEUEhsUFBCT0lZOG5mZVF4QnhNVHdYX1NTNDI4dlJ0MEwxOGZKS3dpY3Z3YTlY?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "fe0529e0017cdbb1d18e6cc7",
-      "title": "Kaye Anaesthesia Museum",
-      "source": "ANZCA",
-      "date": "2026-12-03T08:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzlxZFBBWUpGb3Z0d2dhUTRLWmItYkpmMVVlUy1KMVZmZWc5alUza0pBelZIaEpCMEx6X3RjY1JQWWxZdVB1c2diSmhySGg0Rm44aFNuZ243MzB3dnl2NkNPMEowLUdPd1FUenA1a09VRmhUUFVlTVRIOThycGdnZnEzeEZMdERiVXc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1988,6 +2065,28 @@
       "date": "2026-12-03T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQLTZNU0diWVlPZGNYSlc5cVUyalB0akk2dkMwYXRGdmhQMEVDODJoWnNSUGRyTThlazRpM1VwYk5kZ2ZqSFZVN1NBZ3RUd201WnlOYWt2TXc2TFRKcXVVNjFrbS0wWDlWZUR0bEJzM21adnVPUlNHSkViUmZwbXlHNUJqaU9VUTFkQmhweHdsNW9vRUViQlFDTU5jQkdldXZWRjlkdllkajQyS3JlUTcxT2NKVkVDYTE2cW1scEhDdThNZU1UdllQdG5zTTViZzdUMXQyLWVMRU0xS3RZZndaSnpqYTY5dDBmcWNYeGpnNHlVeklGUXc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "00699f600cf5a0ff57479ad9",
+      "title": "Collections",
+      "source": "ANZCA",
+      "date": "2026-12-03T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUXZvR1M4cnJ6aVZibDFMbkJYNHBTaHZIX2lvQWxTaGpIZXhKbHkxMkNSVl9wMC1WNGlteThHQnYxRG1aSE9yTXpqenhyQnVJWjhYNFVHcjViNXA5ejd2OTNSRUFJVWhTczZsVkxMNTViU3NkcnAydFJUTG1DWlM1dWdHZ0JhdXFjOTZIXzNsX1VIR0FpQzMyMXlB?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "3f21fd2e6a09ab5d7773647d",
+      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
+      "source": "WFSA",
+      "date": "2026-12-03T02:47:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmx0eVVXZFNHNkU4UjUyUFhsUmJTOW95b3N1RWJvUFBxMVkxTkdnNXRnU3lhYUdVcFlZVHBmZmpDZVhtUW5yODdYaGtRbllpSkFqM0c0R3lvYUw4RDhRa3M4amY1bFN6c2cyZ0dWZ3JBdGVGZk5KRm4tbEZfSnEycGQ4TjJVS2ttcHJaOWxWbE9Sbk5MWTF3QXVWSGdJemF3?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2222,17 +2321,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "3f21fd2e6a09ab5d7773647d",
-      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
-      "source": "WFSA",
-      "date": "2026-12-01T20:17:14+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0txTkZxUTJFVUo4NU1TeVJBWW9TdHU2Rkc0eEdxRUZEMHpwTkFtZGNNR2Z4ckZIeEQtZlF0ZWx0UlhRZVNMRTdHWEpKbnZQRU1sdW5WZHJ4LXFra0VESzJFMzR2RnY5MXpQWHBvTFhzRE1zWDhTbFdhNlpObV9XOTZGNVJiSEtOd05NVVRUcV94c0hPeWxWX09kVm1VZF9P?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "aced7c839f9c7a91424f2397",
@@ -2824,6 +2912,17 @@
       "date": "2026-11-18T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMm00UlozS3BmUUVQZlJpd0JpaWJzZURmM2FvQ1AtZ0hNZHFNQUQtc0c4dXp5Qjh0dWZxakdqaTgxNHFWVGl4YzBoVWxycWkwOHQ0QzNhVzZFRDFDUDVxemUzRFFuNHlsT3Z0Rkc5LTNVVjRQM3E0Tmd2WlYtSHpVNmVQVDg5RGRZdzZYRlFfaFNHOTNfdG84MjFIRGhaZzFCbTVsQVpyNDNabmFVMkFmT19yLVk3LTJzcVNnNFBtMzh3NFNzN3ZNSHBaTTlnWVNyWmwzMkV1cDlHM09mYnlBODZUNWRzRGc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "850dc50036eeddb84586cf3f",
+      "title": "Overview of the DHM training program",
+      "source": "ANZCA",
+      "date": "2026-11-18T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOblcwYndrY3ZZRGJZWFZfNTBEVTlON0h2Y1VUcTZXWGxNb1NRajEzZFUxcHVKTnk4UW1WM1NpWGM0YjR6ck1qWXYwbnhfbzJLQXFYbG1kVkp1YlJHeVExNkpTazlNRmZPR1dlT0FrVk9sQmNaTEo2ZFc0aXdZaVFtYlY0ZnpseUJBY1NSX1NVdXd1M0N4YUR2WFV1eVA2eEpWUzhULWR5MVRWc3dQN25BLUk4R0ZWMm1NTU9WLUJzaTYtc2kyYkJOVURibVUyWHR5eUhCRXBwYkVzdDF5VFV3ZnlEanBIUFk?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4263,7 +4362,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 22 items (coverage not guaranteed)"
+      "status": "Index available · 23 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -4279,7 +4378,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 18 items (coverage not guaranteed)"
+      "status": "Index available · 20 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -4287,15 +4386,15 @@
     },
     {
       "name": "ANZCA",
-      "status": "Index available · 30 items (coverage not guaranteed)"
+      "status": "Index available · 35 items (coverage not guaranteed)"
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 30 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 95 records"
     }
   ]
 }
