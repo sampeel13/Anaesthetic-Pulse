@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T19:08:15.259172+00:00",
+  "updated": "2026-12-18T01:25:45.956864+00:00",
   "items": [
+    {
+      "id": "83836bc57a118c87610c716f",
+      "title": "FPM secures additional funding for pain education standards",
+      "source": "ANZCA",
+      "date": "2026-12-18T00:07:50+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeW9INTA5ZXRIUEs3dHVkS3hVUEZ2M2V3WGs0MkUydnEzaklGMWNQN0xlWnU4YWRyMU5RMFBFNHVCRENoV3I5U1liNzNidzlySVM1ZTY1MU1ERjJTRlQ4aDh1ZGEzNWo5SnFrYUQ4QkdxU1h4QzdSaWs0N2FNLWRWcTVtcWFwbFVFRGlQZkg5VWVtNk83?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "99693753297a7eb84cfb6499",
+      "title": "FPM Board update - December 2026",
+      "source": "ANZCA",
+      "date": "2026-12-17T23:01:09+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTi1UVjdMU240VTFUWlUwbDhtY2ZzMXVYTUVUeklLTlMwcm9nWG5UdGFWeGZtMmxqa2Y1UlkyTWpyY3AxRkF4VXRSZ1JYaDlzWjRJaWZBcE1PX00tOV9ERW1BUmpFT2tVRlF5QjR4ZS1vZXpDalFnbTdwRE8zb0hab3Z5VDJ0X1MwTXdJZXFiMA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "c208dceeb1afe4606b065261",
       "title": "RCSEng Publishes a 'New Deal for Surgery' Action Plan for Surgical Recovery",
@@ -77,6 +99,72 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "21fe2587adaff505570dbdc2",
+      "title": "Heterogeneous response to noninvasive ventilation and high-flow nasal cannula after extubation in high-risk patients: a prospective, observational physiological study.",
+      "source": "Anesthesiology",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202712/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "8943d112028e8773d7003e1a",
+      "title": "Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis.",
+      "source": "Anesthesiology",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202705/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "b5584fa039f1376cd9015a8f",
+      "title": "The role of the microglial calcium-permeable cation channel TRPM3 in sevoflurane-induced hippocampal synapse loss and cognitive impairment in the aged mice.",
+      "source": "Anesthesiology",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202711/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "7dd8f1b655372c1ccb55de10",
+      "title": "Perioperative Management of Patients with Implanted Pain Devices: A Practical Guide to Spinal Cord Stimulators and Intrathecal Drug Delivery Systems.",
+      "source": "Anesthesiology",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202697/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "bb3d167f33d91e848f2f907a",
+      "title": "Incidence and risk factors for pain during intrapartum caesarean delivery: A national population-based study.",
+      "source": "European journal of anaesthesiology",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202464/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "af88375520fb1c47f1f05cd7",
+      "title": "Pharmacological agents used to attenuate maternal haemodynamic responses to laryngoscopy for caesarean delivery with general anaesthesia: A network meta-analysis.",
+      "source": "European journal of anaesthesiology",
+      "date": "2026-12-17T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202459/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "3d9b710b626dab151518c994",
@@ -1311,6 +1399,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "dd6f465f6810e92c01cf36d8",
+      "title": "NEWSLETTER",
+      "source": "APSF",
+      "date": "2026-12-07T18:50:52+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkhxUHVlOGd4blA0a1hvODh6UHlkby1INTRfNms0ekFQcDd1WTdaQ0ZuSzUyRUx2MUtYU0tNVXZubUl5MlpOOHdRbkpxTDdxUnNxWWE5R2ExZzJZRkVGME1QOUxSSWl2dHE2dzdEUDRyWkQ3ZGFmRlVMRVFnZjI0UGNpc3pfV08wckk0VC1XMm9VVWM?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "583ecd2eb26eba89156c1dd3",
       "title": "APSF Grants: 40 Years of Advancing Patient Safety",
       "source": "APSF",
@@ -1493,6 +1592,17 @@
       "date": "2026-12-04T21:19:38+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rRjA4Wm03bVg1b3BsODNsU251ZzFBQUJhcGdJZDhGcUJaYkdFU0hNcUxKVTFfNDh6NURhMFFkMG9fWG9WZXo2bGJrZ2ZWQ3ZicVF6M1dqWkhRSi0xSW9JcGNKdWFlVndKTDRMYWtUUHRDTFR1?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "d0e1efb976d7f9ea64b22bfb",
+      "title": "Strengthening maternity care through obstetric anaesthesia",
+      "source": "RCoA",
+      "date": "2026-12-04T13:20:40+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkgwdEU1T1FoMXJTMmZ3eVctOHRGR0lRZEtOSUNJOTZKWkNzV1d1dGZhVjJfTGtxOHZuMkl2VWo4YkdKTkJTT0lrZkZKMGZfZ0VXWjNLb1h2MGpVcExvdFhDQ1lnd25iQUNwQnR6dUZPWFRQUlB5d05oSmNUN0RILXhTTUxJbkVjZHpHbHNXNVY0Q2NLSm01c1lPMzI4bEZIbUZnNg?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1971,6 +2081,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "0836330ffb416caafcf4ed19",
+      "title": "MACRO-AUS - Management of caesarean-related haemorrhage in Australian public hospitals",
+      "source": "ANZCA",
+      "date": "2026-12-02T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNejI0QkI5NWRVWnRpN044QnFCWThlUC1tdWIzNnpJYXg5OTV4bmM1dGdzX1RmbE5pVHlZc3VrRWlsUGVqSm5TNGlNVzZKbWNJWjdaV3NLWjBuUTRXc3dfaHZ5TDhOSkhQbk1EZU9SNHNPcjFjalo5SmxvUVBEcG1iUVp2V1dvVjEyckU1SVRsOW5zaEtGdmVrZEZhNVVhZ1A5aTd2eE5hYkpaaERuMGtEaE5FM1hVbFhhNzNGQkhaREI3b19qXzQxbE0xYWxPbGVYU2d4d0pERlg3M1FUSXZBTFkxUkhLQ2hqRDEyeXBOT2NCc25WX2NzeUZLMTNNOS1hOFRqenVOeGdhNW1PYjFPRTh3QS0?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "716dcdf280a1e2b5a4ba03df",
       "title": "Association of preoperative sodium-glucose cotransporter 2 inhibitor use with postoperative cardiorenal outcomes: retrospective cohort study.",
       "source": "British journal of anaesthesia",
@@ -2425,7 +2546,7 @@
       "id": "4cd687f2979c7114b2cc43db",
       "title": "RCoA Nominations Committee awards announced",
       "source": "RCoA",
-      "date": "2026-11-26T20:18:10+00:00",
+      "date": "2026-11-26T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9faVdVcjJ0SVAwb29DS2lzdVpXZG03Q3F0RnVKV0xfR2FUTlhvcTdvdXB3Ym1xcWhMSkdxV2E2TmNPSExrTF9mbXBxVk5hOUM2RXNMRHJCZWRJTDRGbmdBTElPbHZfNEZsZXA3ME1PMlRwRGdfYkNYdUlWbw?oc=5",
       "summary": "",
@@ -2505,17 +2626,6 @@
       "date": "2026-11-24T06:25:22+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3dGtjZGx2SzNqZGtVNGZlSGlLcDJ4Ql9pSXNSY0I1VHZvLVZrWHVwRnJQRV9Dd05FOThhX1JsZ2NkTWMxU3pzVjZqdExXWlA2bllwSUFqeUt4OUEtNHd0V1VR?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "dd6f465f6810e92c01cf36d8",
-      "title": "NEWSLETTER",
-      "source": "APSF",
-      "date": "2026-11-23T23:19:11+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWhkaXRhQWQzRDNDYWl6Z01BbnFUYUF6eUhLdUFKNldLeXJhVFFaQ01rS1U5anZtV0tjY3hIT1FBazgtaXFwakxuWlBGLTZKYlNKT3EzNXJfUDZmaS0xeUNPbEZ4azk1Sld0U21LYWNVQ3UzOUtmeVhQdjVRbU9vN21naEZlZzd5MGJSMF9tOWJXb1lBTjl4ZkhBdWhxcDVBNkdhdnJ3?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4158,11 +4268,11 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 20 items (coverage not guaranteed)"
+      "status": "Index available · 18 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
-      "status": "Index available · 4 items (coverage not guaranteed)"
+      "status": "Index available · 5 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
