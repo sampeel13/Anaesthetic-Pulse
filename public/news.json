@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:11:33.028200+00:00",
+  "updated": "2026-12-19T01:24:43.592387+00:00",
   "items": [
     {
       "id": "aa086e10b622c32aba16116d",
@@ -434,7 +434,7 @@
       "id": "eb1b1034dd33443d221f09f3",
       "title": "TIMING ELECTIVE SURGERY: SUMMARY OF RECOMMENDED DELAY INTERVALS FOR COMMON MEDICAL CONDITIONS – ATOTW585",
       "source": "WFSA",
-      "date": "2026-12-15T14:12:04+00:00",
+      "date": "2026-12-15T14:12:05+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZVpUa0hPSmxIMVNaeVk5WWc4S3JUTlpSSDYzS3ppVHZHaTNvd1pDd2lJWkZZV0ZtTTNVSUZTd0YteHZYNXFOSnZhRlZ0Rkp2YWZwc1pQZzRiaTdiMWxWQmVzTjlxZlRoUHNiV0RmWFZSX05ybEdweEtzcXRoSnozQjJqZlhZZ08yT1ZVem5qSVlvVlV1cXVZSUhNdG5zNTllUmtyTVgzRVRyeVdSakFSTGhRZ21EZTBIRGxzYTEzVm9laU9UcldNNFEwQXd4a00wSkE?oc=5",
       "summary": "",
@@ -687,7 +687,7 @@
       "id": "069dfc18c0b3428a46ea7ba9",
       "title": "Applications Open: 2027 Thoracic Anaesthesia Fellowship, New Delhi, India",
       "source": "WFSA",
-      "date": "2026-12-11T12:25:17+00:00",
+      "date": "2026-12-11T12:15:07+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTV1UE1qeGcxeEIzS2FKUHM4YTBYaU1BT3hoOWIyU01nRmFBM1FCVjlYbGUxMmw2R1NHTVRHMHVlLUxJaXZzWHlGZGU5bzNmck5vSXl0M3pZc052T01CSEQ3a2NLSmtmYTR4dC1jUGxFMzJmZmp5c2pPWmtaa2RoQlpWNFROWEpZZjd4c2pNeHlqTVp2cmZmZ3UzOA?oc=5",
       "summary": "",
@@ -1102,17 +1102,6 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "248821bb0594e1de2edecb54",
-      "title": "The London Declaration: High-quality Perioperative Care Transforms Lives.",
-      "source": "Anesthesiology",
-      "date": "2026-12-10T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43165742/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
       "id": "9e2872d124643817656c0044",
       "title": "College of Intensive Care Medicine Joins the CPOC Board",
       "source": "CPOC",
@@ -1130,6 +1119,17 @@
       "date": "2026-12-09T06:43:43+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzJZbDhtakpQei1YTFF2UHhhR3Z1ZzJkUmhUbWhTcGUzcmxvN204M3c3djZyeG0wc3dYNXJLOVlCcFhaa2hxZDJTNmZxWFYxalRWY1JLU1hUNU40bzhpVTZ1dDhncXN6Yy1HZ3REbHRna2d3NDRBRlRpQlhFRGlsNEtuZm9UaGpEbzVQcE5uMEF2Z0lTSHZfMTVKSktuc3c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "6309623a5676f062964362c8",
+      "title": "PG09 FAQs",
+      "source": "ANZCA",
+      "date": "2026-12-09T06:22:46+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHVmWUFCMG13Z3gtZmo2MVM3dDVaUHV4djY0MkF6SUlIcHZMN3lLUkptMHZqcThRM1ZBTFRWQldOMmtHUExvdXFGT0VNZVROajV0TTBKZDVlMGlaVEc5Q1ZDTS00SXQwOV9TNHoxUlpJenV5SGxuX3BwUVNJSzFGS1NueE12SVdzUUNFWVY1cWVvcWdiM3llNTVWSEJBR3FV?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1749,6 +1749,17 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "248821bb0594e1de2edecb54",
+      "title": "The London Declaration: high-quality perioperative care transforms lives.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-04T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139672/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "090c0b7f42537954a2e3cc16",
@@ -2499,23 +2510,23 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "e6020a4a09910d119eb20404",
-      "title": "Pilot Sites Begin Transferring Data to New NACOR Registry Through Epic Integration",
-      "source": "ASA",
-      "date": "2026-11-30T18:56:44+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1RUX0kwWTYzcnE4Q2U3Y1JiWEpRYVd6Vi1NaktaaHhZamQ2MzVXa2t4WVRUajNzbUdrNWw4WVQwYkFIR01feWZITzB4QkdPd3RzNHl4VWowR1VuY2RKNkI2dFlOMHBjQ1FNZmJDOUZ2MDZKZnducURhWWhlUDhmQ2h5ZUwzcEgzbGtyRVhKenYyVzd5Y0JjbkR6SVB3VDZMNDQ0eW9BNFgwZmVHNVgtdXNBY1AzWW1fRnRGUWpBbmVQcXJyMUVpSnhKZmZONm54OEVOM2xYd1lBTmtjOUE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "96f0cac9f454d86add00b7b2",
       "title": "Webinar: Getting Ready for the New Primary Clinical Performance Exam, February 2027",
       "source": "RCoA",
       "date": "2026-11-30T16:45:35+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUl5ZDl2bnFJb3JsN1RfMXo5aGYwclRHV1ZuemlJeVVXSS1KbnZHbXZHVFdURWtPdWhtanBuSWhuRC1TYVZVNGhwMDByM090YnlpcFRZNDhtaDZFWDBzVVBvSFpzZGZKbm14MDFleGpSMTREQmtfdERuVXp6T3FSbDFyRThmVEk5UTI3aWkyUlhvZGdXZ1hsUFpPVVd4Wjl2N1FPeVV3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "e6020a4a09910d119eb20404",
+      "title": "Pilot Sites Begin Transferring Data to New NACOR Registry Through Epic Integration",
+      "source": "ASA",
+      "date": "2026-11-30T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1RUX0kwWTYzcnE4Q2U3Y1JiWEpRYVd6Vi1NaktaaHhZamQ2MzVXa2t4WVRUajNzbUdrNWw4WVQwYkFIR01feWZITzB4QkdPd3RzNHl4VWowR1VuY2RKNkI2dFlOMHBjQ1FNZmJDOUZ2MDZKZnducURhWWhlUDhmQ2h5ZUwzcEgzbGtyRVhKenYyVzd5Y0JjbkR6SVB3VDZMNDQ0eW9BNFgwZmVHNVgtdXNBY1AzWW1fRnRGUWpBbmVQcXJyMUVpSnhKZmZONm54OEVOM2xYd1lBTmtjOUE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4325,6 +4336,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "4ea140588150773ce3aace78",
+      "title": "Home",
+      "source": "ASA",
+      "date": "2026-09-23T13:47:29+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02ZkVZMEhhaUVVWExxd3dvTk9tT2lzNHpmWTdCR2dCQ3hZZzJaclVWVXMtaW1jNjNyM0RRYzVxNnJnVUlQMGRFVjdhSUpFZw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8e772796b7d259fff0f9de3b",
       "title": "Insurers Are Undermining the No Surprises Act and Then Claiming the IDR Process Is Broken, New Analysis Sent to Congress Explains",
       "source": "ASA",
@@ -4378,27 +4400,16 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "c86ac917659b6efd38a6adb3",
-      "title": "Australasian anaesthesia 2027: invited papers and selected continuing education lectures",
-      "source": "ANZCA",
-      "date": "2026-09-20T01:23:19+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fbWNwd1JlZXdjVml2VG1jWGNwampURDJaQ3BJNUhra0V5VHZ2WmZ3UXVVM3JMLU5yN0s4LWU3ZjZvWVY0WjhhbWVSVVVLVlpIbXBhSXlwMlhnSndUcjJvYUVTTGZQVkw4NUpHa0tvUWExeDF6a21teF9B?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 30 items (coverage not guaranteed)"
+      "status": "Index available · 29 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 12 items (coverage not guaranteed)"
+      "status": "Index available · 11 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
@@ -4422,7 +4433,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 22 items (coverage not guaranteed)"
+      "status": "Index available · 20 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
