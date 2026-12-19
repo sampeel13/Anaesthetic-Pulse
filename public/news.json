@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-19T07:15:25.680619+00:00",
+  "updated": "2026-12-19T13:09:57.229716+00:00",
   "items": [
+    {
+      "id": "80cfceb721218df9cc944c7d",
+      "title": "Sign in or Create an account",
+      "source": "ASA",
+      "date": "2026-12-19T10:12:14+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHMUwyM3lCRmltQVBGVkNnbjllRmRIeHhDNThXa3hsOU42VVMybDMtXzc5M2VyRzNkY1k3aWlXZ2VrWjRGTnBN?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -55,6 +66,17 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "24a051ec0938a3afe8fa9afe",
+      "title": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-18T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212210/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "cdd60b5bdc0c89a4530ea718",
@@ -711,7 +733,7 @@
       "source": "WFSA",
       "date": "2026-12-11T10:55:10+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2VpVHp5aVdHeEl3Unc2YXktZE14YklSQTdhLXNSQjhnSUVZYXJXbVp6RlhsUmRQWXVkTlFla3AtMlZUZVQxVk8xUURTZ0w3RDFyY1NoLWdWUDdTQU44cFQ5OFBLRjN1RmhiUUFqMlNoM1FXVnZvLVYwSG93UzhKWkx6bVpnbHdwV3hyelhjYkNTWFpfY2U1dVpWRDg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNxTW56VHV2Zk9qU2E2NTR6d2ZqUlhmVU5tcTV2WVhtUk9YTEZlVE5jTXNmcVRGNVJjUTZrUHNzVkI4bnprSklJcXlWQWVsVkpWX1l2UDhnSGMxNnQ2eTVDdElzUG04el9mXzNGMEIzT2o4LXFSWk80ZDNmdEM3d0dGTDE3M1J1NWRTQndwTTVRWHdHVXlqWA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1006,7 +1028,7 @@
       "id": "4a7f6975807fa50f52d67998",
       "title": "Kindness and asking questions",
       "source": "ANZCA",
-      "date": "2026-12-10T06:27:11+00:00",
+      "date": "2026-12-10T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkIwa1ZUcFNFVkY3NTlFT1FaRzRCWEF4ZGhMdGZaYTFOYUtheGdndXA5QjdCVUtRQlZVaHdWdEhDNGVVOWZBeU5GNF9zY3JBMXpNVm5xOG9aUGlmekpXbUozallsZVc0bVpIV25BS3hvOGpSbktCYmZQRlgxR2hMdm5xWE1faFpka1FLNU1PVFI2bFR2VjNPRklPeGtpNW94QTFtOHBMS1pjek9Od1cwZXNwdTJOX1FycHQxM3I1VHpSejlsRUtGdzdTbFBSOVU4bUM0?oc=5",
       "summary": "",
@@ -1097,6 +1119,17 @@
       "date": "2026-12-10T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166461/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "248821bb0594e1de2edecb54",
+      "title": "The London Declaration: High-quality Perioperative Care Transforms Lives.",
+      "source": "Anesthesiology",
+      "date": "2026-12-10T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165742/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -1751,17 +1784,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "248821bb0594e1de2edecb54",
-      "title": "The London Declaration: high-quality perioperative care transforms lives.",
-      "source": "British journal of anaesthesia",
-      "date": "2026-12-04T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139672/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
       "id": "090c0b7f42537954a2e3cc16",
       "title": "Single-dose intraoperative methadone and QTc interval: baseline QTc and the interpretation of perioperative methadone safety. Comment on Br J Anaesth 2026; 137: 808-17.",
       "source": "British journal of anaesthesia",
@@ -2062,9 +2084,9 @@
       "id": "c91123cd80417bb3b9328d78",
       "title": "Shaping WFSA’s Next Strategy",
       "source": "WFSA",
-      "date": "2026-12-03T12:49:43+00:00",
+      "date": "2026-12-03T13:20:45+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GX0ZCcHZ1RU5iNm5KRXd1eVNjaUpqMG1YNHlPcG53emNYaGtBdFhBM0NpTGFhWUZNcmFKMHpCVVU5RUtmYnV1WGlZa0xDR09lbDR1em9qV1JXTkNSbjhjLXVyQmRZUUNnOWJwejMzTnhOUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iUFFEZmZyOFVxMU1VZDBkR2hydHNNNVBhOHlWRS1iODNleFJaUnZjWGJCbm9sMkhrMkpDdEpaeHhpQlZkRFRoWDVWamVkN2FBODRTd2pkQTR3SldaZEZuSFlRSTBUQ0xpMDNfdUdTSklmSU1WR2c?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2554,6 +2576,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "55ba87c781e471952b3b3665",
+      "title": "Annual General Meeting 2026",
+      "source": "RCoA",
+      "date": "2026-11-30T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ZDVhMzc5TmJ6YUtGQW9ISXRlLU54SUk2SDBHR2wtYWRwdG1ZdHk5WmtTNzlFYXJGcUFzRDAtUWVDUDlvT205NTRRNlJRVkdFRFl0ZnhqbTYtdy1JUF9IaHBQY0Vkdw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "7b1fa8090c82d546e2ad63fc",
       "title": "Real-time continuous glucose monitoring added to arterial blood gas-guided glycaemic management during pancreatoduodenectomy: a randomised controlled trial.",
       "source": "British journal of anaesthesia",
@@ -2607,17 +2640,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "55ba87c781e471952b3b3665",
-      "title": "Annual General Meeting 2026",
-      "source": "RCoA",
-      "date": "2026-11-29T18:56:47+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ZDVhMzc5TmJ6YUtGQW9ISXRlLU54SUk2SDBHR2wtYWRwdG1ZdHk5WmtTNzlFYXJGcUFzRDAtUWVDUDlvT205NTRRNlJRVkdFRFl0ZnhqbTYtdy1JUF9IaHBQY0Vkdw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "0012bee834ef2bd144853b05",
@@ -3286,6 +3308,17 @@
       "date": "2026-11-05T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90Q3VYbUgwSGI4QTBvWl92a2Mzd0d6R2NmcWR6eDZKd2plbHFQTUhIOW1jX3lqNXFuMEoxbmZHZDN6OXlL?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "6bdab46bcbed9a970aeb27ce",
+      "title": "Private Payer Policies",
+      "source": "ASA",
+      "date": "2026-11-05T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xc3dIdGJhb3FJa29INVZuMDRYdDljY002SFVvclZoX3oyblNHbDJVbXNvTGJoYmo1M3hJLVU5QVc1NTFTRXBjNWFGcW1GLTczeTJwOEI0Z05OLURYZWdycjZIN0ZRZ1JzejA2b3d1VEs?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4127,6 +4160,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "2cc5d38842d061d504c8b31c",
+      "title": "ASA PLUS: Personalized Learning + Unlimited Streaming",
+      "source": "ASA",
+      "date": "2026-10-06T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2o1OFkxcmRXcUZ3R0sySExaYnVTTFJ5QXYxNFFLdnNVcFpKNUxQNl90VlJHRVlDM2VyeVpqVW5HX2x1eGJGNWV1NmpDTG5OYjhZeG1yMk1ldEtvU2xyNFdTWENHTm5pbTNCU2tzcmNCR0FNaTJPQ1lxOEtUZ2ZiN19zV1JVVFNT?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "d854169a7fa8233ea9a1db6b",
       "title": "Algeria",
       "source": "WFSA",
@@ -4438,7 +4482,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 29 items (coverage not guaranteed)"
+      "status": "Index available · 25 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -4450,7 +4494,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 24 items (coverage not guaranteed)"
+      "status": "Index available · 28 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -4466,7 +4510,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 20 items (coverage not guaranteed)"
+      "status": "Index available · 19 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -4482,7 +4526,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Collection unavailable · TimeoutError"
+      "status": "Available · 95 records"
     }
   ]
 }
