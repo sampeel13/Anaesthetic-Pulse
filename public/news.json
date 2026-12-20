@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:20:20.424439+00:00",
+  "updated": "2026-12-20T07:20:13.895756+00:00",
   "items": [
     {
       "id": "b2d4871efa78bd13db6bd7e5",
@@ -13,12 +13,34 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "1fa6bf2252566344aa2586b4",
+      "title": "Opening the archive",
+      "source": "RCoA",
+      "date": "2026-12-19T20:30:38+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtb0pLaWZaQWZwdHpPLTJlMXczV2N6WXM3MnVhR1NQNGJPQWRxeVBCQzJuS3dtVlFpaUFxdWVpUGFVbTA2YWNnYzExRGloLTk0RTVoLURNS1ZHSzNHdnNYbXY2Um9iSFRUNjBN?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
       "source": "ASA",
       "date": "2026-12-19T19:18:29+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "7cf4e7aa31b4bbf509e66a7e",
+      "title": "From the Guest Editor: Autumn 2026",
+      "source": "RCoA",
+      "date": "2026-12-19T18:59:03+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfRWxBRVFmVVJ4dkVOWl9NcnFUZU5oeXJ5ZkpnMDBCcjZGcVBlM083YWxMVGtPNUlLWmtaQkhuVU9lNFFfcEtMWmF0S2lRSTFxMFNqazlEQ0JzNFM5NkY4TmpCelg2WlZVMGpITk02V3dVTUdnWlBv?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1086,6 +1108,17 @@
       "date": "2026-12-10T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkIwa1ZUcFNFVkY3NTlFT1FaRzRCWEF4ZGhMdGZaYTFOYUtheGdndXA5QjdCVUtRQlZVaHdWdEhDNGVVOWZBeU5GNF9zY3JBMXpNVm5xOG9aUGlmekpXbUozallsZVc0bVpIV25BS3hvOGpSbktCYmZQRlgxR2hMdm5xWE1faFpka1FLNU1PVFI2bFR2VjNPRklPeGtpNW94QTFtOHBMS1pjek9Od1cwZXNwdTJOX1FycHQxM3I1VHpSejlsRUtGdzdTbFBSOVU4bUM0?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1ffb6ff98d7770d6f978f2af",
+      "title": "Supervisor of Training (SOT) Position Description",
+      "source": "ANZCA",
+      "date": "2026-12-10T06:49:30+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU1VyTk9IQVowdml1TDZCMTZ5MWFGUnQ1UVdrZHBMNGRSWVpWQlNnazZ0RHBuYXdUTTY5RG9oa1hCbFhaRjl2X1gzaGdDZXFkNGVNM296Nk5UX3lZOGRXQTJ5RHM4bGJ2amJKb2FSNWR5NF9jTTZrTXVKanlYUGV3MF9ieWN3aXFzRVZVazBPd1JnN3dmMkVCdzBJV3NFVEVEWldkUFp3UHFja21kRVQzcWVrS2puQ3liWVlzSmxYMWZfbWJGMUllMXhydTZHcnN5RlZGbXg4MDV6cE9mWUpwZkJPZXk3UmJuR3gyUEV6eFd1ZkU4Q0xFWU0wOVBwU3d1OHBoNDRzQVVqb2Q0aVlKaF93?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2235,17 +2268,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "3f21fd2e6a09ab5d7773647d",
-      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
-      "source": "WFSA",
-      "date": "2026-12-03T02:47:39+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmx0eVVXZFNHNkU4UjUyUFhsUmJTOW95b3N1RWJvUFBxMVkxTkdnNXRnU3lhYUdVcFlZVHBmZmpDZVhtUW5yODdYaGtRbllpSkFqM0c0R3lvYUw4RDhRa3M4amY1bFN6c2cyZ0dWZ3JBdGVGZk5KRm4tbEZfSnEycGQ4TjJVS2ttcHJaOWxWbE9Sbk5MWTF3QXVWSGdJemF3?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "084bcd36a4cfc2671b92ff36",
       "title": "Deep vs. standard neuromuscular blockade and intra-operative safety in complex laparoscopic surgery: a multicentre randomised controlled trial.",
       "source": "Anaesthesia",
@@ -2299,17 +2321,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "4c0b3c1b7b2e2e423da79bc0",
-      "title": "Event Display",
-      "source": "ANZCA",
-      "date": "2026-12-02T17:40:42+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblNHUlVZOHpoTW56VUkxcWFYN21RaE9qcmJoMHpEWFB6c3luSzJJZmRvTUlneTdTd3hvWndKYlcwdWkyQTNMaE5GRjNnbFJhdzJFOTEzeE5QakgyY19mQldoclhtdi1zdmlzUmk3Mi11SUVNWDBNcHlQdkF5SDEtYlhWdnlwc0JQaEJpY2R2MTR1YUk1MkE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "cf6e027c57ed5d3ae0e57fac",
@@ -2486,6 +2497,17 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "3f21fd2e6a09ab5d7773647d",
+      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
+      "source": "WFSA",
+      "date": "2026-12-01T20:17:14+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0txTkZxUTJFVUo4NU1TeVJBWW9TdHU2Rkc0eEdxRUZEMHpwTkFtZGNNR2Z4ckZIeEQtZlF0ZWx0UlhRZVNMRTdHWEpKbnZQRU1sdW5WZHJ4LXFra0VESzJFMzR2RnY5MXpQWHBvTFhzRE1zWDhTbFdhNlpObV9XOTZGNVJiSEtOd05NVVRUcV94c0hPeWxWX09kVm1VZF9P?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "aced7c839f9c7a91424f2397",
@@ -3533,6 +3555,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "de149c2431a2ae15434c3de9",
+      "title": "Payment Progress",
+      "source": "ASA",
+      "date": "2026-11-02T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qNWxzam1vUFNyQ2UzdjZTWm5xcnc1WnFUckcwTVpldkkydlcwX0Npd2J1TV81MVY1RDY3d2dMeHladllYbXVVUGFlUER5T016TUkxVWMyaG1MSnk0ekctUndoYmZVTjAw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "6ecbcc98301e5ddc94e339d7",
       "title": "30 October 2026 Hon Ryan John Park MP Chair, Health Ministers’ Meeting (HMM) NSW Minister for Health Via email: NationalHealth",
       "source": "ANZCA",
@@ -3781,6 +3814,17 @@
       "date": "2026-10-21T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaG5paWc5elY0Vmk3MzdvQzBndV8yWDQya1FEMjhnUEluN1AtQ1p5Q204S3hWNjNlX3VQcHFSaHVDRk9xQWFXNDdDSDdLbHVmSUNCUVlWZ1VfX2xWVDdPN1RQUmY2V2ZfZEEybzRsRUtMYUhHZGFnTWtRU0pzLURFcGFwOUJOek5BanVkWElta3pselBDZWJVczQzYldzcWhESzYzaWRSVEVwOHJhaW5CRUJBZWF0SG5UOWpGamFuODhPcE96Z01rMzVicHFLSjFVX1dhaUIyT2RZUzc0RU15c1NIb09NODdvQjRmMzN2SktwNHM?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "4c0b3c1b7b2e2e423da79bc0",
+      "title": "Event Display",
+      "source": "ANZCA",
+      "date": "2026-10-20T08:38:41+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOE1wWm0wT2R3a0hBVnEyek1JeW5TNEFhS1pELWx3MzBkYnVGR1VDNVNvZzR1bEpFVXVlSTZGMzdnSGlGRlRIQ2NOaHgxNHc0X1ptRmoyMnVaaHhCZlEyS3dLY1NSYzhuY1lXb0lkdkVaSlY5NmI4bk5UVG1nMGFYVzFSZWx2cktYS3NaT3dSTjUwdGRfSUE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4686,17 +4730,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "813288a17da3c3db685a0ff9",
-      "title": "ASA offers great benefits",
-      "source": "ASA",
-      "date": "2026-09-21T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lU2RIcExHbXlvZmx2NWluMXpUVDRRSjQwVF9SWXRhM013TUxjMm1tX1ByLUZfdnB4VVIzUS1YV1hSNG0teWtqSzI5M21ib2NPbmZKNmVXX3JBWWpIUGdoLUtB?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -4714,7 +4747,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -4730,7 +4763,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 21 items (coverage not guaranteed)"
+      "status": "Index available · 20 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -4746,7 +4779,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 95 records"
+      "status": "Collection unavailable · HTTPError"
     }
   ]
 }
