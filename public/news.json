@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:28:17.788306+00:00",
+  "updated": "2026-12-21T19:12:27.255946+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -4193,6 +4193,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "b946b8b8bb5ea2a81ebc5232",
+      "title": "When a Mother's Touch Breaks Bones: Navigating General Anesthesia... by Dr. Sana Malik",
+      "source": "ASA",
+      "date": "2026-10-17T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjk0QVFyNDdrVDFnZ1QwWG4wNXpuOXhQdTZ1SjFQVlRfNWdObER6Q3dqQkptUFlsRmRKSlJtN0hZRW9mVno1ZExnS3dJaG9sMUNTZmtsMXhvRG9aZ3pWS0xEbzItdXdtYjgtN2pVVmVQRzBudlVCQ0lNNXgtRTI1NTVqbElRUDl3aWx4TnYweklRaHFab0dQR0ZPNzlpRkRLREVFYnlReFFka3E4VVNCY2E3UHpIY0s0dXpvX1VNWGE1aWltYzcwZUl3MA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "e198fcb629656b243625730d",
       "title": "Link-Network Meeting Abstract Closing",
       "source": "APAGBI",
@@ -4823,7 +4834,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 35 items (coverage not guaranteed)"
+      "status": "Index available · 34 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
