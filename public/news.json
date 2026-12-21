@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-20T19:06:44.489054+00:00",
+  "updated": "2026-12-21T01:50:09.655961+00:00",
   "items": [
+    {
+      "id": "da72f6e23b70520780262ca1",
+      "title": "NCAPC key audit documents",
+      "source": "RCoA",
+      "date": "2026-12-20T20:47:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUHdQaEFDR094RDVFVFYzT29ZU2o2T1pJY0U4TTFuQmJRN3FyRlpUWUpTSEZMRlBlS0ZYZ2ZyQmQ0T0xJMHZFUzd1aktaM0Q1ZVlYZGFNV05BN01uakwzdWcya0FlRnZSY21ncTJXYTNScEVJcVZoSVV6Wkdyc0daMWhXN043MFc4VVE2aFdZTzRGbzVHZ1hlU0NkLTIzTDNsMDhpOWVhWnR1c2dseEd0YjZpa3BMd0dBc2c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -19,6 +30,17 @@
       "date": "2026-12-20T11:34:15+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVCYUt3RTBpY1pNYUJHOFFoajhJekMzVDh5bWJ5WW43aGc4dVozZWFxRnBlUXNxbERLVzNJcmFiMWs3OVRWdS1IaFZZRHZ2NnFhVUhKQVRFMXo4OEVMUm91Z29LWERoWEIzSURjVkNtZC1JU2R1c0dpRWdSWkdZcmRyZl9DU1ZxU3c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "160f4a0d0b5300e1e6746958",
+      "title": "Guest editorial: Wrexham Hospital",
+      "source": "RCoA",
+      "date": "2026-12-20T05:01:30+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUk5Y0xSRFRZTm4teTJNSklVbWwteXlNd3VBYTdBUnBwRGpZQ25lQndsSGVMRnlsazdDanM4UWdvWW1xdVVFeUVQSFNsTDNwU2xkM1RMeDgtd0I3Zlk1dFltRWxDRHZVSmFVSFYxQV9nbER2c1hxVC1UN29FZE5YVExR?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1278,23 +1300,23 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "6309623a5676f062964362c8",
+      "title": "PG09 FAQs",
+      "source": "ANZCA",
+      "date": "2026-12-09T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHVmWUFCMG13Z3gtZmo2MVM3dDVaUHV4djY0MkF6SUlIcHZMN3lLUkptMHZqcThRM1ZBTFRWQldOMmtHUExvdXFGT0VNZVROajV0TTBKZDVlMGlaVEc5Q1ZDTS00SXQwOV9TNHoxUlpJenV5SGxuX3BwUVNJSzFGS1NueE12SVdzUUNFWVY1cWVvcWdiM3llNTVWSEJBR3FV?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c02136bd9ce5bc89efa5ec0d",
       "title": "ANZCA and FPM Fellow Volunteer Survey results released",
       "source": "ANZCA",
       "date": "2026-12-09T06:43:43+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzJZbDhtakpQei1YTFF2UHhhR3Z1ZzJkUmhUbWhTcGUzcmxvN204M3c3djZyeG0wc3dYNXJLOVlCcFhaa2hxZDJTNmZxWFYxalRWY1JLU1hUNU40bzhpVTZ1dDhncXN6Yy1HZ3REbHRna2d3NDRBRlRpQlhFRGlsNEtuZm9UaGpEbzVQcE5uMEF2Z0lTSHZfMTVKSktuc3c?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "6309623a5676f062964362c8",
-      "title": "PG09 FAQs",
-      "source": "ANZCA",
-      "date": "2026-12-09T06:22:46+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHVmWUFCMG13Z3gtZmo2MVM3dDVaUHV4djY0MkF6SUlIcHZMN3lLUkptMHZqcThRM1ZBTFRWQldOMmtHUExvdXFGT0VNZVROajV0TTBKZDVlMGlaVEc5Q1ZDTS00SXQwOV9TNHoxUlpJenV5SGxuX3BwUVNJSzFGS1NueE12SVdzUUNFWVY1cWVvcWdiM3llNTVWSEJBR3FV?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2948,6 +2970,17 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "78c2caeb86d1d5fc8d2c961c",
+      "title": "Perioperative care for an ageing population: a growing challenge by",
+      "source": "ESAIC",
+      "date": "2026-11-25T18:40:12+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUkE1YXJiQl96UHItWlM0Y3JjTGdzbFBIcFgwRXpKM05FeGRYZUhzTGI5Z3NxRlRVQVFVVFZTb0JJblg0SWc3SFBiNm5iWWRzQ2FPU3B0d3FuMVBoZVdHb0xaQi1zWGhYVnZZR3FWelhES1BDajc3QWoxa2l0dUlxTjQydlk2WjNTZVJxR3RrZVR5ZElBYkNYVGRLcTkwVXk2TUh5ZlFYRmlDbnk4VEhfS01JQmRQeTF1cUxBckJGSlVkVFZRQXFzVmU3aHNfZnc4SlpNckxKWHZNZ21k?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "c7314aba4adb2a5799c1c126",
@@ -4763,12 +4796,23 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "d253aec0391bced662008465",
+      "title": "2021 Grant Recipients",
+      "source": "ASA",
+      "date": "2026-09-22T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OZVBvb29WaUtiWFpHczFwNnRnSldLeG5pMy1fUVpiMlFuNzRKeXRoVU5rbmRhcEtvMjRWaldSZGtLY2pTNzQ2SHE0Uy1IOFZsdFkxOHFpU3E3czZ3aF9BODhCdW1USnVtdk9jM0k4ZWlrdFBK?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -4776,7 +4820,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 6 items (coverage not guaranteed)"
+      "status": "Index available · 7 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
