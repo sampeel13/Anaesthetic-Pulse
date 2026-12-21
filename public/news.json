@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-21T01:50:09.655961+00:00",
+  "updated": "2026-12-21T07:47:33.114703+00:00",
   "items": [
+    {
+      "id": "c7f2cfc96fb52673275cb6dd",
+      "title": "Candidate Support Packs",
+      "source": "RCoA",
+      "date": "2026-12-21T01:00:33+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRExjWVdoZ2pLV2RMa2ZRbHJ3cWxCTnZHeW9TZlJydUt1MVFWeWdUaU9iamRZR3NnMHhOUGNsSThVTG94d1Z1NGlyNF9MR3g4SXFfb0lUbDNOUjhzWTRqaUs3NjNKRjFVUjhUQnBzMU9FYWZiNTR4U2kzQWxIb1ZEVzJ3OTRTVjNreUVNVmU4dw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "da72f6e23b70520780262ca1",
       "title": "NCAPC key audit documents",
@@ -13,12 +24,34 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "ec6d941998655ecf9f028d9d",
+      "title": "Is ACSA the MOT of anaesthesia?",
+      "source": "RCoA",
+      "date": "2026-12-20T17:28:53+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NZnlpLU84b0Z4WTUyUWk5RV90RU52UTJhN3B5S1VYMUtYQlQydEx5cEpCVkJ5eTFpSzUwZU5YM1o3aWh6MjZFNVA2WllsZ2lOQzZ5Q1hMQ3JQQlJyU0dNZnVjZzE5V0JwVVVjZFlQTDJ4QQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
       "source": "ASA",
       "date": "2026-12-20T17:02:41+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-20T14:43:22+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -151,17 +184,6 @@
       "date": "2026-12-18T13:44:04+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeThCbkpsY05mWkw0NEdXZlJTVmdzeUZSekxiZndIdlRVWVRUc0tOMUhNNHp0M2JoT0YyZW1ySUxFek5yOVZzN21Bd0lBRk4zZDRKZHVJR0VES1lTNUNkYm5KX2YxaWNGRGFSdC1TcHNRYTNmMjl6V2x6aDhOOFlGcTVsUHFHV05rZkFNX3ByWmc2NFdLTEhMZno3d2FjM3VLN29wcjY2Rjg?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-18T06:23:41+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -860,23 +882,23 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "946c7c645ec90b6a1a9f2e6d",
+      "title": "Advancing Anaesthesia Education Worldwide: Education Committee Update",
+      "source": "WFSA",
+      "date": "2026-12-11T10:55:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNxTW56VHV2Zk9qU2E2NTR6d2ZqUlhmVU5tcTV2WVhtUk9YTEZlVE5jTXNmcVRGNVJjUTZrUHNzVkI4bnprSklJcXlWQWVsVkpWX1l2UDhnSGMxNnQ2eTVDdElzUG04el9mXzNGMEIzT2o4LXFSWk80ZDNmdEM3d0dGTDE3M1J1NWRTQndwTTVRWHdHVXlqWA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "a825e9ba675904e520b524b4",
       "title": "Annual College Tutors' Meeting 2027",
       "source": "RCoA",
       "date": "2026-12-11T09:14:38+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NQWE2S1pmVTBZZ2RuaDB5aFpyYXZrVjFQeXU3SDhFMHU4MmZ5UmF2TVJLZHQ1RDRmUF92aVIzUTlfYjlJazFIS3FXVzBoUk1kMEx1aVhmLWVRQkVxYXl1YVVwWm5kT1BTMFZXV1BjVnl4UQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "946c7c645ec90b6a1a9f2e6d",
-      "title": "Advancing Anaesthesia Education Worldwide: Education Committee Update",
-      "source": "WFSA",
-      "date": "2026-12-11T08:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNxTW56VHV2Zk9qU2E2NTR6d2ZqUlhmVU5tcTV2WVhtUk9YTEZlVE5jTXNmcVRGNVJjUTZrUHNzVkI4bnprSklJcXlWQWVsVkpWX1l2UDhnSGMxNnQ2eTVDdElzUG04el9mXzNGMEIzT2o4LXFSWk80ZDNmdEM3d0dGTDE3M1J1NWRTQndwTTVRWHdHVXlqWA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1113,23 +1135,23 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "62a03cfbfdc37326a0a98aa7",
-      "title": "Applications Open: 2027 Paediatric Anaesthesia Fellowship, Belgrade, Serbia",
-      "source": "WFSA",
-      "date": "2026-12-10T12:40:28+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVpHbzVvVERIZ0NXRTZoX2dTSVhYU295dnRDUVdsQ0tvZkxsUW1YRjgwdk0zNVhudmh3dDN3ckxaV3M4WWU1TG1aQXZzZ1EwNmVZd2pmMnVNSkk2cW9jdXBzM192NVVtZjJvNnU3ZEZKcUJiWU9naUx6NnFtRGgtTWJyZHBGVDBTTmVYWnJEbENSTG9zWXZYS1dHUVJTNDRuZVE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "77907625c542e93cea1401f2",
       "title": "#336 Earbuds In The OR",
       "source": "APSF",
       "date": "2026-12-10T09:26:45+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WWTVoR09UZ2tjQUcxdWhqalpjanpQdVJZWXFGdHdLQl93S1hXaFg4d2E5Y1FkOXllVjNMd3k3LS1ETXFTc1J0cFltcERSMkUxX1JfZ2hBc3h1NEZDS0YxaA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "62a03cfbfdc37326a0a98aa7",
+      "title": "Applications Open: 2027 Paediatric Anaesthesia Fellowship, Belgrade, Serbia",
+      "source": "WFSA",
+      "date": "2026-12-10T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVpHbzVvVERIZ0NXRTZoX2dTSVhYU295dnRDUVdsQ0tvZkxsUW1YRjgwdk0zNVhudmh3dDN3ckxaV3M4WWU1TG1aQXZzZ1EwNmVZd2pmMnVNSkk2cW9jdXBzM192NVVtZjJvNnU3ZEZKcUJiWU9naUx6NnFtRGgtTWJyZHBGVDBTTmVYWnJEbENSTG9zWXZYS1dHUVJTNDRuZVE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1515,6 +1537,17 @@
       "date": "2026-12-08T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkJscTA3S2lPcThtUC1ZRE9za0h1S1BMdmpZcXp0M0FLM2kzaXJCNkVWQVpnZjItQlVROU5yR2ZQd2NHZW9lZUxJTUp4VklvZEtEM2RDV3M5VzlhUnd4bGdMaVB3V2JWemYxSWdxcFR2M3dld1hfQ0NuUVFndXJzcGEtdENRc1dvMi00ODVGbE9JU1gwZFRmZlFXLWFsUQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "bbfeb9f19c54d02cee58cfa5",
+      "title": "Human stories behind medicine",
+      "source": "ANZCA",
+      "date": "2026-12-08T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUloMlo2Nnl6OC1XTno5WklNcjg1YXhUZHdtdXNJdk9WVkJ2cy1pc0liemJkT1RVOHNYX2JqQXVET0pVelh6X2dnUjRGYzBjS2VFVk5JSjVFRjduc095VzZNT0l1RjNoN3hLZnRqYnUyNzdrZW5EOWRlbjhhOXhjaUV3LXdDTkhEa3lxZ0pod2FHRDVOUndERnRfV0w?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4752,67 +4785,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "8e772796b7d259fff0f9de3b",
-      "title": "Insurers Are Undermining the No Surprises Act and Then Claiming the IDR Process Is Broken, New Analysis Sent to Congress Explains",
-      "source": "ASA",
-      "date": "2026-09-22T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNamEyQkFodXRhS2hLQXdOQnlfemlaRVN4TThJWmpWTWFVUmEtVl8wQmJNY3NtOTJFc3luWVVlRjBQbHpYemktbmZHODk4QjBfbFBoZUZFZDlIWlVuaThNQVMwZkxEQW5VX1ZyX2RwM2RYNFhmaDZ2dUNfMGp2ZVN4UDgyeDVUYTM0bkI3a1Yyai16MzRoeHYzZ2V6Yk03T0FCS3J6ZEc2VHY0aDAxRVVUNUtHMFRXMU85OG5mNHB0ZFhELVVFVGNxc19lUDY4cHVKZXBucXRjek85cjBiZXJVd01fUjBoSlU?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "9ebded8137932b355a9af090",
-      "title": "2026.2 Primary exam written results",
-      "source": "ANZCA",
-      "date": "2026-09-22T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeUdEWEU5VFFDVHVOSjhSYTdhaXhsN1FyX2pfcmg0QWNYR0oyanUwWVNyaFI3WmtGZEo1MHJ4STFXczhINVd6aFQ0aDMyanJEbkVsRURhVzBTNlRycmdCMmpkbWplV3lsOHMxbDBvbHBjSW9Oa2tvZWNWUGx4ckg0ZHNvOUg3b255S1g0?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "dbcda27908ad628a25527eaf",
-      "title": "Vascular Access Management, Part 3: Understanding Vascular Access Nomenclature and Infusion Delivery Systems: A Global Perspective",
-      "source": "WFSA",
-      "date": "2026-09-22T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUEtwV3dTVk03ODlMZ2VlTG5DME5waXhrLS00OGRWM014Wjd6TkV1dzlhaDlaeFQwR3VfS05ZYmViMnlSTzE4NzZNdFZvZFhTMDdYVTMyMmx3WU9LbmVwRkFUQ2VKWkY3d1hUOEd5SURfNkFodDBEYkNmajB0ZTRzY09Tb1g4LUhDbk9UblFHcVp5VXpHYllBalFlaWtXSWRvSVp6MjBEakE1S3VUdGxHRFVRYWpVeC1TdXpQQVlueXZEODdQQ2htRmlxd2hLei1BdXo3TlJ3bEdwdGNSdXlTaWx2UHI5WGJFUmNuVFhvbVJuVXZzaGc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "002be5ac2f90f5cdfab503a3",
-      "title": "Who We Are Funding",
-      "source": "ASA",
-      "date": "2026-09-22T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fSzllZDZOM1BGY3cxRERYbEJFWTF1cHlKY0dzazloZDJvY0VpYXVOdHNPZHNPVGdCTzlmYnJhTjhuQ1BJNF8wVUNka0NnS2h1VnpTVExJb1BnUGxWelZWUFNR?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d253aec0391bced662008465",
-      "title": "2021 Grant Recipients",
-      "source": "ASA",
-      "date": "2026-09-22T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OZVBvb29WaUtiWFpHczFwNnRnSldLeG5pMy1fUVpiMlFuNzRKeXRoVU5rbmRhcEtvMjRWaldSZGtLY2pTNzQ2SHE0Uy1IOFZsdFkxOHFpU3E3czZ3aF9BODhCdW1USnVtdk9jM0k4ZWlrdFBK?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 34 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -4824,7 +4802,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 30 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -4844,15 +4822,15 @@
     },
     {
       "name": "APSF",
-      "status": "Index available · 4 items (coverage not guaranteed)"
+      "status": "Index available · 5 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
-      "status": "Index available · 35 items (coverage not guaranteed)"
+      "status": "Index available · 34 items (coverage not guaranteed)"
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 30 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
