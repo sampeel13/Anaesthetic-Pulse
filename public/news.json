@@ -1,13 +1,35 @@
 {
-  "updated": "2026-12-21T19:12:27.255946+00:00",
+  "updated": "2026-12-22T01:29:21.931725+00:00",
   "items": [
+    {
+      "id": "3d960cfcbf1796c2c331bab4",
+      "title": "Dr Frederick William Chippindale",
+      "source": "RCoA",
+      "date": "2026-12-21T20:59:26+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXNGb2RBWGxlekFDbVBxaVMzclZVUDQ5S1RIMjAwaG9TcWNoWEx6c1RiY0FsRXF3ZFlScDVadWx5dVdlQkpxdjN5R0prUG00ams4V1NXUnh6MFdJSlFkV0dKTlIwdHlMX1l1VHpoMW5VRVNBdUhrbUFYUm1kcmROVlR0VEh4eWYyYWtTZTJKWTE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
       "source": "ASA",
-      "date": "2026-12-21T06:47:19+00:00",
+      "date": "2026-12-21T20:21:38+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "8149a9419e5d892830bec0fd",
+      "title": "Dr Robert Henry Blazeby",
+      "source": "RCoA",
+      "date": "2026-12-21T20:01:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODBSS2FkWDl0QVAxeGdsMjRkdjAxZmJNUG1iRE4wNkp2b1RIZ1VTRGZkdXYxU3A5RWxoLVh6Q3JJdHBZSTV1LWdLUHRyM0pEZ1lxOFdIOXZfa1dCeXE5VmJjaFZWcGNKYld5bi14ZnZWVVdEcE50QXhObzZjUTdmdW1fZnY?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -74,6 +96,17 @@
       "date": "2026-12-20T05:01:30+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUk5Y0xSRFRZTm4teTJNSklVbWwteXlNd3VBYTdBUnBwRGpZQ25lQndsSGVMRnlsazdDanM4UWdvWW1xdVVFeUVQSFNsTDNwU2xkM1RMeDgtd0I3Zlk1dFltRWxDRHZVSmFVSFYxQV9nbER2c1hxVC1UN29FZE5YVExR?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "266ec65cc758474e1f385792",
+      "title": "Dr Gavin Wilkie Campbell",
+      "source": "RCoA",
+      "date": "2026-12-20T04:29:44+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1diOG1YUy1Uc0hSWHZHaW1mbldYLVpxb1Nydm81N0k0YjBoSlRNcHpTaUxNVmd5ZlRqMElYQW4yMVBDT1Baam5zWXZ4YU4tT2ltVGw5SEdfZEhuSFpOMldYa2ZDZUVDOEViQVQ4VmVFTnpRTXdCVE5OVDh3Y0ppZWR2Tm5tdw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -893,23 +926,23 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "573323e44ab720ebf433bf30",
-      "title": "Applications Open: 2027 Paediatric Anaesthesia and Regional Anaesthesia Fellowship, Mumbai, India",
-      "source": "WFSA",
-      "date": "2026-12-11T11:23:44+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONURtdFRYTzBSdWdKNXFoTkRXeTlUby1mMDVnU3BOTW1pZkFhUlhjRWN3WnpldGNhZlJEdlEyZkZGRktVSWgtSzBlNkc1Mnc4TnhjWEFpNS0zLTV5Sk5PNmZYdXIteGoyUXViVUtwa3pSdzdoS3F3QUVXNWVQM0QxS1dPZ2pJQ0NMS3BaUFp4WnBtaDZMaW1vVGdzUTR5UDNrdjRLb2xJcVNXYzU3SURxWlVEc3Zzb3JFY0NXMkZsMA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "a825e9ba675904e520b524b4",
       "title": "Annual College Tutors' Meeting 2027",
       "source": "RCoA",
       "date": "2026-12-11T09:14:38+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NQWE2S1pmVTBZZ2RuaDB5aFpyYXZrVjFQeXU3SDhFMHU4MmZ5UmF2TVJLZHQ1RDRmUF92aVIzUTlfYjlJazFIS3FXVzBoUk1kMEx1aVhmLWVRQkVxYXl1YVVwWm5kT1BTMFZXV1BjVnl4UQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "573323e44ab720ebf433bf30",
+      "title": "Applications Open: 2027 Paediatric Anaesthesia and Regional Anaesthesia Fellowship, Mumbai, India",
+      "source": "WFSA",
+      "date": "2026-12-11T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWW9uTGFOQm03NnVEM25UQ3g3LTlxTF9EaXc5TTZnR1pLdjQwdDA2WkI4R0NmRnpNcFlDV3phSXN4UVRyVlpCdGNQbXJRcXVaYURoUDhEWWtOMlo4U3BRUEUxUGRZQzh2UjFTTnVCSGNaTlVYQ2VuMFRJYVBuMVhKb0NlTldYc1BWMVEtaWVNNm84RjJaQjdTOU9lSFM0djdOUFlDRGdLUG51Z3Exek93eE1lZmd4SFFOakNV?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2499,6 +2532,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "f0690bd4dedfdd1885de8ae5",
+      "title": "Angiotensin-II vs noradrenaline for liver transplant-associated hypotension (D’ARTAGNAN): a randomised feasibility trial",
+      "source": "ANZCA",
+      "date": "2026-12-02T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPc3NkWFhWQmhPLXB6ckJrc0Qwc0hJb3pkelFQUllraHhUc0JBbnFpNnBiNC1wNVVWU0RUSmN2WEpwakllRkNLRFBkUTN1ZW1vRmFaMVJNV1AtRzlQQlNzMUFyWDJhOHotam5DUHZzejJoTnJDakMtU1ppajhuem9qTDRTYjFNeThaYzdhbjZaRlhsd1FQNTdyRms5TEFRVEFEQTBsemphbVgxY05ZaWstSS15cE12Z0lFNkliNzdzZkEtYU1KdTl0bGg5RzBtZWxkOGh6aUNhb2ZKZXNCRk9oWExROFF4TG1KSlFvM0dFWDZ2dGlZZTJMT0FILWdON3phX25ILUhYb2Y?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "716dcdf280a1e2b5a4ba03df",
       "title": "Association of preoperative sodium-glucose cotransporter 2 inhibitor use with postoperative cardiorenal outcomes: retrospective cohort study.",
       "source": "British journal of anaesthesia",
@@ -3264,6 +3308,17 @@
       "date": "2026-11-18T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOblcwYndrY3ZZRGJZWFZfNTBEVTlON0h2Y1VUcTZXWGxNb1NRajEzZFUxcHVKTnk4UW1WM1NpWGM0YjR6ck1qWXYwbnhfbzJLQXFYbG1kVkp1YlJHeVExNkpTazlNRmZPR1dlT0FrVk9sQmNaTEo2ZFc0aXdZaVFtYlY0ZnpseUJBY1NSX1NVdXd1M0N4YUR2WFV1eVA2eEpWUzhULWR5MVRWc3dQN25BLUk4R0ZWMm1NTU9WLUJzaTYtc2kyYkJOVURibVUyWHR5eUhCRXBwYkVzdDF5VFV3ZnlEanBIUFk?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "145bf72a289e0c191f144db1",
+      "title": "Promotional Toolkit for Participants",
+      "source": "ASA",
+      "date": "2026-11-18T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEFFMllFV0lqa21lRUp5cW1sWEtaX2FRS0pIR2FKMEhodTZ1Nm5UdzVhdUtGTE9BYlFWR3VsYUN5cWdqd2ZPbjNOUHQwd0Z3VDVqemw4V3NGTUNXMTMwOGhhUWVsX2NLM0I2Rlo2U0g3VzJCV0Y4Z0x4MlI4akRkb0gwc2FSUQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4834,7 +4889,7 @@
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 34 items (coverage not guaranteed)"
+      "status": "Index available · 35 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -4874,7 +4929,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
