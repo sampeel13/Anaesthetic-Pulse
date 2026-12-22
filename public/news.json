@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:34:52.172543+00:00",
+  "updated": "2026-12-22T13:26:18.267588+00:00",
   "items": [
     {
       "id": "94768d9b24d431ed4ae2cc0c",
@@ -701,6 +701,17 @@
       "date": "2026-12-15T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3hNb0FXQ3haNzNLeWFHcU9rZDM5bDJXLVlpcWNMV1RHZnltSWVrQV9ldVRKdmNwV3VqZHptdkxNNTN4dGRodF9EVi03UFRnUldBaVJ4SjdEb3JKNXlPSy16TzJRNVlZbzRxWG1QMVhOVVpwR2xSMnpINl9GNjRVZ0U4d3RZSXJxM2tZQ0ptWXh2S3o2ZzRJMll4YnpWc1JoOTF3V2FrSXZhWk85Tk9INHNGamw4dVk?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "a192156f21bf9fb78511334d",
+      "title": "ANZCA Constitution – time for a refresh",
+      "source": "ANZCA",
+      "date": "2026-12-15T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHBoZThtS1ZtVWViN1NyN0p3LTJCVjhVenNWT0pjWlRtTFJqMTNlWFliOVJTYXdkenlsR3F3NHV0cUhNb2xqX1FKWVFYenVNT1ZwdTlaSkIzNjlMUk81UUlQZjJjNG9NaDA2WWNTR2ZIOUxTN2tXUURMOEJOT05IS096dVBnZHgwVnB1RFFZTlNGdndoVFJWSGJHV2ZJekdBdWI1MzBCaXB4Zw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1630,17 +1641,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "a192156f21bf9fb78511334d",
-      "title": "ANZCA Constitution – time for a refresh",
-      "source": "ANZCA",
-      "date": "2026-12-08T07:25:56+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHBoZThtS1ZtVWViN1NyN0p3LTJCVjhVenNWT0pjWlRtTFJqMTNlWFliOVJTYXdkenlsR3F3NHV0cUhNb2xqX1FKWVFYenVNT1ZwdTlaSkIzNjlMUk81UUlQZjJjNG9NaDA2WWNTR2ZIOUxTN2tXUURMOEJOT05IS096dVBnZHgwVnB1RFFZTlNGdndoVFJWSGJHV2ZJekdBdWI1MzBCaXB4Zw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "fd0ff373b04db4a8d7400a7e",
       "title": "2026 Medical Training Survey now out",
       "source": "ANZCA",
@@ -2486,17 +2486,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "4c0b3c1b7b2e2e423da79bc0",
-      "title": "Event Display",
-      "source": "ANZCA",
-      "date": "2026-12-02T17:40:42+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblNHUlVZOHpoTW56VUkxcWFYN21RaE9qcmJoMHpEWFB6c3luSzJJZmRvTUlneTdTd3hvWndKYlcwdWkyQTNMaE5GRjNnbFJhdzJFOTEzeE5QakgyY19mQldoclhtdi1zdmlzUmk3Mi11SUVNWDBNcHlQdkF5SDEtYlhWdnlwc0JQaEJpY2R2MTR1YUk1MkE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "cf6e027c57ed5d3ae0e57fac",
@@ -3533,6 +3522,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "2ce63027dc3eb19e9639e147",
+      "title": "Candidates arriving late will",
+      "source": "ESAIC",
+      "date": "2026-11-11T21:08:09+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVY5eGJJeWQ2eFNCNVpva0JrX2dKM0U2UlQ0Uzh2S21sVG5UQ3ZFOXJIQ1JFcTRmM0s2SUxtOEh2Qm15TEs4ZXdnRnJrVnBiR055enc5N2VPQ1B2Z3czNW1rcDcxellxUDJCYkRSdS1BSEI3WnlnTXZhZF9IS253ZWVhTGM0RlA2a0pTd00yNGpLd3VLTUU0?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c6580fa7ffcce10c0afc424e",
       "title": "Preoxygenation in Anaesthesia: Physiological Principles, Contemporary Strategies, and Recent Innovations – ATOTW584",
       "source": "WFSA",
@@ -4028,12 +4028,34 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "317f8fc6f52672253d912a75",
+      "title": "The Caterpillar Trial Poster — Ultra High Quality",
+      "source": "APAGBI",
+      "date": "2026-10-22T07:24:26+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uRW5JMEc2NEo1dEVpV0l1Y0VqWG5PWVd1T3NnM1puUlA2VHZoVDhQMXhuLUVhakhZWC13OFEwUVQ5STFkWk1JUjR3aG9vWUw1Xzh1ZmtTZnlRQ3VBNll2MkFnU21JRDdvRGdfMFdfTFI2R3J5?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "effd44b772792f7b3b329913",
       "title": "WFSA @ WPRO RC77 – Hypertension control must reach beyond primary care to safe surgical, anaesthesia and critical care in the Western Pacific",
       "source": "WFSA",
       "date": "2026-10-21T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaG5paWc5elY0Vmk3MzdvQzBndV8yWDQya1FEMjhnUEluN1AtQ1p5Q204S3hWNjNlX3VQcHFSaHVDRk9xQWFXNDdDSDdLbHVmSUNCUVlWZ1VfX2xWVDdPN1RQUmY2V2ZfZEEybzRsRUtMYUhHZGFnTWtRU0pzLURFcGFwOUJOek5BanVkWElta3pselBDZWJVczQzYldzcWhESzYzaWRSVEVwOHJhaW5CRUJBZWF0SG5UOWpGamFuODhPcE96Z01rMzVicHFLSjFVX1dhaUIyT2RZUzc0RU15c1NIb09NODdvQjRmMzN2SktwNHM?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "4c0b3c1b7b2e2e423da79bc0",
+      "title": "Event Display",
+      "source": "ANZCA",
+      "date": "2026-10-20T08:38:41+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOE1wWm0wT2R3a0hBVnEyek1JeW5TNEFhS1pELWx3MzBkYnVGR1VDNVNvZzR1bEpFVXVlSTZGMzdnSGlGRlRIQ2NOaHgxNHc0X1ptRmoyMnVaaHhCZlEyS3dLY1NSYzhuY1lXb0lkdkVaSlY5NmI4bk5UVG1nMGFYVzFSZWx2cktYS3NaT3dSTjUwdGRfSUE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4908,7 +4930,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 7 items (coverage not guaranteed)"
+      "status": "Index available · 8 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -4924,11 +4946,11 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 8 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
-      "status": "Index available · 18 items (coverage not guaranteed)"
+      "status": "Index available · 17 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
