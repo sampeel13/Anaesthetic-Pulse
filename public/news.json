@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22T01:29:21.931725+00:00",
+  "updated": "2026-12-22T07:34:52.172543+00:00",
   "items": [
+    {
+      "id": "94768d9b24d431ed4ae2cc0c",
+      "title": "Smoking, vaping and anaesthesia",
+      "source": "ANZCA",
+      "date": "2026-12-22T06:40:56+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUjA2T0taMXA0c1hPUkpLczg2c2F6TXVGdDA1Ql80VUNqMmNjQlRTa0pXYmpmMmpHTTlzeTY5R0I0NHZzbmZxSnJ2S2VYWDlaY21PM2c4WnhqeE1qVmhTblN4S2htYTJOMlZxTjZfNzg3SlZNeE4yUm96X0h1S0YwbldNSEJLd1JK?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "3d960cfcbf1796c2c331bab4",
       "title": "Dr Frederick William Chippindale",
@@ -2477,6 +2488,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "4c0b3c1b7b2e2e423da79bc0",
+      "title": "Event Display",
+      "source": "ANZCA",
+      "date": "2026-12-02T17:40:42+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblNHUlVZOHpoTW56VUkxcWFYN21RaE9qcmJoMHpEWFB6c3luSzJJZmRvTUlneTdTd3hvWndKYlcwdWkyQTNMaE5GRjNnbFJhdzJFOTEzeE5QakgyY19mQldoclhtdi1zdmlzUmk3Mi11SUVNWDBNcHlQdkF5SDEtYlhWdnlwc0JQaEJpY2R2MTR1YUk1MkE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "cf6e027c57ed5d3ae0e57fac",
       "title": "Perioperative optimisation: Top seven interventions",
       "source": "CPOC",
@@ -4017,17 +4039,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "4c0b3c1b7b2e2e423da79bc0",
-      "title": "Event Display",
-      "source": "ANZCA",
-      "date": "2026-10-20T08:38:41+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOE1wWm0wT2R3a0hBVnEyek1JeW5TNEFhS1pELWx3MzBkYnVGR1VDNVNvZzR1bEpFVXVlSTZGMzdnSGlGRlRIQ2NOaHgxNHc0X1ptRmoyMnVaaHhCZlEyS3dLY1NSYzhuY1lXb0lkdkVaSlY5NmI4bk5UVG1nMGFYVzFSZWx2cktYS3NaT3dSTjUwdGRfSUE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "bb597d470fcde70823c62736",
       "title": "American Society of Anesthesiologists Names Jeffrey T. Mueller, M.D., FASA, New President",
       "source": "ASA",
@@ -4893,7 +4904,7 @@
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 11 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
@@ -4913,7 +4924,7 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 8 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
