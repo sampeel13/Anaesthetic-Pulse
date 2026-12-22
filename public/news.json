@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-22T13:26:18.267588+00:00",
+  "updated": "2026-12-22T19:16:20.484507+00:00",
   "items": [
+    {
+      "id": "43519bf7c97778cbe785b11a",
+      "title": "Dr Vincent Torry Baxter",
+      "source": "RCoA",
+      "date": "2026-12-22T16:07:26+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaEpJMG9VWkZwRkZYazBsVmxEbDZwdjVnQ2paR0hfODJQZU9QbEs2Rm1mOEVtSXRnNmY0cnJFdEYtdWxvVzdjVF9TdnRDcGRTZk4yUmE1ZlQ4Y214RWRyMGZPV2p0QVpMcC1yM3BZZV9uN3Y0UUY4VmJZTDFUZWFTN0ZNcWI?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1a84d82c003669ef84709289",
+      "title": "Dr George John Cecil Brittain",
+      "source": "RCoA",
+      "date": "2026-12-22T14:07:06+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDF4WXMxaFA2OEo0WG9rMXFNVlpYWktERlRrdm9vcjlJS1hUR01uTHJBYVR5NGpjVnM5V3o2SlVLUGxuTXRRV2p1V1lFMUF3WU8wSUoyaURIWEx1VkNta0hJemxjdUNYQWZ3YmtyV3VzWEdJNkxySVlEMlJjQVVOemxkWGlGN01ER1ZGcw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "94768d9b24d431ed4ae2cc0c",
       "title": "Smoking, vaping and anaesthesia",
@@ -11,6 +33,50 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "07ae5eeaf5f5685eedf5e397",
+      "title": "ANZCA Chapter of Perioperative Medicine Communique – December",
+      "source": "ANZCA",
+      "date": "2026-12-22T01:05:49+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTRhWHRLOU5OcWxuVU1NZDdmSEZISDE3a3ZVTlF6OFJSODNXOXZic2JaakJkcTh0M1Y0ekROb0k3TEJsZWRZQjI2YV9vYUdfU2kzcm1QT1BwSnlKZWNtYWxtdzVYdXNFdWYtSDJBRnlyRmx0dk4yY1oyb3RCelZlTzIwU2Q?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "eb06802fbd5f99eef99297ea",
+      "title": "Socioeconomic status and mortality after acute hip fracture surgery in Sweden: association, not causal inference. Response to Br J Anaesth 2027; 138: 289-90.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223753/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "97037e972ab6501bc352289c",
+      "title": "Patient blood management: bridging international consensus and adherence. Response to Br J Anaesth 2026; 137: 1308-10.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223750/",
+      "summary": "",
+      "category": "Guidelines",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "ec9b18fae19fb468b726d2d5",
+      "title": "Delayed gastric emptying in adolescent patients on glucagon-like peptide-1 receptor agonists with standard preoperative fasting guidelines: to fast, to wait, or to proceed? Comment on Br J Anaesth 2026; 137: 1507-13.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223747/",
+      "summary": "",
+      "category": "Guidelines",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "3d960cfcbf1796c2c331bab4",
@@ -46,6 +112,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "9930b72624494e93f7fa2755",
+      "title": "Caught in the Clot: Navigating Perioperative Thrombosis Challenges by",
+      "source": "ESAIC",
+      "date": "2026-12-21T05:06:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY1lxbmoyZklpVTdLN3hqZGxIUUlzcVRWbmRMUHFmY01UVVRaVFN6aGM4V2hxanJvSXd4VTF5bWU3WEZTTmNJTWNNRlhGUVQtd0pVSDNBMmxwN09oMnJDLVpWSkM3QTlCR09wa0dTdHExMXZrUlRuUTJPeTViaEppYm9rejVTd01YRENXdlF3RmZWUjJpbFNONVdRS3p4a1lxcW9SWkhEUF9xa3ZFMGVSdElNMGFYVG01Z2VRZHpCSFc0TXV2aUNxRzVXN1VUbWVaQ1UxTWhTcUFEeExnYmVEMXJkbG9NV0E?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c7f2cfc96fb52673275cb6dd",
       "title": "Candidate Support Packs",
       "source": "RCoA",
@@ -55,6 +132,149 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "3b85e22ac0b3b34c08d62b03",
+      "title": "Correction to \"A multicentre randomised controlled trial of the McGrath TM Mac videolaryngoscope versus conventional laryngoscopy\".",
+      "source": "Anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224840/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "510235aee4c7bd9726cd0330",
+      "title": "Assessing impact of supervision in aerobic exercise training on fitness and clinical outcomes: standardised mean difference is not distance walked. Comment on Br J Anaesth 2026; 137: 976-96.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223757/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "646902b40e33ad3e7c85dff7",
+      "title": "Intraoperative hypotension and adverse postoperative outcomes: some evidence overlooked? Response to Br J Anaesth 2026.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223756/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "aa7bf497ac91209db17811a3",
+      "title": "Consensus-based recommendations for patient selection, baseline assessment, intervention components, adherence strategies, and safety in home-based prehabilitation.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223755/",
+      "summary": "",
+      "category": "Guidelines",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "d9b6c28d84b12ad5c7d496d5",
+      "title": "Corrigendum to 'Large-scale pharmacokinetic modelling reconstruction of propofol effect-site concentrations during anaesthetic induction in older patients' (Br J Anaesth 2026; 137: 750-753).",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223754/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "805f049be4f6555e027ad483",
+      "title": "Delayed gastric emptying in adolescent patients on glucagon-like peptide-1 receptor agonists with standard preoperative fasting guidelines. Comment on Br J Anaesth 2026; 137: 1507-13.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223752/",
+      "summary": "",
+      "category": "Guidelines",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "cbd54963f8ebf7f8a25ff0ae",
+      "title": "Extreme heat events: an emerging challenge for perioperative medicine.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223751/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "0c6eafeecfb3d3ef860a30e0",
+      "title": "Perioperative mechanical ventilation strategies in adult cardiac surgery with cardiopulmonary bypass: interpreting the pooled survival signal. Comment on Br J Anaesth 2026; 137: 1754-66.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223749/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "a9c7080a49af07311d8dff47",
+      "title": "Intraoperative hypotension and adverse postoperative outcomes: some evidence overlooked? Comment on Br J Anaesth Advance access published on Aug 10, 2026, doi: 10.1016/j.bja.2026.05.061.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223748/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "e7e5afb4b7c99f2d70c381ea",
+      "title": "Quadratus lumborum block for postoperative analgesia after liver resection: a systematic review and meta-analysis of randomized controlled trials.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223641/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "82fb11d345f36260086b5528",
+      "title": "What questions arise about neuromodulation? An analysis of Google search questions, website quality, and readability.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223640/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "fdab7660f2d4921cb30a2ab5",
+      "title": "Effects of subanaesthetic S-ketamine on postoperative delirium in older patients undergoing thoracic surgery: a randomised, double-blind, active-controlled non-inferiority trial.",
+      "source": "Anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219347/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "bd41b09f9924750bc7d1f2a6",
+      "title": "Intravenous Lidocaine in Liver Surgery: A Randomized Double-blind Trial.",
+      "source": "Anesthesiology",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43001745/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "da72f6e23b70520780262ca1",
@@ -4895,28 +5115,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "05f83f7675bb33645c6c966a",
-      "title": "National Clinical Audit of Perioperative Care (NCAPC) Key Metrics",
-      "source": "RCoA",
-      "date": "2026-09-23T14:44:43+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTm9uRkdndW03ck1qSF9jMFQ2V3BiZEtoX0lDU0VBXzVpcHZYRDhReTRUbjU0bkJKMVMzSk1sSG9pZTc3NzRJOWNueE96VTVYemdlRUNGRlNmZGNKSFNvaVpYQzFoWW1NaVVCUmM2M1ZuYVU0Q0VlWkZFYVNfOHp4cHQ2MklnWktuN2cyWjgzcjdraU8xS3NmaGdHTDBPSjRSSWxRTGhEd1F2Z2lLWUpZQVlB?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "4ea140588150773ce3aace78",
-      "title": "Home",
-      "source": "ASA",
-      "date": "2026-09-23T13:47:29+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02ZkVZMEhhaUVVWExxd3dvTk9tT2lzNHpmWTdCR2dCQ3hZZzJaclVWVXMtaW1jNjNyM0RRYzVxNnJnVUlQMGRFVjdhSUpFZw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -4930,11 +5128,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 8 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -4954,7 +5152,7 @@
     },
     {
       "name": "APSF",
-      "status": "Index available · 5 items (coverage not guaranteed)"
+      "status": "Index available · 4 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
