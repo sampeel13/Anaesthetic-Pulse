@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-22T19:16:20.484507+00:00",
+  "updated": "2026-12-23T01:29:46.570903+00:00",
   "items": [
+    {
+      "id": "8e4cf8752b2090a835583326",
+      "title": "asa-physical-status-classification-system.pdf",
+      "source": "ASA",
+      "date": "2026-12-22T20:18:20+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "43519bf7c97778cbe785b11a",
       "title": "Dr Vincent Torry Baxter",
@@ -24,12 +35,34 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "feb79e4481253a6b4d4fcb4b",
+      "title": "POLSKI - Stosowanie roztworów hydroksyetyloskrobi zgodnie z... by",
+      "source": "ESAIC",
+      "date": "2026-12-22T07:08:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZTE1czNLYklGS09Cc0pub3JZeUx5UTFhYVMyWVRMU3NwaHRxRklRV2hpQWZTRUlCQmQ4YUZlUVJubFVILWRtdTBZLUlJMEY2a3l2dnZHdWtjZkktd1l1Nzd0OXRKcnZmUHNlVGs1MF9VRjFaOFlHQzdDMWc4YXU4RG1ZOUhQWFJzdkQ0ZkZuR3h4RDA2MWg3WEMyOHNpYzVxZmFoOUxJamp4eXhIR1NHVTdpVncwYmo4ZWQw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "94768d9b24d431ed4ae2cc0c",
       "title": "Smoking, vaping and anaesthesia",
       "source": "ANZCA",
       "date": "2026-12-22T06:40:56+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUjA2T0taMXA0c1hPUkpLczg2c2F6TXVGdDA1Ql80VUNqMmNjQlRTa0pXYmpmMmpHTTlzeTY5R0I0NHZzbmZxSnJ2S2VYWDlaY21PM2c4WnhqeE1qVmhTblN4S2htYTJOMlZxTjZfNzg3SlZNeE4yUm96X0h1S0YwbldNSEJLd1JK?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "2c4ecf5227a587ec2207f228",
+      "title": "Changes to specialist CPD requirements for fellows practising exclusively without direct patient care",
+      "source": "ANZCA",
+      "date": "2026-12-22T06:10:15+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYW9PNmRMcXdocjFRRzc0enViWWpCNFdSTHNobkEtWm9fcWJlRExzMExSdFBpZVFKWHBoLXo1Nks2YnJIXzdrWExjbG0yOW1wdlVpdmdoOEJDWkF5Vk1ROFFpcmdxLXUxeElUZFhoREtydThGamNBdDFRYURnNTVzUkZrU3N5SllEQURjcTdyS21PUVQ1Zi1GZVRmR3lHWTJ2RG8yOHFaU2N6em5pSnc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -79,23 +112,23 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "63ab24734e42a7b096d5fa93",
+      "title": "Clinical priorities for artificial intelligence in anaesthesia, peri-operative care and acute pain management: a demand signal endorsed by the Association of Anaesthetists and the Royal College of Anaesthetists.",
+      "source": "Anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226006/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
       "id": "3d960cfcbf1796c2c331bab4",
       "title": "Dr Frederick William Chippindale",
       "source": "RCoA",
       "date": "2026-12-21T20:59:26+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSXNGb2RBWGxlekFDbVBxaVMzclZVUDQ5S1RIMjAwaG9TcWNoWEx6c1RiY0FsRXF3ZFlScDVadWx5dVdlQkpxdjN5R0prUG00ams4V1NXUnh6MFdJSlFkV0dKTlIwdHlMX1l1VHpoMW5VRVNBdUhrbUFYUm1kcmROVlR0VEh4eWYyYWtTZTJKWTE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "8e4cf8752b2090a835583326",
-      "title": "asa-physical-status-classification-system.pdf",
-      "source": "ASA",
-      "date": "2026-12-21T20:21:38+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -272,6 +305,17 @@
       "date": "2026-12-21T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43001745/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "ae765f96c7dd28ca3323dc1f",
+      "title": "Correction to \"A multicentre randomised controlled trial of the McGrath<sup>TM</sup> Mac videolaryngoscope versus conventional laryngoscopy\".",
+      "source": "Anaesthesia",
+      "date": "2026-12-21T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224840/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -563,6 +607,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "d5590c69cd296f025060c977",
+      "title": "RCoA welcomes NHS plan for faster surgery recovery",
+      "source": "RCoA",
+      "date": "2026-12-17T10:48:01+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCa1dlc2VMVkd0Mm9lQVZKYzY5dHNzbWZUMW5WcTlKUTNHekU4cmhLRFJfTElrUWdEcDRVMEQyUHZsOGtxTVNMb0Z1UENwZ2duYlZ5ZWh3Rjl3bmZCVG1HNWhib3ZILXhWSDVNTVJkQnZuaVItVTRwQmln?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "70cd628951509ac1ba3c9b8d",
       "title": "ANZCA Bulletin: Summer 2026 edition out now!",
       "source": "ANZCA",
@@ -734,17 +789,6 @@
       "date": "2026-12-16T14:11:37+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnQ4dGx6Z3NaSDNJM1cyNC1WYjZvcURZY2p4WWFOMllrelYzR2JXeDhYZFhYU2RDcXJRNVg1eVBRY0hxZmI1YVRyd3duemc1STNNazVCVUc3YzRSajVSTGR1YmFlT201YmpoWGt6cTdVQkFuLVg3QkJfbkdUUk9SNUJGYjI?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d5590c69cd296f025060c977",
-      "title": "RCoA welcomes NHS plan for faster surgery recovery",
-      "source": "RCoA",
-      "date": "2026-12-16T13:49:55+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qSThTUXUtazdJaG1QaExCMXZ6emhobVRZbWJ0RDVNSFVlWmdnejBER1V1LUU4ZC10WVZKMGREZjVCX240WGVRLTktUUFBM2NaZGNIcUJzeUxyU193WFJTOFBOUlpSenBadlNBSm56UTl4Q3ZkU3VBTHVNWEo3cVU?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1856,6 +1900,17 @@
       "date": "2026-12-08T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3prRXJweWJ6MTdMVE8wSk9CQjBDLUN5a1lZR1RyNUwzbTh2Z3RmZTBEUVJGUGtZZUZvYkFoVmFxOVpySThxaloyQXZncjB6VHlIaWlJaGFnNVJNYTFneGt2UmZWa09Bb1JaZ0VibjBmdmtJZlZ0eWYzVHJkRTZGdUNn?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "d3db5338aae140c5cc04ac37",
+      "title": "Introduction",
+      "source": "RCoA",
+      "date": "2026-12-08T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWhzWm9lTmxMeGNqWGVHM1VfWkNPWlVhSldOdE9RcWtUOW1fUEtlV1dCRU05bVp4NHVickU3bGIydEg2R3BsaGhyTi1PTGdnZVRmSWJOeVBwWWNsYkgxWGk2Ri0tVjNKdUJNU1lna2ZkT2FJT3lvbFVKWmxHMWFmTDdVV2dJcWtUS3NGTTBoQ1ZmUURDN2dBTnVB?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3852,6 +3907,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "5b7699c5969e5b3d37b730a7",
+      "title": "Diagnostic POCUS Certificate Program Information",
+      "source": "ASA",
+      "date": "2026-11-09T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVUJmS0tHemJVQ0hObWZfNE5UM1FZQVB1ZXpyM2pmM0llbzZLdDFXVmVKLWtHaEJKeWt6VE1oWkkzVEhwY1I1S2RhY3VwX250elRFQURFN2duRDFuRS1lTUVJNG1VV2FtSHI0enFfUXVkUkRqZkd2cmMydUMxRTdrR0NraW4?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "054d2a653249e480c92742c4",
       "title": "Seeking a new DPA (Accreditation)",
       "source": "ANZCA",
@@ -4034,17 +4100,6 @@
       "date": "2026-10-30T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1R4UUhUdllsMHhRb25acUxnV2FPNXV1b0FxVGhUZ01wbmF0eGV2VWluWlVWQl9udk42TDhIa2UwdzJLb0dpU3ZCZkxwR2hzOHgzeHV5WFdEY1RtdHZLN0hlWEhUS1Jtbks3ODNBeDA0NlhHN29TdnJla091Yl93NVFjbW80SEFqN3JJVUk5T2YyM05HNXg1Vm9Jd2g?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d3db5338aae140c5cc04ac37",
-      "title": "Introduction",
-      "source": "RCoA",
-      "date": "2026-10-30T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91clc3UjNLekJXeUNOa2J0VTNwN1ZBdDNfQURqaGxhQ25aNlJCN0pzT2RTTU9keXNyVXdLUFppWWJFSzdDZzAzSU9yakM0WWF0YURPQ0ZTbVI1blZ4a3FyME8zdkVrNlVZbTVXNU90WEpXMkVCOUE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5128,7 +5183,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
