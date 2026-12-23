@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-23T07:34:17.964558+00:00",
+  "updated": "2026-12-23T13:26:19.925457+00:00",
   "items": [
+    {
+      "id": "e818535e0ba530a7cf4d863a",
+      "title": "Volume 43 – Anaesthesiology along the patient pathway",
+      "source": "WFSA",
+      "date": "2026-12-23T01:14:45+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUXdQZVljSnBMMGx3TExEaUIydGlvNmxTODFscHU5Tk8wR0dBd0VPMXFDcFRUSmUwQUw1eVNrYWNTY0Y0YnV6N1pVYWZVUHZCQndtZEtGTVVIRjJuWnhGZmpNNndHTVBnbEFYcGNmTlpxaUhHYzhxNnJwTFBFSXQzSkQ4M0V5cHBUR1lteTV3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -129,6 +140,105 @@
       "date": "2026-12-22T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43226006/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "fc8f5617181d8e4af75533f6",
+      "title": "Lateral quadratus lumborum block and intrathecal morphine after Caesarean delivery: interpreting the primary comparison. Comment on Br J Anaesth 2026; 137: 764-72.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228627/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "2f7708d16b7de93be4fb511f",
+      "title": "Deconstructing the sleep metaphor in modern anaesthesia.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228626/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "560d0dd4d7baba42ee88d211",
+      "title": "Intraoperative corticosteroid administration and postoperative pulmonary complications: clarifying effect estimates and residual confounding for antiemetic-dose corticosteroids. Comment on Br J Anaesth 2026; 137: 1523-31.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228625/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "26d83a7be1054f57cf6e2550",
+      "title": "Individualised positive end-expiratory pressure to minimise driving pressure and postoperative pulmonary complications in minimally invasive thoracic and abdominal surgery. Comment on Br J Anaesth 2026; 137: 231-43.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228624/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "cc17b4fdc6c61f18377c743c",
+      "title": "Effects of fentanyl on diaphragm muscle Young's modulus in patients undergoing knee arthroplasty: distinguishing changes in level from changes in range of diaphragm stiffness. Comment on Br J Anaesth 2026; 137: 858-67.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228623/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "bc0ff30c0a69c05c47d351ca",
+      "title": "Impact of preadmission functional status on intensive care patient outcomes. Comment on Br J Anaesth 2026; 137: 1404-17.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228622/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "5cd09609e90980dd7bb8de92",
+      "title": "Open versus closed-loop analysis: simulation of the opioid utility function for fentanyl.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228621/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "c5a8dd35c1a9411c35b9fb36",
+      "title": "Preoperative cannabis use and postoperative nausea and vomiting following total hip and knee arthroplasty.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228554/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "acd051cba8e704018018aefa",
+      "title": "Rebound pain and postoperative pain trajectories following pediatric calcaneal osteotomy.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228553/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -5137,17 +5247,6 @@
       "summary": "",
       "category": "Safety",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "70460f0fb62dc2f20dff0911",
-      "title": "Donate through a Donor Advised Fund (DAF)",
-      "source": "WFSA",
-      "date": "2026-09-24T12:24:50+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94eHhxa1BHSHVvS0lOY05ERk1SQllqaGw2OFpUNHpGaUVkaVhqYlQtR3JydTl2SnQ1dkJ2ZDFLLVRpRHBaWDJPRVp3Q2hSRDdBODh1VmVpOEpPVkotU01HTU95TDdzRzlkZTBXNnM4MA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5161,19 +5260,19 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 10 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "ASA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
-      "status": "Index available · 1 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "OAA",
-      "status": "Index available · 1 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "APAGBI",
@@ -5185,7 +5284,7 @@
     },
     {
       "name": "APSF",
-      "status": "Index available · 5 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "ANZCA",
@@ -5193,7 +5292,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
