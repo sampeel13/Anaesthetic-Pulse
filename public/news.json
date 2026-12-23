@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:29:46.570903+00:00",
+  "updated": "2026-12-23T07:34:17.964558+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -30,6 +30,17 @@
       "date": "2026-12-22T14:07:06+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDF4WXMxaFA2OEo0WG9rMXFNVlpYWktERlRrdm9vcjlJS1hUR01uTHJBYVR5NGpjVnM5V3o2SlVLUGxuTXRRV2p1V1lFMUF3WU8wSUoyaURIWEx1VkNta0hJemxjdUNYQWZ3YmtyV3VzWEdJNkxySVlEMlJjQVVOemxkWGlGN01ER1ZGcw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "ee78572639ea21bf35dd28b0",
+      "title": "Guidance notes for examiners e-learning module by",
+      "source": "ESAIC",
+      "date": "2026-12-22T13:15:32+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDE3U3JTSWNJWEFFZjFWRXZLNmhOQkN2RG5kSUJacE1xdVBsQ1RtYnQtQmhCTGlIaXlBR3BDNVRQZmdqUDItcUx1SVhDMkdBSGtxNl9aVUxYam95ZkVZSWpyWlZzczYxMmlWdkVsSUlFUk5yZl9hcmt1VmxoOFRFS1EyNWxESVdielJaRXFrUjBvX2dreExKNWhtMk8zcXo1TmdEOGtRSnpWU28zYTgzM0M0Qlkxel9nYWpqa2NyRWNpeTZ1V3hkVGVtNUdVMkRRdVBtZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3533,17 +3544,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "1dfe815aab444e228dbdd681",
-      "title": "Webinar: Oxygen Is More Than a Commodity: Building Safe and Sustainable Oxygen Systems",
-      "source": "WFSA",
-      "date": "2026-11-18T12:05:45+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1FuXzVkOEhVWEtYcFBkOS10Mk1aSlk1OVV0QnRrSmFLNDF2VUNKeGJMLVMyVDRFRk93TDVlTzZsem9kSzNVbG1pM3hSaWctZzBnSjM5QUN1RUZ6WVE2dmJyRHRiM2luRktvYTBEczR3dTlqOUxMTmtsTjMzZnhEMFVMeFJtOHcyQXQ5dGZpa25Zb3gxd2xQRWZZVDdFQWtVX2k0V3JnZ0xGZWVVNFBReWtqY2Q?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "37317e1d775ad3553fc0dd78",
       "title": "NCAPC Local Collaborative Leads",
       "source": "CPOC",
@@ -3605,6 +3605,17 @@
       "date": "2026-11-18T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEFFMllFV0lqa21lRUp5cW1sWEtaX2FRS0pIR2FKMEhodTZ1Nm5UdzVhdUtGTE9BYlFWR3VsYUN5cWdqd2ZPbjNOUHQwd0Z3VDVqemw4V3NGTUNXMTMwOGhhUWVsX2NLM0I2Rlo2U0g3VzJCV0Y4Z0x4MlI4akRkb0gwc2FSUQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1dfe815aab444e228dbdd681",
+      "title": "Webinar: Oxygen Is More Than a Commodity: Building Safe and Sustainable Oxygen Systems",
+      "source": "WFSA",
+      "date": "2026-11-17T21:56:01+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX05vRGNuTVROcnE2TWg5Tml3VVhPOWpnd1NlYWgyUDBadGdOckQ5OFlXTjNtbnRUNWVGbDVfX1ZsUGtweUxFV1pxMlhscjRKcHBLZzlDeFp4YjNYYmxpQTJKTHJFT2RFcTVoVWhSZnRMRkV0dGluWWZmdVJ0cGdla0VvVm1ULXVfZVpZY3VRVDBhOHJsZU5sX2hpSzZ2R0VzQk42RVdVYl9CYnBRcUpjNQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5137,39 +5148,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "16ab7d32caa7cf70c52b5fbb",
-      "title": "Congratulations to the 2026 Mentoring Excellence in Research Awardee and the Newest Members of ARMA!",
-      "source": "ASA",
-      "date": "2026-09-24T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYmNEZGFVUDlZRGVUZVByY2pSc0psWldDLThIcmtneVR4TUZPTXVzcGR1NEYxS0pIcUZfZjNDUm9PcnFzZ2o0NzFzOUNnVmloTmVlcXdfT2ZLSGFQUFVjNGQ5STRwdDNReDRxeTUxSFVCOEJQUkZqVDBJUDk?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "1511ad1e8b3475e33e2fd8e6",
-      "title": "WCA2026 Abstract Book is Now Available",
-      "source": "WFSA",
-      "date": "2026-09-24T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWktzTy04S0JEYTFoaHVqcVRtNWVzNVQ0R082ZVBwS3QzU3FkNTNhcEdLTEc1aFVSTHVibDQwZnFrNmhHQWJ0djUzR3dwd1d1RlNHQzNTTWtBQUtpSVJ2WjRxQjZrNDZZSjBqMw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "3fcff0da023833eb84200586",
-      "title": "2026 Annual Meeting of Taiwan Society of Anesthesiologists and the International Conference",
-      "source": "WFSA",
-      "date": "2026-09-24T01:36:39+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeHo4NGlrRTRFUkh1S3JXbTl0Z3dDRVpicVYxMU1kZWhwRm9wYTQ1bHFGV21tWFI4c1l3SE80OTFlOVd0bDRxUjZtcGhaU0JiVm1kNXBFeWIyZEVKZEhnc0ptR2RKVjdBa1d0bzFKWUE0cDBRVjJ6YVdNdE1jY1ZuT1l1YkZnb1BDbFF5cktmX0tIVzNiZ09uOVU3MjB0TGpQaWJwV0JhZ0VBRW5Hc2ltMldxR1h5dnNGVkE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5187,7 +5165,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -5207,7 +5185,7 @@
     },
     {
       "name": "APSF",
-      "status": "Index available · 4 items (coverage not guaranteed)"
+      "status": "Index available · 5 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
@@ -5215,7 +5193,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
