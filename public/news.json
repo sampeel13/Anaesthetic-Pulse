@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-23T19:16:25.320604+00:00",
+  "updated": "2026-12-24T01:29:10.623137+00:00",
   "items": [
+    {
+      "id": "c97ace4c8fef2cee8fa0f3c9",
+      "title": "Review",
+      "source": "WFSA",
+      "date": "2026-12-23T19:05:04+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzN6THZlSS1rNUNTeGVrLWlhRHFkaC1pSHE2aWxnZEU3bGkwNHNMWnFMRGZ4dWU1Skx0U0FhWEgxLTNGNXJMdV9DQzNnR0E3R1BWOUlPVlNnS3lwMFN4VEV2NHRTWFVLLXFyS0hkY3RNT1VPTVl6M2tKWG5rd3BiblhUdUNub1A3M0R6MHNTZ3VKbmltMnpsV1RjWlB0QmRCcEtfQm4tMlFXNzQxd1BveFB5cGxIbGZ3WGZNaVdKbW5Rd0ZvbWVwQUxXQmo4RW5Dems5TUVSZ05aVUM0cWFIcg?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -46,6 +57,61 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "11e0f3c57adf2ef5f84b589d",
+      "title": "Guest Editorial: Anaesthesiology along the patient pathway: Expanding our scope and strengthening our impact",
+      "source": "WFSA",
+      "date": "2026-12-23T08:15:03+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMm11QTA3MmpNWHZSNDBuVXpxb1ZRZ0J4RW5pemhuaWpVVDNkUU5qaGxneklPenJ5cGZ5aC00RzhPaXRzTTdIT19sdlBZMmlqX0t6aXJnalZxNGx4TU5hUUVhZGFKMnJCT2REY0ZPS2R1SjdnOUFwU1IzRmxaSGhwSWNQbXg3eGt4cXA1TDFNYk0tZThrekVhaUktc01HbXVNd2d6cjRwY3Bjc3RUZmRHRE14My1FcDB6VU5yZXpteHE5c1RhR1RRVnJ4NE5CNnczbDlabm9ITUtWNWFrYlN3ZkFjalc4UWFUM2l4Y19ZOVJQMmdENmVHeU9Rel9lM0l2UHE1a2tFdU1mb2RCdERGcEFoTVF5dE80bnhpdA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1b1150a889644d72e9c7c59b",
+      "title": "Volume 43: How regional anaesthesia is changing recovery in cardiac surgery",
+      "source": "WFSA",
+      "date": "2026-12-23T06:21:01+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcUNFaW1GRU9veWxORGxjV2lFYWdKOFV2R1ZyOElfZHVEeFdGSU52SGlVU19QRU8yZHZZZWFaeEZYTVBSRThjNExRQmYxaGVzbUpNQklGVFRHWkJiTUEzNjJ0Z2N1NFVWOGk5NGxDSEVnaTYzb0lxN2tQak1mUUdxcmxPc0lheTk3ay1Lbm0tOGMzQlhsaTlDSDJBUXBySWtMVU9kYTRxSGlTWGI5YW5pLVdYZzh2bndIMS1OV1BVTVFVd1Y3bjg1X1pGOFYwUkFvUi16ZXJUaWhMT2dhb2F3UXBxV2M?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "572c22f2713ca4c1be7fbc83",
+      "title": "Volume 43: Why, when, and how to use hand hygiene in the operating room",
+      "source": "WFSA",
+      "date": "2026-12-23T06:20:40+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS3lYSUpTUDF5QzJpZzVHYlZwbGZ1blRLaFEzcHNtN1BkNVMydjVtN2lhaGh1LXZQcElXc3B2UGk3UHJrMElWU2dCdjVPTEtCMWhkVnk3YWJMajZuWnBDNjRyZHNsZ1QxdlA0TzJwVUYwT3A2ajdJOUNzR0RkTkU5M1NNSlUtT3VQaFNQQ2Q4RmtCdmczMW1Gejl1bmxFaFF1cTR4U004dE9Gb2RPcWstaHhjeG1vZmNLYlFoOGFJT01vTVFLNGllVTVmTm52WUFaQzlmaUdMQVNzVjhV?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "2de493e334e013d8bad377c4",
+      "title": "Volume 43: Personalised peri-airway care continuum: Next evolution of airway management",
+      "source": "WFSA",
+      "date": "2026-12-23T04:54:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZWwwOFVhbXFGbTEwdFhJWFlGdzkyTzRGbXBtZkF6N2xEM09IMnBGVEpRa0ItYmx2dFdNRHpMeWdOd3V1SzRKR0pJNzI4aWVLUTVQOS1kN2tkMGZGVmNTLWljNkUxSk9UYUZ3N2V6MHIwTUxib2FjZjhLU3lqTlRnYzhELWxndlNLTXN1X1doek00SWVfa2tKZS01YjAxaHVONWxlQmh1RHhwVXp4S1plOWFJUHM0Z0J6QzFZWWZNdkhILURnV0w3MEJKUFhTckpzX0xVVkttaENOcDlBM05PT3BXSTAwZk4tamZ0eVBwalV0SWM?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "02d4ffe5d0a04c3cd8223530",
+      "title": "Volume 43: Editorial: A reflection by the past Editor-in-Chief",
+      "source": "WFSA",
+      "date": "2026-12-23T02:59:16+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXhvUWpqSV9vWmJrdzRWVkZ1bjFKRXRxVEg1eVNNOFpUanZFNlNwVzZWMDQzUVNQeUlQTEo2SkZ5bzhiUTJvRHFOQzlLWnB0LW1LWGxGbnBQa3VGZzVWSXBnVWd2UDZZUXZVUDBEREdfS21ocjdPMjNPQ3dJbkhmQ1pPMllILURORndmdEUtNkZHMFJQX1FqeU5vT0lYV0g4RHp6WlNLUTVsclByLWpPVDV1amhFOHB0RlI1ZXczQVNJZXA1OWx1eEtMZk9sOEI0bnc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "e818535e0ba530a7cf4d863a",
       "title": "Volume 43 – Anaesthesiology along the patient pathway",
       "source": "WFSA",
@@ -55,6 +121,17 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "de8f8f8d4b53ab6512fdcaaf",
+      "title": "Ultrasound assessment of residual gastric content in fasted patients prescribed glucagon-like peptide-1 receptor agonists: a systematic review and meta-analysis.",
+      "source": "Anaesthesia",
+      "date": "2026-12-23T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230715/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "5052597f396d65b1f46c0326",
@@ -286,6 +363,204 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "6546d6dd8ba3efdccade84b5",
+      "title": "Vitamin D receptor agonism modulates spinal neuroinflammation via IL-34 to attenuate chronic postsurgical pain in rats.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42849931/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "eb76d21843631d28235140c9",
+      "title": "Lumbar epidural abscess complicated by vertebral osteomyelitis following the MILD procedure.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126636/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "d01989565ee2917df9638d4a",
+      "title": "Bleeding complications associated with indwelling epidural catheters in patients under antithrombotic therapy.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126635/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "3c69cf316bacd32b55bbb675",
+      "title": "Ropivacaine-induced local anesthetic systemic toxicity: a 29-year narrative review of published cases.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126633/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "c087232f8ee143c7eb648f11",
+      "title": "STING signaling in the DRG and spinal cord contributes to bone cancer-induced mirror-image pain.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113324/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "aac0a6dd2c4d97e39b2fb395",
+      "title": "Effect of esketamine on postoperative sleep disturbance in patients undergoing spine surgery: a randomized, double-blinded, placebo-controlled clinical trial.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078575/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "97e19d822bc7799bd2e9bb94",
+      "title": "Evaluating the analgesic effectiveness of erector spinae plane block for patients undergoing cardiac surgery: a systematic review and meta-analysis of randomized trials.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039646/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "76ac06d9b58e11b709ab5c68",
+      "title": "Maximum dose recommendations for local anesthetics: a scoping review.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43039644/",
+      "summary": "",
+      "category": "Guidelines",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "87029d9f446a4ed4c3cf782f",
+      "title": "Beyond the blind epidural: sensing, robotics, and artificial intelligence for safer neuraxial anesthesia.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025897/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "cc88b743342b21bae9a7764a",
+      "title": "Association between cerebrospinal fluid confirmation during attempted combined spinal-epidural placement and documented early neuraxial analgesic failure: a retrospective cohort study.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025896/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "0132dabf64c75860802ec7d3",
+      "title": "Social determinants of health and outcomes after spinal cord stimulation: a retrospective cohort study.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994956/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "f485f75276e74675f817749d",
+      "title": "Fluid dynamics of local anesthetic spread: a hypothesis-generating review.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42982518/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "f6113fc40d124c86c93c4621",
+      "title": "Assessment of preoperative gastric content with ultrasound in patients taking GLP-1 receptor agonists: an observational, multicenter, cross-sectional study.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42977488/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "d68c7911662da722c3c4cf16",
+      "title": "C2 suboccipital plane block (SOB-C2) for cervicogenic headache: a cadaveric study.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42977487/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "b8a4abdd80b3ad9cc0766ecb",
+      "title": "Prevalence and intensity of chronic postsurgical pain after cranial surgery: a systematic review and meta-analysis of randomized and non-randomized studies.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42971721/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "9ff72e9cc10b052c765660b7",
+      "title": "Reporting of commercial involvement and the direction of stated conclusions in the neuromodulation-for-pain literature: a meta-research study of 896 publications.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42957169/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "fe76ef370ab8bf2212dc2a98",
+      "title": "Post-market device experience reports of dorsal root ganglion stimulation: a 10-year retrospective analysis of the FDA MAUDE database.",
+      "source": "Regional anesthesia and pain medicine",
+      "date": "2026-12-22T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42933844/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "1c8d708886f89bd7edf93885",
+      "title": "Part II Examination",
+      "source": "ESAIC",
+      "date": "2026-12-21T22:59:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xUDBrbTE2VTZleWJpMERtQUpnM1A4aGlMS1dlRE43WVhfV0hOWUdHdVFjMHFveklzT2hWWHNZUTVHX1VTV2hxeDc3UkU4a3ExUHdaV1lXdDJoektEeHNiYW05ZFl6X3VnUjVrTlBOR0tYdw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
     },
     {
       "id": "3d960cfcbf1796c2c331bab4",
@@ -1366,10 +1641,21 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "a825e9ba675904e520b524b4",
+      "title": "Annual College Tutors' Meeting 2027",
+      "source": "RCoA",
+      "date": "2026-12-11T09:14:38+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NQWE2S1pmVTBZZ2RuaDB5aFpyYXZrVjFQeXU3SDhFMHU4MmZ5UmF2TVJLZHQ1RDRmUF92aVIzUTlfYjlJazFIS3FXVzBoUk1kMEx1aVhmLWVRQkVxYXl1YVVwWm5kT1BTMFZXV1BjVnl4UQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c06ee66be359f481e7a56439",
       "title": "Australian study shows up to a third of overnight trainee doctor shifts results in impaired awareness for driving home",
       "source": "Association of Anaesthetists",
-      "date": "2026-12-11T13:28:28+00:00",
+      "date": "2026-12-11T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPX3Z0azdWVTVGVlJpbDlPdlNjaS1WdFJMX1B5U2ZVb2Rwc3BUZk1iN09EOVBwcDc5UUZuTWgyNkJldXp3ZS1DNncyRjVqQjdBaGd6NmtrSS1kRHNiWENEVmZSOS15SFp3NVdMZGpQMjI0N2Y0bnN0bEVJS0gyZ0Y4a3BUNzdIUG9sZEY4TXFUaFpPdlhTdXlBMkZlMElkWlk2WnQtb0RQejIwSjJSNGxFR0ItZHBvTXpNa0ctVVl1WU1FdjVBVTM2NzNGMVI0ZlMzYTlwUTJYa1ZCUlA5UkhoSHc5bGxjaVRjeTBmdWwyMU1oX2pKd09UdHpHSGVMLWpMRE1XTmxBNXZHLVBHZS1Gd0VBVlpfNUVKZUJJV1ZPWldwWVRyRHpFWFBHTElDSGhsQVRjcHlDVUVieHdOWkZnR1h6WQ?oc=5",
       "summary": "",
@@ -1380,20 +1666,9 @@
       "id": "069dfc18c0b3428a46ea7ba9",
       "title": "Applications Open: 2027 Thoracic Anaesthesia Fellowship, New Delhi, India",
       "source": "WFSA",
-      "date": "2026-12-11T12:15:07+00:00",
+      "date": "2026-12-11T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbTV1UE1qeGcxeEIzS2FKUHM4YTBYaU1BT3hoOWIyU01nRmFBM1FCVjlYbGUxMmw2R1NHTVRHMHVlLUxJaXZzWHlGZGU5bzNmck5vSXl0M3pZc052T01CSEQ3a2NLSmtmYTR4dC1jUGxFMzJmZmp5c2pPWmtaa2RoQlpWNFROWEpZZjd4c2pNeHlqTVp2cmZmZ3UzOA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "a825e9ba675904e520b524b4",
-      "title": "Annual College Tutors' Meeting 2027",
-      "source": "RCoA",
-      "date": "2026-12-11T09:14:38+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NQWE2S1pmVTBZZ2RuaDB5aFpyYXZrVjFQeXU3SDhFMHU4MmZ5UmF2TVJLZHQ1RDRmUF92aVIzUTlfYjlJazFIS3FXVzBoUk1kMEx1aVhmLWVRQkVxYXl1YVVwWm5kT1BTMFZXV1BjVnl4UQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2565,17 +2840,6 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "6546d6dd8ba3efdccade84b5",
-      "title": "Vitamin D receptor agonism modulates spinal neuroinflammation via IL-34 to attenuate chronic postsurgical pain in rats.",
-      "source": "Regional anesthesia and pain medicine",
-      "date": "2026-12-04T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42849931/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
       "id": "0355431fafdc635ccfecaaa3",
       "title": "Treatment gaps for opioid use disorder among commercially insured US surgical patients, 2016-2022.",
       "source": "Regional anesthesia and pain medicine",
@@ -3038,45 +3302,12 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "eb76d21843631d28235140c9",
-      "title": "Lumbar epidural abscess complicated by vertebral osteomyelitis following the MILD procedure.",
-      "source": "Regional anesthesia and pain medicine",
-      "date": "2026-12-02T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126636/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "d01989565ee2917df9638d4a",
-      "title": "Bleeding complications associated with indwelling epidural catheters in patients under antithrombotic therapy.",
-      "source": "Regional anesthesia and pain medicine",
-      "date": "2026-12-02T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126635/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
       "id": "e2517171a2f302498b0d9be5",
       "title": "Long-term neuropathic symptoms after cryoneurolysis for pectus excavatum repair: the freeze, the surgery, or the bar?",
       "source": "Regional anesthesia and pain medicine",
       "date": "2026-12-02T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126634/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "3c69cf316bacd32b55bbb675",
-      "title": "Ropivacaine-induced local anesthetic systemic toxicity: a 29-year narrative review of published cases.",
-      "source": "Regional anesthesia and pain medicine",
-      "date": "2026-12-02T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126633/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -3374,17 +3605,6 @@
       "date": "2026-11-30T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43113325/",
-      "summary": "",
-      "category": "Research",
-      "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "c087232f8ee143c7eb648f11",
-      "title": "STING signaling in the DRG and spinal cord contributes to bone cancer-induced mirror-image pain.",
-      "source": "Regional anesthesia and pain medicine",
-      "date": "2026-11-30T00:00:00+00:00",
-      "dateLabel": "First publication date",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43113324/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -3836,6 +4056,17 @@
       "date": "2026-11-16T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IcEVHUjNhU1ZnYkMxa2UtOHRpdzlXemZ2RDRCb0llWm9MaUNPYy1rNFV0MEF4WUdadFNlMUNoaXhmRDJ2MEpzXzNMWG00aHVqUm5YQkI3V0tNTlNtbXQyNG1qYWplQk9nVHFBOTBsZkdpVTh1bUUwWTg0Ymw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "ee8250fb76e094b34b471f13",
+      "title": "Evidence",
+      "source": "CPOC",
+      "date": "2026-11-16T03:20:04+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93RUdJTFM2RXNpTDhWZXQ1RkZRQ0R6S3JpMHp1N2VNODZTaHNBUEU0czNLVERPZXM3WnNrLUJxT21PNkVnSDJOQVk4Tk1nRnU4Qy1hMDAtMA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4737,7 +4968,7 @@
       "source": "ASA",
       "date": "2026-10-17T07:00:00+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjk0QVFyNDdrVDFnZ1QwWG4wNXpuOXhQdTZ1SjFQVlRfNWdObER6Q3dqQkptUFlsRmRKSlJtN0hZRW9mVno1ZExnS3dJaG9sMUNTZmtsMXhvRG9aZ3pWS0xEbzItdXdtYjgtN2pVVmVQRzBudlVCQ0lNNXgtRTI1NTVqbElRUDl3aWx4TnYweklRaHFab0dQR0ZPNzlpRkRLREVFYnlReFFka3E4VVNCY2E3UHpIY0s0dXpvX1VNWGE1aWltYzcwZUl3MA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0V2TkNobFY3ampydGpOWEF5OTJiQy1neHNGNll5bWJSS29ydTJYOUlxak5pM1lhWVZYNXhLUDZwUlFna18ybVZjNGlmNk1vaHdNalpBVkY1aEdZS2d0TWlCbUFWWXBWWjRhWDQ0ajVqa0ZkakVZUnFxaWZoZ016cHFmdHctUnRFbEZ5QUdLMllDV3M2eDlPZERBTExlRGl3SnRFQjg3aDhSOWxnd184SnJvZlNyVmlSZmdHUTRHZWVvSlluZGc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5269,39 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "99435534c4fd7ba2d3760f27",
-      "title": "We're looking for a new lay trustee",
-      "source": "Association of Anaesthetists",
-      "date": "2026-09-28T12:16:33+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVW5EMmgtemJUdng4Rm5sZlYtZXRtZkJKekVySG9xdUJQdUxlNWhTVDNOVHJaZFRCM1d5T0VYdEl6LWJGQmZKZzVMenp1NjJKcThkQ25QX3ZqNDJHU01fQXNzeDE5cU9JUHZKQVlSeVlCb25Jei1ZMm5sNmRvR2U0ZHFpLXdxWVdvei04?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "c2668ee6e9a5e367b9d06895",
-      "title": "Trainees Committee Chair",
-      "source": "ESAIC",
-      "date": "2026-09-26T06:42:43+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqSjVYTVVOLUY5RUo3Q21VZ0llWXFpX0VNTno2UVVBOFhTT3F1bkxDRWxmcFBqMHFuc0ZMTld0WURQbkZTYVJJeUlGVktCam1WRFdEUHk3SkEteDQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "5cfb38849f088387aabe1ec8",
-      "title": "Safe surgery starts before the OR: reflections on World Patient Safety Day 2026",
-      "source": "WFSA",
-      "date": "2026-09-25T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNck1FMkl2Y21wS19IRnRDMktNMC1FV1lJbVBsREgzOEQwcDBxbWNkN1h6TTFQWjBHTGs3eXJoeVRRVnhLcnlPZi1FZC1oc3FQM1V0azVzNnlLcnc1dHdkcmJXbzFrUnZsZjR5YXlmRlRpd2VjWXR4VFRpdWk2QkRfdmMxektzWEYzUXNvZjZXQmxmUUtQRjFRcnFwY2o0TWZOeWdZOEVn?oc=5",
-      "summary": "",
-      "category": "Safety",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5311,11 +5509,11 @@
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 10 items (coverage not guaranteed)"
+      "status": "Index available · 11 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 11 items (coverage not guaranteed)"
+      "status": "Index available · 12 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -5331,7 +5529,7 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
@@ -5347,11 +5545,11 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 33 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 95 records"
+      "status": "Available · 100 records"
     }
   ]
 }
