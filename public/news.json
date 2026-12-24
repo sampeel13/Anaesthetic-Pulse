@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-24T01:29:10.623137+00:00",
+  "updated": "2026-12-24T07:34:13.979079+00:00",
   "items": [
+    {
+      "id": "405b1a1fadc27ffb5aa6bb8e",
+      "title": "Editorial",
+      "source": "WFSA",
+      "date": "2026-12-23T19:56:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX29ON2NaVUhfSzYxSnBGYU44Mjc4VzNIbUd5WVFNT3NWSnE5QU1KRWJwaERIaS14b2dhSERKS1A4OFpvOURzU29Wa1NvTnhKclJJN3NvTG9LMlVxc3V4SVJ3ZUNtMFBaZV9pdzNhaDlTLTBFaVlTdGFMalI5SDdLQk5CMWU1dE1BUzg5aXdCdDBLc3o4ZWcw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "c97ace4c8fef2cee8fa0f3c9",
       "title": "Review",
@@ -30,6 +41,17 @@
       "date": "2026-12-23T09:33:34+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlplbnJrOVE2NUtnSWJkSDh2dU5Yd2ptQ2p6andGUFdydmFVcFl0SThWLTRCOUNzN3ludmRXUWJqWE9Ea2FDWTVPdzFPQjExcF82bmk1WnFBNG05MlNYRGt2MEd2d2FYLVprWlc5VlRpSjdzVHZDNlFWdmwwSXNGMGtsc2JDQnM?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-23T09:21:40+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -132,17 +154,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-22T19:46:55+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "43519bf7c97778cbe785b11a",
@@ -932,6 +943,17 @@
       "date": "2026-12-18T23:36:37+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZVpUa0hPSmxIMVNaeVk5WWc4S3JUTlpSSDYzS3ppVHZHaTNvd1pDd2lJWkZZV0ZtTTNVSUZTd0YteHZYNXFOSnZhRlZ0Rkp2YWZwc1pQZzRiaTdiMWxWQmVzTjlxZlRoUHNiV0RmWFZSX05ybEdweEtzcXRoSnozQjJqZlhZZ08yT1ZVem5qSVlvVlV1cXVZSUhNdG5zNTllUmtyTVgzRVRyeVdSakFSTGhRZ21EZTBIRGxzYTEzVm9laU9UcldNNFEwQXd4a00wSkE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "5f35c7e269983ad2e93ce3ea",
+      "title": "Comparative Analysis of EEG Dynamics and Predictive Performance for... by Ms. ying zhao",
+      "source": "ASA",
+      "date": "2026-12-18T16:08:04+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVkgwRnk4TWE0QWhGRXdzM2Mwb2dGOFY3eHU2djNoN2Y1ZlBWUjFsMUlIeC1yN1dybEE2akZnZWxWaGJZOFdrRk1wTHlNblZXX3dlLUFtSVg2VVgyd1VEVldtTVBXMDhQVnBQcnZZRUhxX3FqYUlmbEU5U0pXTjJoODlIYy0xbWNKXzZtQ0JMdVBPX2haa2VBZjJ1MlhsNnBlSTlPbkNBY0FrUkRySDdoQnZwaS1YallraGZXYXRYM0l6X1JZSW1ab2tjUFZxQQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2791,6 +2813,17 @@
       "date": "2026-12-04T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeDNmRUNvbGRWaXhjNk5NdTQ1NEE2eTVXbFJtcHNzcldSVXhRRHJJLWk1OENTNlowMmMycXktbEVOOEM3U0tZbUJWTzJoM0xuRnljZ0lZODZPYlZIVzJhMUNDVlRPOFR2UTk4TUI2R1AtWUVhbER2eWtmTXR0Q0dvSVlmQ3FDY0dFMktmMTNKTEdldmFI?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "692a9c9070b236eeb7ddcbc6",
+      "title": "GPAS in conversation",
+      "source": "RCoA",
+      "date": "2026-12-04T05:20:45+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wYkhEYXhqNDR2dFNXNGk2NXpZY1RaWVhtb042akZ5REI0dUVfRU1lT3FEZzR6ZHhPRXZodGlqVWN1NGtVZXQtSktDTm84SzNIbFBLQjM5Z1JjcTdSV0cwR2N2N1hTeTBNOVpFbnZR?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5467,39 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d241e8618ef0726fa962d52a",
-      "title": "Masterclass in Statistics and Research Methodology 2027",
-      "source": "ESAIC",
-      "date": "2026-09-30T00:08:55+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjdRMGVNMk1abXBhcVBpeXcwY1lkUWVobVFrY2tTSnkzaEdUREZwV2NUNXlUY1FScFRsN3VMYlJab195YWNCZHlkRF80ZkNWM3hqdlRhN2xaNHVhYzVzeE8xZ05CTjRzendpeV9wYWIwdTBzTGVnZnpaZE8xX0tvRXVYN3A4V0pN?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "f876da1224fbfc5918fd6b19",
-      "title": "FASTING BEFORE SURGERY",
-      "source": "ANZCA",
-      "date": "2026-09-29T23:34:02+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQNENETHlFeTZROGRjZDZQd2JLcEJuMHV1Rm5zWUMxTFhuYjBmNDM5Szg0N196TGNfTTlLeTJBOV9UQkw5NVN4N1pVdE1LaVpQWVNtakJ0UWRrVzJHclU2WF9fbmxNZnQ4Yll3X1NUMDZvM1FmTXFGaTA2T2xlWFE3YU5nZXNESDlySjJBczhEVWE2Z1R0U194bk9XeW1TQUhLejkwUnBRMDhOcmVGYWo1OWZqOHZFZVU4N2hjVTlRWlhMaHhKV1pEc05odTVtTEFGWmVaYWRpR1BEVjBULW9wSnE3WExRYWlIQjZmRTNtYzEtWWhzSWNYV0kyT0RqQ09mWTRSb2w5QUViTWM2Tjlv?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "749758a5ade86bd967142a85",
-      "title": "Peri-operative management of patients having day surgery",
-      "source": "APAGBI",
-      "date": "2026-09-29T12:51:06+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQkpTNjFNN3hrSTU3SVVDaW1iVnRuQi00U2gwLVRra1N4bm9hR1RtWFNhYTVWRTNPNXFic3d2V2RrbzYyalNGZldpY3JQVXBrSTIySl9kWF80VVI3NTdXV0o4dVUyNmN6UjZLR3FhS0IyeEtIRlowYWFxeGxoMmZONnZxQ2JNNU5jaFdNNDRPSlZvS3E5VUI3dmhUUlpYb1RMOXMwY2tGdHZOamc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5513,7 +5513,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 12 items (coverage not guaranteed)"
+      "status": "Index available · 11 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -5545,7 +5545,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
