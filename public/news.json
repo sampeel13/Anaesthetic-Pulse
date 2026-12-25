@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:34:28.616897+00:00",
+  "updated": "2026-12-25T13:16:57.612262+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -74,6 +74,39 @@
       "date": "2026-12-24T00:00:00+00:00",
       "dateLabel": "First publication date",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43237471/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "0f8600a584eaa71f33c7d07b",
+      "title": "Perioperative discontinuation of SGLT2 inhibitors and cardiac complications after noncardiac surgery: addressing causal uncertainty. Br J Anaesth 2026; 137: 440-9.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-24T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241177/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "21650e9fec499e034719f51c",
+      "title": "Intrinsic credibility of statistically significant outcomes in anaesthesia and pain medicine trials.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-24T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241176/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "8194ff1093479e3fdaebe855",
+      "title": "Comparison of uncalibrated pulse power analysis with transpulmonary thermodilution cardiac output monitoring during hyperthermic intraperitoneal chemotherapy: accuracy, trending ability, and clinical context. Response to Br J Anaesth Advance access published on Nov 17, 2026, doi: 10.1016/j.bja.2026.09.029.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-24T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241175/",
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
@@ -197,6 +230,17 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS3lYSUpTUDF5QzJpZzVHYlZwbGZ1blRLaFEzcHNtN1BkNVMydjVtN2lhaGh1LXZQcElXc3B2UGk3UHJrMElWU2dCdjVPTEtCMWhkVnk3YWJMajZuWnBDNjRyZHNsZ1QxdlA0TzJwVUYwT3A2ajdJOUNzR0RkTkU5M1NNSlUtT3VQaFNQQ2Q4RmtCdmczMW1Gejl1bmxFaFF1cTR4U004dE9Gb2RPcWstaHhjeG1vZmNLYlFoOGFJT01vTVFLNGllVTVmTm52WUFaQzlmaUdMQVNzVjhV?oc=5",
       "summary": "",
       "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "a0831bea36e9a52f90bda683",
+      "title": "The use of cardiac arrest resuscitation mobile application® (CARMA) on adherence of clinical guidelines by medical students of the University Indonesia cardiac arrest simulation based cases: A randomised controlled trial study",
+      "source": "WFSA",
+      "date": "2026-12-23T05:48:22+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbU1XX2s5bzFLZ0N2TXZGYWNfamRqXzQ3QTlCVXVoRE44RWx5V0Rnb1UwRHJ0VFNtNU5ZaFpfQVkwNnN5bjBTcUNfd1VPWnBlVjFEOVh5UFNpVmNUZ21Ob0R6SHNBMGItQ0pOMWNvekdDTzNnS1p2VUNhWnRLY2Uyc0FDZG5sRTZnREV3NGVreEpkSjVHRFFqcmV3V044T0lnU2ZmV1ZSazBVNGlUWXE1d2pSMTlaYzZ4b0pPOUJVdi1qZnVXZlBOM2NrWjU5bW1ZZ0tVSURWZEkyUWh2N19VZDVGZjBIcEJhY1ZuOXBCVnBudGpHV0dRbWt3OUdoOV9iSVpidDBaOFN2YXVuNk54SmtDZU5aSGRQbHNXbnl5MUYxcWp2a05FcTlybExuLXJ2ZkM3WFdaQ095UDFXNXpsNmpLLXFyLXl4MTF4ZFkxSjkzUUhfeHNBOC1GUGlPVUhKY1lBaDhaYks2ZWVWazJnZFFpeEpSQ3QzdzlmMkxpa2JMRlMwTl9hMjItbFphUQ?oc=5",
+      "summary": "",
+      "category": "Guidelines",
       "linkLabel": "Open indexed source"
     },
     {
@@ -5095,6 +5139,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "fde18f132c452d4a3034b117",
+      "title": "Regional and rural workforce events",
+      "source": "ANZCA",
+      "date": "2026-10-18T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2VYc0M2OUdST1RWX055YlV0MHIyLVZ1dlVrRUhFTHo1TlUyeDRxYV9tbXlISVlyeHluMk9nelhtR3VMdHFfZjNjUWhSbUpDa2Q3X3FGN0RDR3puVHpLSzRtb1YzbW5VM09ua2dDTHU1QmpNd2labWdYZkNoMUJ6YXd2WVBhVUl0Rkx6cy13UUZsaVNnTWF6YVBXNWktR0p0Y2YyWGV2ZkVXbjRQQzIyczMxYw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "591fa5ce6f2523c792beba2e",
       "title": "Wearing Headphones During Surgery May Reduce Nausea and Vomiting Afterward",
       "source": "ASA",
@@ -5445,61 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "cbad63603009c8234d7ee708",
-      "title": "First national guideline launched to improve care for people with Parkinson’s having surgery",
-      "source": "CPOC",
-      "date": "2026-10-06T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2szQnlicmpHUnFzX2VJLUpWeGtUdHVXdlNieVFEd2V4NHhDMmRzQlhvWWdudk1JalBHSXJWaWVuRFpkTGprZXI4TGV4Q3NaSHpUNFZvOHdYd0EtcERpaGRxcGJFVUd5ZDR5VDdfdUZXaW43LU5JNXJGa3U0SkVtU2pZWGV1VEhucmR6UkVXMkVUcEJSNDB4WG9FbUtGOHNRQ3lhWExxdw?oc=5",
-      "summary": "",
-      "category": "Guidelines",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "c4f8eab22b7274ce98674c54",
-      "title": "Pain specialists call for shingles vaccine funding to prevent chronic pain",
-      "source": "ANZCA",
-      "date": "2026-10-06T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0tVamxsRVFCMHlvdENBVEZNUENrdHN1SG83NmJ5d0licWl2dHpYdmpiWU5uSUtPa18yZk1nSllzMUktMnhfOHM5QTF4c3dHek8zQ1liWVZoYXNZdHA1c1NvS1lqaW5UTVJEanVvbklUTENuU1AwQWtINnU2VUFXRXF5dTJDUHlHZjg1eTBnZkhNMjNnRnJTU3ZkWHJva21HMHVFbVlITkxLYXF6Slc1b2lnRFUwSjlaaWlnNmFldmVDQUdaY3VDeUVqWjM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "fd0f3429929c56a0bb41423c",
-      "title": "Paediatric Obesity: Implications for Anaesthesia",
-      "source": "WFSA",
-      "date": "2026-10-06T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORUJhVkhFT0FOTklVdkxKLWZhSzZ5Q1RpUjZSay1YX2VhdFM3SnJBekp4bVRrTk9wQ3lvb21FRjFKdGlYT0xkZHc0STJxQm5uWDZ1ek9HSnV4WDdlTTNRNk9VT2VsMGk2ZDVMb0oxWENPSzlYV01Cekw0RTdqVnBIQzhuX2N2MjNSc2Zr?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "43be7e1e454b776401cf3292",
-      "title": "Meet the SAS Committee: Dr Helena Smith",
-      "source": "RCoA",
-      "date": "2026-10-06T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMV1J3cmxlaTgxWWZsN3oxWEhUanJhd1BzeTRrVDFjVk9YdDZ6Z1BWWjRYT1p2VDlDM19lam9lTHhhczFYMHM0U2toNFpySmN6X1ZUZF8zN2ZpdDByZUNiUEdEbmZNRW1OSXc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "2cc5d38842d061d504c8b31c",
-      "title": "ASA PLUS: Personalized Learning + Unlimited Streaming",
-      "source": "ASA",
-      "date": "2026-10-06T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2o1OFkxcmRXcUZ3R0sySExaYnVTTFJ5QXYxNFFLdnNVcFpKNUxQNl90VlJHRVlDM2VyeVpqVW5HX2x1eGJGNWV1NmpDTG5OYjhZeG1yMk1ldEtvU2xyNFdTWENHTm5pbTNCU2tzcmNCR0FNaTJPQ1lxOEtUZ2ZiN19zV1JVVFNT?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5513,11 +5513,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 11 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 29 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
