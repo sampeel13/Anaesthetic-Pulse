@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-26T01:26:35.862434+00:00",
+  "updated": "2026-12-26T07:25:04.477578+00:00",
   "items": [
+    {
+      "id": "189f93c32ecaea6a684d9b52",
+      "title": "Research, grants and awards",
+      "source": "Association of Anaesthetists",
+      "date": "2026-12-25T20:53:25+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNaG1uT1A5bGNzbWxfUUJvZDZxN19BQzRlemVmT1l6X3k5cGpUc3dmNnZ3enJoVmo2U3U1NFpEZjNlYzFybWpMTWx1c3VBUEVVOFNoeGViTnEwaFNmaGp4SEtNMDhrTGVCMFJhcl9tVnNsbnJiTUZLbFRtd3RjNHFXV05qWU9MSWR4UzhnNWgyU092OVFLNWljNUFOUmMydkE4TlE1RW81MlA1RWtzeTBwelhaYUNRVEVxdnFRTS1oeVZ4UUF5cmY5VXp4ZnowNEFpOUFtMFdxMFFKQ051M2VPaC0tLUhKdjFmZXRZMFZTMVVLOFE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -126,9 +137,9 @@
       "id": "c97ace4c8fef2cee8fa0f3c9",
       "title": "Review",
       "source": "WFSA",
-      "date": "2026-12-23T19:01:29+00:00",
+      "date": "2026-12-23T19:05:04+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDNxQmNEVDV2T3doRGFhdmFUS3hteXduNDVvbkxPdzdfU3dtenNocU9HeWZUVEo1UFktdHBXOTFCZlhPN3dGM3lSMVJJU1RJSWpiLUg0SmFPcUpmZjY3S1g3NkdXY1BmUDBCQjhuWHV0emYtdG5GdHNwVzJfR2NVLUdudEpRQUdjaTVEMU5wdUdMVC1CY21QdmlYVWx1b3JQOGJsTEtNN2JEUjJWclF1dmlLRHVIOWs?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzN6THZlSS1rNUNTeGVrLWlhRHFkaC1pSHE2aWxnZEU3bGkwNHNMWnFMRGZ4dWU1Skx0U0FhWEgxLTNGNXJMdV9DQzNnR0E3R1BWOUlPVlNnS3lwMFN4VEV2NHRTWFVLLXFyS0hkY3RNT1VPTVl6M2tKWG5rd3BiblhUdUNub1A3M0R6MHNTZ3VKbmltMnpsV1RjWlB0QmRCcEtfQm4tMlFXNzQxd1BveFB5cGxIbGZ3WGZNaVdKbW5Rd0ZvbWVwQUxXQmo4RW5Dems5TUVSZ05aVUM0cWFIcg?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4138,6 +4149,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "d3ad3f7d2ae6975a3a2d8a5a",
+      "title": "Trust/ Health Board Hospital Country Lead First Name Lead Last Name",
+      "source": "CPOC",
+      "date": "2026-11-19T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHFISW1WTDdmOXZxS3REc2hlc3lScHlvX1hvQnZUVVRVbExFc2gxQlFJZ1NGeVBpWmp5X0I2TUZNeG5rRkN2VTU5dFRtRE4wejRyMnRyODFrS19OR2U3QjNTNk5kWlpTQkJCNG14ejNWVHJjX1J5d1RNVmE2VDBrYzhFN3J4Mlk3enVhNXhwQQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "e8bd3ddb462e8cec012eee44",
       "title": "APAGBI Membership",
       "source": "APAGBI",
@@ -5478,28 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "920fa03ed61274dc11b77439",
-      "title": "Anaesthesia gap assessment for the Dual Training Recognition Process",
-      "source": "ANZCA",
-      "date": "2026-10-07T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPa2FOclhHY2o0amRpNjVEcGVGTG9GWmpOQUFmWWtBaVlWcG1uS3RBUzVoZE1uOWJsZlk4aUZNa2dGOGNvYktQNy1LTlVfMkhmYXZHeHFuQm1kM1ZPOUh1aEVocUpuSFBKU3d1ZEdzY0I4M0htSjRZVEhQTF9XVUlYV3VqTFB0UVBFdmczNU5RYzBZU3FYWVZ0OS1JNGlkWFlPaUFtVWFuQkRyR1BCTW5sQnBqZUFIYkhmaUNvcTB2a2duakxmRzVIYVBQbzRTQXBxbl96V1ZSV2lqLTlYUEh5Ym9zTVk2NTRQU3NQMEFQSTUxeGRFQUQzYm1kRmNLcmt5dDU4anVvMVVXU09IaHhRbi1TTTFVLXR0b3pRU01GMzc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "3bd4d13ae364f00830591fe6",
-      "title": "Meet the SAS Committee: Dr Ashwini Keshkamat",
-      "source": "RCoA",
-      "date": "2026-10-07T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lMU5pTkotaW94dWQ4OGlwLW5vUmFxcGpsV0t5NUNZVTNKTTVkZjVKN0Y2THlHUXNTck44OGNOUk9ZSVl3WXFWdDBLVUJPQzg4d0xQZklybjY3VzhwVF8wUzZtZ2QxbWxkVUc2Tk5IWEI?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5509,7 +5509,7 @@
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 11 items (coverage not guaranteed)"
+      "status": "Index available · 12 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
@@ -5517,7 +5517,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 27 items (coverage not guaranteed)"
+      "status": "Index available · 26 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -5533,7 +5533,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 17 items (coverage not guaranteed)"
+      "status": "Index available · 18 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
