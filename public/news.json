@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T19:04:40.736883+00:00",
+  "updated": "2026-12-27T01:26:57.644246+00:00",
   "items": [
+    {
+      "id": "7d5553d03cee66f1515ec41d",
+      "title": "2027 SPANZA/APAGBI Annual Scientific Meeting",
+      "source": "APAGBI",
+      "date": "2026-12-26T20:28:58+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUdkYXB4NEVGRGYydElqTmcwbUZ3NGNsS1VBdjVrckY0QS1qVlVyc2xqalMwWUh1Mm1VcG10OTQ4ZWNic2M1R3ItcUpKbDBUWFV3OHpQdkZtV2VIOUNWSHZzYWcyT2F3MlhBMW5BUG9QMW1hNlU4c3NsNjlJNTQ2WXppaw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "9761ada4a2b62b3332cadc01",
+      "title": "Building a Portfolio Career in Paediatric Anaesthesia",
+      "source": "APAGBI",
+      "date": "2026-12-26T20:28:58+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFdfVXg0TUl5bnBla0l2OHF2VDFmUjY3NkQ2WVNNWWJ3Z0ZNbFVFaUdpYVBoNEtHd0ZIZWdTLVBzeUZYOWZ3OF9sYldTMzF0WmM0T2UtX1BjWGJZZ3UtSHE0NDBjUnVKdldYaVIyZ3VBSFNEZnpKWnkwblFPU3NCYXVEMUozNkJCN1NHRXY3TQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -5478,28 +5500,6 @@
       "summary": "",
       "category": "Guidelines",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "3622ea2d722e184d3fcb7e8d",
-      "title": "Step forward: leadership tips for SAS doctors",
-      "source": "Association of Anaesthetists",
-      "date": "2026-10-07T09:37:45+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkUtUWxKbHdiVml0aldxRW9RNXVSel9TZldfTVdqNWl3c29lcHRRdVBFbnhxRTdfbW9GN2dyQkpxNk5wTWZCWWlMY0lmNUxKY1NUZEFYUVNveUZQdGVTb0NNa2hRYy1sRm9yRVhjbXNBUTdSWk9mMEJBdEtleklVQzBKaGsxQW0zMTJaVFYyTURCUE1mbS11Wg?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d2bc8866616207f23f57c42a",
-      "title": "The Glaucomfleckens’ Medical Creator Manual – ASA Edition",
-      "source": "ASA",
-      "date": "2026-10-07T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvWWx0T1Vwd0xBYlYtZlRpb0RTb1QwbEZWWkxuVEhLY05LZFZzN3JlWVI4LUN1Vjg1U3ZhVzFyM1AyVTVBR0ZneDgwZFUxbjU5WmtteXAxclVDZ1JB?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5529,7 +5529,7 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 12 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
