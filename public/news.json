@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-27T01:26:57.644246+00:00",
+  "updated": "2026-12-27T07:24:20.223132+00:00",
   "items": [
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-26T22:20:40+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "7d5553d03cee66f1515ec41d",
       "title": "2027 SPANZA/APAGBI Annual Scientific Meeting",
@@ -195,17 +206,6 @@
       "date": "2026-12-23T09:33:34+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlplbnJrOVE2NUtnSWJkSDh2dU5Yd2ptQ2p6andGUFdydmFVcFl0SThWLTRCOUNzN3ludmRXUWJqWE9Ea2FDWTVPdzFPQjExcF82bmk1WnFBNG05MlNYRGt2MEd2d2FYLVprWlc5VlRpSjdzVHZDNlFWdmwwSXNGMGtsc2JDQnM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-23T09:21:40+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3643,6 +3643,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "d3ad3f7d2ae6975a3a2d8a5a",
+      "title": "Trust/ Health Board Hospital Country Lead First Name Lead Last Name",
+      "source": "CPOC",
+      "date": "2026-12-01T13:20:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHFISW1WTDdmOXZxS3REc2hlc3lScHlvX1hvQnZUVVRVbExFc2gxQlFJZ1NGeVBpWmp5X0I2TUZNeG5rRkN2VTU5dFRtRE4wejRyMnRyODFrS19OR2U3QjNTNk5kWlpTQkJCNG14ejNWVHJjX1J5d1RNVmE2VDBrYzhFN3J4Mlk3enVhNXhwQQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c6e330a2acfd26ae90c224a9",
       "title": "Country Eligible for EDAIC Part II Not eligible for EDAIC Part II",
       "source": "ESAIC",
@@ -4166,17 +4177,6 @@
       "date": "2026-11-19T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmZfZGh6N08yUnk3eDloN0NZSWZLTzljMHB4ZFNoVElfaUVXbzMwVGdaamU0QmdEVGRvV1V4TWhhZ1lRajJUd043MHpvbENkQzU2bmJ5dUVVNEpqeHJGME9UY1lqaHBnMjQtbHhSTUEydF81SlFtZDBZSU9RVk5NTlJVdTFkbWRGVEhhVjZtaWFOR2FOTGpGWlFxM1J5WVNRZ1hKbXd5WGV3eW84VVNsR2lxUnI2QTRDUHdmenFWMDNYUjZ5eXJaeTZwb2tkRldFSWtEN19GMUYzU0l5Y3JLTERR?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d3ad3f7d2ae6975a3a2d8a5a",
-      "title": "Trust/ Health Board Hospital Country Lead First Name Lead Last Name",
-      "source": "CPOC",
-      "date": "2026-11-19T08:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVHFISW1WTDdmOXZxS3REc2hlc3lScHlvX1hvQnZUVVRVbExFc2gxQlFJZ1NGeVBpWmp5X0I2TUZNeG5rRkN2VTU5dFRtRE4wejRyMnRyODFrS19OR2U3QjNTNk5kWlpTQkJCNG14ejNWVHJjX1J5d1RNVmE2VDBrYzhFN3J4Mlk3enVhNXhwQQ?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5491,14 +5491,14 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "d702a373f76b7ff85103f09c",
-      "title": "Clinical Guideline for Perioperative Care of people with Parkinson’s Disease",
-      "source": "CPOC",
-      "date": "2026-10-07T12:31:48+00:00",
+      "id": "3b63da0dbab5bcb8edefcf36",
+      "title": "Physician Organizations Oppose Legislation That Gives Health Insurers Unilateral Control Over Out-of-Network Payments",
+      "source": "ASA",
+      "date": "2026-10-08T07:00:00+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMTJlaHdpaGZ2NEhrcEhfaXRYa01ZYWlPcFg4WVlzdmpEd01HTi0tUjhmekNEanhzLTdWRHk2Und4alRSYnBMcUtrMEVIcEdMNnAwb184R0ZLVnpzMjVFeFo1UzBKNkZqTUlGWVBMeHNGV2ZzdlBDdXZKamJ3Rl9EMklsNktZdl9mOXJJbDNhWlFyLWVEcWJFNWlzN2dlOTdkY21lQjE4RERFaEwzaDFkSjh1ZEdrMGNBOGJLcU42ZzVUUTMxaGhRN0tkTS1ub3RQNGkybnc1a3NLcC03bWtUaDdBNHBuc0NjazlDT0JqakdaOEFpNDBF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbTV1amdiT29fdi1GMVRCUzFjaFRPQnJWYkYxeWR3WGgyRlJsMFlxa3UwT2lWeW9HYnZkUHhtMHByZmhTUXkyX0RGOVVQT3NuUHFFZEhfcUV1NUN2YmRMWHpuSHRlVF9fUllJUGZyMmhBbnBpbE5ISElfOUhtM0hZMFllNWU0YlJlOUE2MkxJMnhsbEhtcHAyZ1BScGpLUmUyTG9tZElMbUZGSmQtZmhzWVJEM0VnVTh0emtiUzJ0emwzanJ5LWxzLTUyTkFWeGpaWWdhdWFUS19oWkE0SlZ3OFE3d2hMWklpYkFoQXBkU2ZPR25zRWt3WkRkejBrVEplcHBnaU96RlVRU3JE?oc=5",
       "summary": "",
-      "category": "Guidelines",
+      "category": "News",
       "linkLabel": "Open indexed source"
     }
   ],
@@ -5513,11 +5513,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 25 items (coverage not guaranteed)"
+      "status": "Index available · 26 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
