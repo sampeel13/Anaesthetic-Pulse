@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:14:36.402709+00:00",
+  "updated": "2026-12-27T19:06:01.148312+00:00",
   "items": [
     {
       "id": "5052597f396d65b1f46c0326",
@@ -1011,6 +1011,17 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVCYUt3RTBpY1pNYUJHOFFoajhJekMzVDh5bWJ5WW43aGc4dVozZWFxRnBlUXNxbERLVzNJcmFiMWs3OVRWdS1IaFZZRHZ2NnFhVUhKQVRFMXo4OEVMUm91Z29LWERoWEIzSURjVkNtZC1JU2R1c0dpRWdSWkdZcmRyZl9DU1ZxU3c?oc=5",
       "summary": "",
       "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "4c778304c0fe970426dfc248",
+      "title": "Patient Safety Incident Response Framework",
+      "source": "RCoA",
+      "date": "2026-12-20T10:33:06+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWxBdkFpUEg4bFJEQnl2MjNLVlMyMUhTY09paEpCYWY0TmYwX21EekF1TDl2ZDNsczFJNU5NVm5nWkJ5SHhEb0NnU2hEdG1OQ1UtM3JYU2tlMU52cWRhYkZSaGxqNzM1T3VpYm1GTlhNekVNUmFBOHY3TnlJRDV6MVZCbzdXdDFnSy1VNlM0UQ?oc=5",
+      "summary": "",
+      "category": "Safety",
       "linkLabel": "Open indexed source"
     },
     {
@@ -5489,17 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "848a701f0cb0f88cd5b37fbd",
-      "title": "ANZCA Council meeting update August - September 2026",
-      "source": "ANZCA",
-      "date": "2026-10-08T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWhhN3JqY3lUUmZvRzVaY0RBNTJoZDJzaDhkZzFFeXJET05zOG9Bc01wNm1MQjhHYU4tbkxnNXVtc21uVGVmTUtQWGZESVR6eElFMXZTcXEzVWxSXzF6d3dHZW1KTm9fRFdYUEtzemJveXFDem5mZ2ZzSzBnczBueGptWTRSU2xNak5sajVMYjdZSGZxMFJyWk9lNW1uUk0?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5513,7 +5513,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
