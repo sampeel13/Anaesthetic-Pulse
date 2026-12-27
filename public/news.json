@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:24:20.223132+00:00",
+  "updated": "2026-12-27T13:14:36.402709+00:00",
   "items": [
     {
       "id": "5052597f396d65b1f46c0326",
@@ -4677,6 +4677,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "010f98a385f1c0cb95a2905c",
+      "title": "EOI to join GESC",
+      "source": "ANZCA",
+      "date": "2026-11-05T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJVXJxU3dzMTJNSklDWE9TTjM1N0V5bjU5NTY3bHRicGlnYzUxbXF2RDk0VDA0aE9SdlJXWUdtbUFwX2VPQmRlckNwbzAtXy12TXpVS1BvQjNoMlhIbGxKc2NQai1nTTNYNmlHdDhpVlZ2Zw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "f2ae97df87e50ed86748d70f",
       "title": "A pilot randomised controlled trial of midodrine or atomoxetine to prevent ward hypotension in surgical patients at high risk of hypotension",
       "source": "ANZCA",
@@ -5489,17 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "3b63da0dbab5bcb8edefcf36",
-      "title": "Physician Organizations Oppose Legislation That Gives Health Insurers Unilateral Control Over Out-of-Network Payments",
-      "source": "ASA",
-      "date": "2026-10-08T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbTV1amdiT29fdi1GMVRCUzFjaFRPQnJWYkYxeWR3WGgyRlJsMFlxa3UwT2lWeW9HYnZkUHhtMHByZmhTUXkyX0RGOVVQT3NuUHFFZEhfcUV1NUN2YmRMWHpuSHRlVF9fUllJUGZyMmhBbnBpbE5ISElfOUhtM0hZMFllNWU0YlJlOUE2MkxJMnhsbEhtcHAyZ1BScGpLUmUyTG9tZElMbUZGSmQtZmhzWVJEM0VnVTh0emtiUzJ0emwzanJ5LWxzLTUyTkFWeGpaWWdhdWFUS19oWkE0SlZ3OFE3d2hMWklpYkFoQXBkU2ZPR25zRWt3WkRkejBrVEplcHBnaU96RlVRU3JE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5509,11 +5509,11 @@
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 12 items (coverage not guaranteed)"
+      "status": "Index available · 11 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 10 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -5533,7 +5533,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 18 items (coverage not guaranteed)"
+      "status": "Index available · 17 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
