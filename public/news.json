@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:31:44.782558+00:00",
+  "updated": "2026-12-28T19:15:08.506433+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -1812,6 +1812,17 @@
       "date": "2026-12-14T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nU3duX2ZVRzZJa1VfX3VvemV5MnNyUWlwa01jaVdiekt2WFJOd0ZPcld0VGRVbDZQcDZocWR6dGVuNDVRMFFOWjdmc2xKQmNTVXBaZDVTRlRUR2R2MTJzOEdqUG5ZUQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "c930f8ddbb56e267f231885f",
+      "title": "ANZCA CICM Dual Training Recognition Process FAQs",
+      "source": "ANZCA",
+      "date": "2026-12-14T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWDRfbk43MGtBb01aQnY4T1cyeHNWNW5NQkVES2p0eUJ5Ujc2V09GN1d2dElzSmU1SmNIVGtKUWtqS1UxbVhvaUFjeUhmdXFFb2oyUlRGYXB1QzQ0QXJnZXVWT3hXSzJVQkNMb3ZuQU5rTHBlYVNRRExSOUtYSl9QTkpoNVJ5Y3JSWXY5YTVnSGlRcm45SzNlT25tOWdJbU1obzVFUkgzR2xVNENUU1YzRDlNbUNIczdhODRkS2huS2dVd3JySnlyRlpsY3FHRllUN2R4UFlwMzBFenJhbkNXYXVzczRVQWZMd0J4SkpJNWhfSE5ZYXQwXzN5UkdmalpNbVc2Q0ZKOA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5489,17 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "485f7cd81b663164323d889f",
-      "title": "Response to GMC SAS survey",
-      "source": "Association of Anaesthetists",
-      "date": "2026-10-08T13:06:29+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEp2SDBNYXhRcmRFejAzUDVpMnZqZmZJUW5Tc1owNHhLLXR3WkFxRzVYR01wQ1cySkltNldTbnlpaTZJb1dDdDZUNGptbGRqXzJnZW15X2ZtWHU0V0VVOVFCLWVkcGpwdkllTV9BVUdWVm9fRzRaak1fZFVlSjhXSA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5517,7 +5517,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 26 items (coverage not guaranteed)"
+      "status": "Index available · 24 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -5541,11 +5541,11 @@
     },
     {
       "name": "ANZCA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 33 items (coverage not guaranteed)"
     },
     {
       "name": "WFSA",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
