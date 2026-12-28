@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:06:01.148312+00:00",
+  "updated": "2026-12-28T01:36:32.121095+00:00",
   "items": [
     {
       "id": "5052597f396d65b1f46c0326",
@@ -167,23 +167,23 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "405b1a1fadc27ffb5aa6bb8e",
+      "title": "Editorial",
+      "source": "WFSA",
+      "date": "2026-12-23T19:56:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX29ON2NaVUhfSzYxSnBGYU44Mjc4VzNIbUd5WVFNT3NWSnE5QU1KRWJwaERIaS14b2dhSERKS1A4OFpvOURzU29Wa1NvTnhKclJJN3NvTG9LMlVxc3V4SVJ3ZUNtMFBaZV9pdzNhaDlTLTBFaVlTdGFMalI5SDdLQk5CMWU1dE1BUzg5aXdCdDBLc3o4ZWcw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "c97ace4c8fef2cee8fa0f3c9",
       "title": "Review",
       "source": "WFSA",
       "date": "2026-12-23T19:05:04+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzN6THZlSS1rNUNTeGVrLWlhRHFkaC1pSHE2aWxnZEU3bGkwNHNMWnFMRGZ4dWU1Skx0U0FhWEgxLTNGNXJMdV9DQzNnR0E3R1BWOUlPVlNnS3lwMFN4VEV2NHRTWFVLLXFyS0hkY3RNT1VPTVl6M2tKWG5rd3BiblhUdUNub1A3M0R6MHNTZ3VKbmltMnpsV1RjWlB0QmRCcEtfQm4tMlFXNzQxd1BveFB5cGxIbGZ3WGZNaVdKbW5Rd0ZvbWVwQUxXQmo4RW5Dems5TUVSZ05aVUM0cWFIcg?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "405b1a1fadc27ffb5aa6bb8e",
-      "title": "Editorial",
-      "source": "WFSA",
-      "date": "2026-12-23T19:01:24+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOclVCaUVIUWhyNi1lZ3hzZmxwU2hkQzRCdUhwemVNMmpMRVVmZHpfckxuMnRjNXFrZk9oZGJwOVRINC1hSlNFS3dDQjVwbFhfS21hQ1U1UnZKelI4ZU9YTGpVd0VBSUdZRG9kUFExakZSYkpuZ0x3NUd2U3ZCTzFRVWc4Q195MFRxQkRXN1JXdzJ0R0dYSEhpdw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -283,6 +283,17 @@
       "date": "2026-12-23T04:54:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZWwwOFVhbXFGbTEwdFhJWFlGdzkyTzRGbXBtZkF6N2xEM09IMnBGVEpRa0ItYmx2dFdNRHpMeWdOd3V1SzRKR0pJNzI4aWVLUTVQOS1kN2tkMGZGVmNTLWljNkUxSk9UYUZ3N2V6MHIwTUxib2FjZjhLU3lqTlRnYzhELWxndlNLTXN1X1doek00SWVfa2tKZS01YjAxaHVONWxlQmh1RHhwVXp4S1plOWFJUHM0Z0J6QzFZWWZNdkhILURnV0w3MEJKUFhTckpzX0xVVkttaENOcDlBM05PT3BXSTAwZk4tamZ0eVBwalV0SWM?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "7e1806d892951e5a75b206c8",
+      "title": "Beyond SpO2: Emerging pulse-oximetry and PPG-derived indices for personalised perioperative care",
+      "source": "WFSA",
+      "date": "2026-12-23T03:56:19+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVUhtUUlXbE5qQUVTX0o2TVJuUEdSQWUyRkVaX2czeXU3VXB4MDdGZUxPU25rbTBlVTNpUFZwbjVxZGM5MzVpQzMzcHlfVGdVNUVrY2Y3LU8yZFFJVmpyVl9fbnRGQnljUzJyQ3N5ZVFnRW9qQWtwVWxwUGZjUTFzR0tRWVJ1bC1obWgwbGpvOVJNbXBWRDlJWjZaSHZKZ2xYdFItY1JTM21TZ1k0dFU1aWtoVVdNeXA4VENKMC1sN1Fod1huNGl0bUFPanVrMUQ2andZclNITGdxY2NlWWl2NVhKaGVsSE5oNVItY05xTm80MkVqY2F1ZDhoak9iSVpCZHYwemhOaURrQ2Y5Y3c?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5489,17 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d82f8302f8d418f653ae58d8",
-      "title": "Irish Standing Committee",
-      "source": "Association of Anaesthetists",
-      "date": "2026-10-08T12:02:41+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcEFBbTFUemVobWNLSERvWTVHTm12WjVQVzlYd09MTUloQVpOdDhNZXMyYmV2Xzc4UXlhb29aSXdzWWVJV19tbW03VXo3RkRReW9ndWdZdDNfN3AwWEFGbG1yeTZNeVppbV9wcGFxYUVDMl96cDdrNGozbWRPTnJfUWFPMUZobDZmazdZalpnaGhHclBpdDN5bFNEcTBCa3JoSzZN?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5513,7 +5513,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 10 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -5529,11 +5529,11 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 12 items (coverage not guaranteed)"
+      "status": "Index available · 13 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
-      "status": "Index available · 17 items (coverage not guaranteed)"
+      "status": "Index available · 18 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
