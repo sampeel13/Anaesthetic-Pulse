@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:43:12.210391+00:00",
+  "updated": "2026-12-29T13:25:56.044182+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -8,6 +8,17 @@
       "date": "2026-12-29T05:04:03+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-29T01:23:49+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -33,17 +44,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-27T20:34:11+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "7d5553d03cee66f1515ec41d",
@@ -805,17 +805,6 @@
       "linkLabel": "Open PubMed record"
     },
     {
-      "id": "1c8d708886f89bd7edf93885",
-      "title": "Part II Examination",
-      "source": "ESAIC",
-      "date": "2026-12-21T22:59:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xUDBrbTE2VTZleWJpMERtQUpnM1A4aGlMS1dlRE43WVhfV0hOWUdHdVFjMHFveklzT2hWWHNZUTVHX1VTV2hxeDc3UkU4a3ExUHdaV1lXdDJoektEeHNiYW05ZFl6X3VnUjVrTlBOR0tYdw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "3d960cfcbf1796c2c331bab4",
       "title": "Dr Frederick William Chippindale",
       "source": "RCoA",
@@ -833,6 +822,17 @@
       "date": "2026-12-21T20:01:01+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODBSS2FkWDl0QVAxeGdsMjRkdjAxZmJNUG1iRE4wNkp2b1RIZ1VTRGZkdXYxU3A5RWxoLVh6Q3JJdHBZSTV1LWdLUHRyM0pEZ1lxOFdIOXZfa1dCeXE5VmJjaFZWcGNKYld5bi14ZnZWVVdEcE50QXhObzZjUTdmdW1fZnY?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1c8d708886f89bd7edf93885",
+      "title": "Part II Examination",
+      "source": "ESAIC",
+      "date": "2026-12-21T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xUDBrbTE2VTZleWJpMERtQUpnM1A4aGlMS1dlRE43WVhfV0hOWUdHdVFjMHFveklzT2hWWHNZUTVHX1VTV2hxeDc3UkU4a3ExUHdaV1lXdDJoektEeHNiYW05ZFl6X3VnUjVrTlBOR0tYdw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3588,6 +3588,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "68dc0f089a7149ce6ac83ea4",
+      "title": "SIMG & STT indicative fees 2026",
+      "source": "ANZCA",
+      "date": "2026-12-02T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHhrN3Y5S0wwdU9PRlFDS2stYm4xb2llRGVNdWhMdjFhbzhET05MekQwa1lXOFJkWk9JMUsxeXBOdTJxUzgwTjRxSHBha2JRbWx4Wm1iT2w2d1NlRmhHTHNyU0RsTndnLU9TZHp3STJ2Z0sxWEFuY3NLeUs4SFJqVFdESUdZc2c2Um52UTNrNU91ZlVpeEZmMTI4bG04OG5YdjRIVTBmNVE2QmdBQkFOdGd3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "716dcdf280a1e2b5a4ba03df",
       "title": "Association of preoperative sodium-glucose cotransporter 2 inhibitor use with postoperative cardiorenal outcomes: retrospective cohort study.",
       "source": "British journal of anaesthesia",
@@ -5489,17 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "ab19360f26759f8e6f956e03",
-      "title": "Our response to the Government Covid 19 Module 3 report",
-      "source": "Association of Anaesthetists",
-      "date": "2026-10-12T10:30:48+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNGRvb0V1aDk1RzNFeGZtZHltTFR3Wnh5QlVpZzFENF9oVU9Ca2tfTEpKanlNcG5ZZkVwSFZEanJuOHF2WHVBR21sMTNMQlFPQ2d2c2t2SGlTZHVEWmRabjdESEdZREVFUTRBZ1liUWotT01fSVp1YWphZmJJOVJibDRPbmZqTlhYcDJIY080X09zb284Y3hfeTJMc2VfU1dURThGcFo1dw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5513,7 +5513,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 8 items (coverage not guaranteed)"
+      "status": "Index available · 7 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -5537,7 +5537,7 @@
     },
     {
       "name": "APSF",
-      "status": "Index available · 5 items (coverage not guaranteed)"
+      "status": "Index available · 4 items (coverage not guaranteed)"
     },
     {
       "name": "ANZCA",
@@ -5545,7 +5545,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
