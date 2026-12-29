@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:15:08.506433+00:00",
+  "updated": "2026-12-29T02:08:58.557065+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -11,6 +11,28 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "419b8b472f9c3d7e01e6eb31",
+      "title": "Propofol in wastewater: analysis from an Australian tertiary hospital and municipal catchment.",
+      "source": "Anaesthesia",
+      "date": "2026-12-28T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244673/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "b8cf61205e0912bcf3cd583d",
+      "title": "Glucagon-like peptide-1 receptor agonists and anaesthesia: translating emerging evidence into practical peri-operative care.",
+      "source": "Anaesthesia",
+      "date": "2026-12-28T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244530/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "5052597f396d65b1f46c0326",
@@ -1459,7 +1481,7 @@
       "source": "WFSA",
       "date": "2026-12-16T14:40:20+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzlEQXNKcFh5eVU2ZEFqUnBGTWZuQm9GUVRXbVp0dFBjQU11MV9Gd3pVYy13LWRBeGVvM1BfZ2I2clZZUXM4V3VCOXVEbjduSktlOFAzdVBqWUljZWdpMUZjSUdtTV93WmRocWZQWEZ1Z0c1MmI3TXNNLVpvVXZCdWhVcDR5cHNZUEZBemdMaFBqODJ1VlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmJmcHBWaEFlLXNaSEhoeDBOcWM0TW5Kc01STWJEdGFBdlV2azVqUEsta0NxdnQ1dTNnQ2d4NkFzZXRVYjVEODJPMkJiUVpMVFdlR3JRamx0LXByaXpGWV9haHJyZVk2aEQ2bVVqdzdSM045TEtrMURzRnJienRucGhIaEhIS0RMQnNicFo5Wkhsb2lrbUhwOVh3?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5478,34 +5500,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "b203993a8765c74880853f22",
-      "title": "AORA Global Summit 2027",
-      "source": "WFSA",
-      "date": "2026-10-10T09:02:59+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJSDlFYWlQTWpzeFdnOWR3STU1blVtQzhRYTkwbXZQX0lZSmU0d3RhYXBvMlptLTVka3gtSHhPeklEZkNxaDltMGVhbGFxa0dYY3RuS1ZEYi1SRUk5b0Rn?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "c7d770726dc4cfe8aafd7764",
-      "title": "Response to the GMC LED survey",
-      "source": "Association of Anaesthetists",
-      "date": "2026-10-09T14:54:46+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWNhRFRLRFE1cTZ6YWV0S0NocjJFbjltWV9jZC1UcVF4a05aQ3UzMl9HdGVNdFdBT0NHdUN6Vklob1I4M3JiaXgtOE0zNElZbEpqTTZCNDEtVEQwSDl3c0I5X2ZpTzZ6SFExdWJ5OWRjTUtXOUNnXzduVFBLSTVEOUlGYUUyQQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -5513,11 +5513,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 9 items (coverage not guaranteed)"
+      "status": "Index available · 8 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 24 items (coverage not guaranteed)"
+      "status": "Index available · 23 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -5545,7 +5545,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
