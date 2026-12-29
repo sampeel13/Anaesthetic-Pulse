@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29T02:08:58.557065+00:00",
+  "updated": "2026-12-29T07:43:12.210391+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
       "source": "ASA",
-      "date": "2026-12-28T02:50:30+00:00",
+      "date": "2026-12-29T05:04:03+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
       "summary": "",
@@ -830,7 +830,7 @@
       "id": "8149a9419e5d892830bec0fd",
       "title": "Dr Robert Henry Blazeby",
       "source": "RCoA",
-      "date": "2026-12-21T20:01:00+00:00",
+      "date": "2026-12-21T20:01:01+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODBSS2FkWDl0QVAxeGdsMjRkdjAxZmJNUG1iRE4wNkp2b1RIZ1VTRGZkdXYxU3A5RWxoLVh6Q3JJdHBZSTV1LWdLUHRyM0pEZ1lxOFdIOXZfa1dCeXE5VmJjaFZWcGNKYld5bi14ZnZWVVdEcE50QXhObzZjUTdmdW1fZnY?oc=5",
       "summary": "",
@@ -4754,6 +4754,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "8c07ca57b3a617e92c8cbc2a",
+      "title": "CMS Decreases Anesthesia Payments in 2027; Undermines Anesthesiology MIPS Reporting",
+      "source": "ASA",
+      "date": "2026-11-04T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMGgtRUVJSlNBZ0s4X2h4MjA5MkJtRWVSR3QwbkRoaFlhMF9La01yYUFBRkNpNnotU21NRVNpeFlmSmtIUnRvaWVycHlpdEdaQVBhVzhKelpXVmxKYVFsNWFLczN0ckFzdDBMd0cxd2laM1J6anNUdWQwbGtCc2J1ODJUYWJLZE5LdFF0QlNORGE3NVVUVDhnZ1poeDFXV2Q1YnVlY3J1VVhneHpaVER5OVZfQk9yYlg0eTQyc1dDSVZFRjNnNkpDQmJUNTM4TVBSdkxIOGVLOThZdlhTeFY2TEZ3SGVkOFBtU0dSMHNxd0FySnc4cHFQZTVfR0pxRTg5MmRrUG1kbw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "fce75e8c5858d0b83b8bdcb8",
       "title": "Performing Rapid Sequence Induction and Intubation Using Total Intravenous Anaesthesia: A Practical Guide",
       "source": "WFSA",
@@ -5489,23 +5500,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "f6a43f40c9b9751b40a6cfed",
-      "title": "New Co-Deputy Chairs of NIAA appointed",
-      "source": "RCoA",
-      "date": "2026-10-12T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSi1CR0hDN0IwRWYzUHRDSU9FLTJsUWZzUDItbnRfUl95TzM4eTc5Q21WcTE5NEtJUHd4eE8yNXpWSTlMLWdfTi1wWnJzaEZZWV9POE1wVjBpbjhCSGd3TlNFbml3YjdRWk1v?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 33 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -5521,7 +5521,7 @@
     },
     {
       "name": "Difficult Airway Society",
-      "status": "Index available · 1 items (coverage not guaranteed)"
+      "status": "Index available · 0 items (coverage not guaranteed)"
     },
     {
       "name": "OAA",
