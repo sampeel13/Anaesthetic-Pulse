@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:22:35.553372+00:00",
+  "updated": "2026-12-30T19:16:34.106538+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -8,6 +8,17 @@
       "date": "2026-12-30T06:23:05+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-30T02:59:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -30,17 +41,6 @@
       "date": "2026-12-29T09:13:47+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZks5el91OTNJUnJTRk5CMU11d0ZqNUJESno1akFOUWJFaVpYb1loTFVOMWtCUklOLThlTWJxMVlBRVBidWFja0JBQlNyYlpFclhEQ2c5VWg5eGtFanNBNnFMUmhnVy1vcjV5VmVVNkVXaE1xUXhVa1Q2R3NPdWw3MDdZZDM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-29T01:23:49+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -250,6 +250,17 @@
       "date": "2026-12-23T19:05:04+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMzN6THZlSS1rNUNTeGVrLWlhRHFkaC1pSHE2aWxnZEU3bGkwNHNMWnFMRGZ4dWU1Skx0U0FhWEgxLTNGNXJMdV9DQzNnR0E3R1BWOUlPVlNnS3lwMFN4VEV2NHRTWFVLLXFyS0hkY3RNT1VPTVl6M2tKWG5rd3BiblhUdUNub1A3M0R6MHNTZ3VKbmltMnpsV1RjWlB0QmRCcEtfQm4tMlFXNzQxd1BveFB5cGxIbGZ3WGZNaVdKbW5Rd0ZvbWVwQUxXQmo4RW5Dems5TUVSZ05aVUM0cWFIcg?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "24c3644c2c63658fa7f38653",
+      "title": "Case Report",
+      "source": "WFSA",
+      "date": "2026-12-23T18:59:50+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1A5SWU1OF9tV0ZmbnNqRGZxa2NURFMxU2FxXzY0a1ZkVFBkMGRtck9DZXlFWGRKODRDUzZOVjRFalpZZy1XRUFPZEhCU1BERDducWNhRXl6RDdOY20yZ1l6NVhMRFlQeDVuSmlma0JxdXVfNUZJQ0kxWjA4T09OekFNcUV6LXlvdjQ0LVBJRFprNFNieG5vMExhNjJPQXk2S3ZhVmtTMFpqV29IQkFWc1VnUzB0WGlnMGZCdndIcHVjYkJfMks5Y09GZTFXQjlHTGtGQmVFRWtJb1JpNVA4OEk3YThmSUJFeWRZRnpGSWI5OVU?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1927,6 +1938,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "3f21fd2e6a09ab5d7773647d",
+      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
+      "source": "WFSA",
+      "date": "2026-12-14T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWZlcllkTU0teWJqblRHU1htM0tTZU1Bc29sNUNlekxxXzBudWVCVzZTanV5VkNFNmk5OUt5Q2J5aXB0MTR5UzV4NnRabDAyaGQtM1NVckZ2UVFaRWNRSGIyTzl4MVVYZ1dVb1ZNRzdfbnV2SExhZTFELVVLTUpEX0RJV2g0MUVUYkdvWTlCcGdOVmV4dWRTdGNqYlc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "93a5ff0d3ceaed72eb774362",
       "title": "Five-minute survey - Australia’s first perioperative medicines resource",
       "source": "ANZCA",
@@ -2714,17 +2736,6 @@
       "date": "2026-12-08T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX3prRXJweWJ6MTdMVE8wSk9CQjBDLUN5a1lZR1RyNUwzbTh2Z3RmZTBEUVJGUGtZZUZvYkFoVmFxOVpySThxaloyQXZncjB6VHlIaWlJaGFnNVJNYTFneGt2UmZWa09Bb1JaZ0VibjBmdmtJZlZ0eWYzVHJkRTZGdUNn?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "d3db5338aae140c5cc04ac37",
-      "title": "Introduction",
-      "source": "RCoA",
-      "date": "2026-12-08T08:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWhzWm9lTmxMeGNqWGVHM1VfWkNPWlVhSldOdE9RcWtUOW1fUEtlV1dCRU05bVp4NHVickU3bGIydEg2R3BsaGhyTi1PTGdnZVRmSWJOeVBwWWNsYkgxWGk2Ri0tVjNKdUJNU1lna2ZkT2FJT3lvbFVKWmxHMWFmTDdVV2dJcWtUS3NGTTBoQ1ZmUURDN2dBTnVB?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3599,6 +3610,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "4c0b3c1b7b2e2e423da79bc0",
+      "title": "Event Display",
+      "source": "ANZCA",
+      "date": "2026-12-02T17:40:42+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblNHUlVZOHpoTW56VUkxcWFYN21RaE9qcmJoMHpEWFB6c3luSzJJZmRvTUlneTdTd3hvWndKYlcwdWkyQTNMaE5GRjNnbFJhdzJFOTEzeE5QakgyY19mQldoclhtdi1zdmlzUmk3Mi11SUVNWDBNcHlQdkF5SDEtYlhWdnlwc0JQaEJpY2R2MTR1YUk1MkE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "cf6e027c57ed5d3ae0e57fac",
       "title": "Perioperative optimisation: Top seven interventions",
       "source": "CPOC",
@@ -3762,17 +3784,6 @@
       "summary": "",
       "category": "Research",
       "linkLabel": "Open PubMed record"
-    },
-    {
-      "id": "3f21fd2e6a09ab5d7773647d",
-      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
-      "source": "WFSA",
-      "date": "2026-12-01T21:31:32+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWZlcllkTU0teWJqblRHU1htM0tTZU1Bc29sNUNlekxxXzBudWVCVzZTanV5VkNFNmk5OUt5Q2J5aXB0MTR5UzV4NnRabDAyaGQtM1NVckZ2UVFaRWNRSGIyTzl4MVVYZ1dVb1ZNRzdfbnV2SExhZTFELVVLTUpEX0RJV2g0MUVUYkdvWTlCcGdOVmV4dWRTdGNqYlc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     },
     {
       "id": "41cf0c3a222394bec4d087c3",
@@ -4930,6 +4941,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "d3db5338aae140c5cc04ac37",
+      "title": "Introduction",
+      "source": "RCoA",
+      "date": "2026-10-30T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91clc3UjNLekJXeUNOa2J0VTNwN1ZBdDNfQURqaGxhQ25aNlJCN0pzT2RTTU9keXNyVXdLUFppWWJFSzdDZzAzSU9yakM0WWF0YURPQ0ZTbVI1blZ4a3FyME8zdkVrNlVZbTVXNU90WEpXMkVCOUE?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "6ecbcc98301e5ddc94e339d7",
       "title": "30 October 2026 Hon Ryan John Park MP Chair, Health Ministers’ Meeting (HMM) NSW Minister for Health Via email: NationalHealth",
       "source": "ANZCA",
@@ -5062,6 +5084,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "5b729a1e94fd66f22d9762c8",
+      "title": "z2026 ASM - Archive pages - ANZCA ASM 2027",
+      "source": "ANZCA",
+      "date": "2026-10-27T09:47:32+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14Vk1zZGRpSnNYRmliN0UxUkEzdElUeXlYYmdFaHhfbkoxNnJaX3BJenV2bmREd0U3UFlnQndQaTFuX0hQeFVwc0hKeFhJd2FrZU9ENGdKbnVJZmllY2c?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "b0e81d7e5223e02a4f06431b",
       "title": "Ready, Steady, Recover: Joe Wicks The Body Coach helps children get surgery ready",
       "source": "RCoA",
@@ -5178,17 +5211,6 @@
       "date": "2026-10-21T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaG5paWc5elY0Vmk3MzdvQzBndV8yWDQya1FEMjhnUEluN1AtQ1p5Q204S3hWNjNlX3VQcHFSaHVDRk9xQWFXNDdDSDdLbHVmSUNCUVlWZ1VfX2xWVDdPN1RQUmY2V2ZfZEEybzRsRUtMYUhHZGFnTWtRU0pzLURFcGFwOUJOek5BanVkWElta3pselBDZWJVczQzYldzcWhESzYzaWRSVEVwOHJhaW5CRUJBZWF0SG5UOWpGamFuODhPcE96Z01rMzVicHFLSjFVX1dhaUIyT2RZUzc0RU15c1NIb09NODdvQjRmMzN2SktwNHM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "4c0b3c1b7b2e2e423da79bc0",
-      "title": "Event Display",
-      "source": "ANZCA",
-      "date": "2026-10-20T08:38:41+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOE1wWm0wT2R3a0hBVnEyek1JeW5TNEFhS1pELWx3MzBkYnVGR1VDNVNvZzR1bEpFVXVlSTZGMzdnSGlGRlRIQ2NOaHgxNHc0X1ptRmoyMnVaaHhCZlEyS3dLY1NSYzhuY1lXb0lkdkVaSlY5NmI4bk5UVG1nMGFYVzFSZWx2cktYS3NaT3dSTjUwdGRfSUE?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5478,28 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "0a3a45bfb97383384518f30c",
-      "title": "World Anaesthesia Day 2026",
-      "source": "RCoA",
-      "date": "2026-10-16T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VTkZNaDVmV3lUdzZVbl9jNmt0NmtMeFctYVAwRXJMQkp0MVR3cERndFJIX2ZqYVJBMl9GYWlOSURNMHlCQnVlR2hfVWJhQmRxbmRaODdSN2p3Ny11RGtkWkJhSWQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "4c1447224b5e20040c01beae",
-      "title": "Delivering babies – obstetric anaesthesia",
-      "source": "RCoA",
-      "date": "2026-10-16T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHpKZm41cmtJX2pnb3FUS2JlajBub3pMMU9ONHFmWnVEV005U2EwdW9LVFROaTRIUWl1VE4wc1UyanBQQWZGTVowUktlel9OMkRZSlo2ZWZ3R2IyeEZoclNhRlFyTHJtTk9IWXdnN3I3R2ZIQnRUZWdPTHk1eGJxTG55QzZKY3l2bFRYckFBOTNUbElUb0tBallHUF83UWFES084Z3NGT0tudkhLTkZjbzdTcnZyb0E?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5513,11 +5513,11 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 8 items (coverage not guaranteed)"
+      "status": "Index available · 6 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
-      "status": "Index available · 23 items (coverage not guaranteed)"
+      "status": "Index available · 24 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -5545,7 +5545,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
