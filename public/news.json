@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:19:54.349009+00:00",
+  "updated": "2026-12-30T01:28:29.462735+00:00",
   "items": [
     {
       "id": "ec37254aef9df49a2ed25de7",
@@ -1677,7 +1677,7 @@
       "id": "1bb3c708447beba42f784243",
       "title": "Timing Elective Surgery: Summary of Recommended Delay Intervals for Common Medical Conditions",
       "source": "WFSA",
-      "date": "2026-12-15T12:09:10+00:00",
+      "date": "2026-12-15T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzdwVktMYXZZeE8yWW1TS0hmNU9adG01RkltNUZ4TFpoWVNSckZCZlFNOUhGQUZpNnpKYWg4V29LVnQ0ZjZmQkl5aVZWdVlMMzlBUWhPMXZBSy1tbnA5M2FCS0VDcWVpZElHY3JSRFc5S3VpZ2JzSnMxSmNKUzR0ZzNkZU1VeGY3ZFZWT3kybmJwb25Zc0d2MzJ2d0pZUDV0SXh5ZktfdVY2c211VnZrcUtzeWROdXo3SloxcGFGNDF0WlZacVlB?oc=5",
       "summary": "",
@@ -1831,7 +1831,7 @@
       "id": "da94f7be0470b32187f98c0a",
       "title": "CPOC endorses new NHS England DrEaMing Implementation Toolkit",
       "source": "CPOC",
-      "date": "2026-12-14T14:06:33+00:00",
+      "date": "2026-12-14T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN1RDRGlQQmRBY0NaZG9MUDFuMGxkRkl3VDEyWkU2MGFVZHdQaFhUT3BsZno1ZkFpX2JYQ0dOZWlncWZ3Y2JxenF4Z0tHWHBKZEdCUTFYYmNGdG5xUWxIN29yWC00bUJScS1WcFpaV3gzTC1rXzFDZV9NOWpQZEU2SGgyTUFGTnlFTmt3T3NuTnMwV2NLLU5QQ1FYWl9Kand2QzM5UGFZLVl5ejA3SEVMRWkyN0RnWGdp?oc=5",
       "summary": "",
@@ -5304,6 +5304,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "f7c8521ae8ef14f6c9df8888",
+      "title": "2027 scholarship opportunities for the ANZCA Course in Perioperative Medicine",
+      "source": "ANZCA",
+      "date": "2026-10-18T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1hzOWJrZ3Zva3VSLUxmSzA4YkhkZHZMT3Q4NC1zTy1UaXhnc2hIdWI4UlFJUkE5QUlpNVBBNjFKX0k3NHNtUFlTS19peGo4WTIydjVNV1F4ZllpTV80UXpySExkaTM3MUxnRGg5d3M0TW9sV3YxZ2M0V2t4aWJqWG1BUzZYenc4RnI2OTlmcm85Sk5SMzdsWDBobk5jcUo4QzNkMHZwdFNBdG9BUG50ZFpyQm1zd1lFMnJXWWk3R1c4aE0?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "591fa5ce6f2523c792beba2e",
       "title": "Wearing Headphones During Surgery May Reduce Nausea and Vomiting Afterward",
       "source": "ASA",
@@ -5489,17 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "89b7bffea8013b59ed3aa667",
-      "title": "No Surprises Act Toolkit",
-      "source": "ASA",
-      "date": "2026-10-14T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLXdmd09vZ2o4WTN6bUl5cFg4TlhDcXNPR0ZlNFBLZm5rVFdpaVM3RWtWbHU0ZFR3Q3hmTDZNaFJuSExsWkRNUGxTVFZUVVFXd3BSVVNFam5EbkRPZ3dkb2FkdHRLYXBybURJMkdYc0dzZlVmZjhOdF8wZk5jc2kzT3dCZzcwb25NUk85VQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5533,7 +5533,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 18 items (coverage not guaranteed)"
+      "status": "Index available · 19 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
