@@ -1,13 +1,24 @@
 {
-  "updated": "2026-12-30T07:34:51.344506+00:00",
+  "updated": "2026-12-30T13:22:35.553372+00:00",
   "items": [
     {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-30T02:59:10+00:00",
+      "id": "8e4cf8752b2090a835583326",
+      "title": "asa-physical-status-classification-system.pdf",
+      "source": "ASA",
+      "date": "2026-12-30T06:23:05+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "20ed83c02e78590f5bc1de10",
+      "title": "Digital Health Technologies in Anaesthesia and Perioperative Care – ATOTW586",
+      "source": "WFSA",
+      "date": "2026-12-29T13:10:41+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkZaLS1jOWFfTFdDcFo5LVNvWlJpRkM2WnBYYmZsSE1IX3BLNzJlN1M2Z1pxRS1DSGJzZE0wU0QzTUJ4SUNjbjBfRndiX0dndlBiTW1pN054M2ZFSnNUN25zMFVNMnBRb2QwMENFMW13NkRHNDlyMm1veHNIcDdHVHdhNDdyTVRQaDZDYW1ZRk1hNWVlVnpwVlRVbV9PNDBGSW5tRURjTHZnN211MWc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -24,15 +35,37 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "8e4cf8752b2090a835583326",
-      "title": "asa-physical-status-classification-system.pdf",
-      "source": "ASA",
-      "date": "2026-12-29T05:04:03+00:00",
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-29T01:23:49+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "19ab399fa7f5c9d157bc2769",
+      "title": "Shrinking pharmacological options in modern anaesthesia: practice must evolve as the planet warms. Comment on Br J Anaesth 2026; 137: 420-3.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-29T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254629/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "b592665e55cd44f5d314dd78",
+      "title": "Population pharmacokinetic-pharmacodynamic analysis and dose optimisation of ciprofol in paediatric anaesthesia: model specification and generalisability. Comment on Br J Anaesth 2026; 137: 1088-97.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-29T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254628/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "419b8b472f9c3d7e01e6eb31",
@@ -272,6 +305,17 @@
       "date": "2026-12-23T08:15:03+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMm11QTA3MmpNWHZSNDBuVXpxb1ZRZ0J4RW5pemhuaWpVVDNkUU5qaGxneklPenJ5cGZ5aC00RzhPaXRzTTdIT19sdlBZMmlqX0t6aXJnalZxNGx4TU5hUUVhZGFKMnJCT2REY0ZPS2R1SjdnOUFwU1IzRmxaSGhwSWNQbXg3eGt4cXA1TDFNYk0tZThrekVhaUktc01HbXVNd2d6cjRwY3Bjc3RUZmRHRE14My1FcDB6VU5yZXpteHE5c1RhR1RRVnJ4NE5CNnczbDlabm9ITUtWNWFrYlN3ZkFjalc4UWFUM2l4Y19ZOVJQMmdENmVHeU9Rel9lM0l2UHE1a2tFdU1mb2RCdERGcEFoTVF5dE80bnhpdA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "26f5d0030521ef76272b2460",
+      "title": "Anaesthesia training resources: Primary exam (PEx) - Recommended reading list",
+      "source": "ANZCA",
+      "date": "2026-12-23T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oVUdvUUMzZ0tWakdrcEZpN0FqenF5ZDkyQTJTWWtQT01fVzY4bVVFdnZkVlJuMUxTeEdnT2FwdnJqTl9ySnc1Tnp4b1RHbHp0RGJxX0RjbG1ncWgweUxrUWRR?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3731,6 +3775,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "41cf0c3a222394bec4d087c3",
+      "title": "Difficult Airway management in three scenarios by Faculty / Presenters",
+      "source": "ESAIC",
+      "date": "2026-12-01T16:58:51+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTm9tQWFITXMyZXJzYWxSQ0NDcXRHV0xBbjZqR1huQ3owM0x5TnY1VGI2REdHd0tIMS1KN0pCLWZJRzA4bW1uUHU3MEVzaXBEQzBxSEVfTG9ET3N6d3JtMFdVYTVFb2R2MHJuVzVvQ0ZMOFdwVFl3TEdibGp2SGxVaVpUeV9tOExpdEdWb0l0Ny1KRWh3VWZ4emtiR1JpdGNQcUhqZWZxb3JDc1MtQ0FVc0xjRl9tT3hSRGJpZ283Um0yUG9pVjE1aQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "aced7c839f9c7a91424f2397",
       "title": "New pension changes for members in Ireland",
       "source": "Association of Anaesthetists",
@@ -5445,67 +5500,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "8e56fdf54f72e27210418245",
-      "title": "Performing Rapid Sequence Induction and Intubation Using Total Intravenous Anaesthesia: A Practical Guide -ATOTW582",
-      "source": "WFSA",
-      "date": "2026-10-15T23:52:33+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWlNKaVhJZmt4ZFF0UF9XbV9MYkZERGNDakg3SExuaUlkX2RDZDNJZ2FXeHZBcEQzSGEwbl82OXRsMG1Xei1JT0R6SUpYWGw5djNpUjR0aTBXajZuOTlfdmR1Wk95YWtMLUJfaUVuZWtMVE1wMEo3bTJJc3NtbzdOY2NtNzhnNy03MTdoYW13a2c2Z05XSGx4RVFvVjVRUXpRTkQ4LVh5NXpsT3dKMDM0ZXY1NGpYd2NHZFl6V25jTVVRcDdyZXVsQW5MS1N1N0JZbXdyRDN3d2RydjRONDNOeTh3?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "5c2112e69788d68e35b68aa2",
-      "title": "Epidural Test Dose Survey Following NAP7 : A National Survey of UK Obstetric Anaesthetists.",
-      "source": "OAA",
-      "date": "2026-10-15T17:25:48+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZW5RbmgtUjdYTmlJU2lCVC1IWVhnbGwyYm94cGUtbDZRWVJjUFlYRWNrWGkwTWFVR2owWjB0aVlMV2w0UjJHWUZ0WHNBY3pzZ0t2ajVoU20ySUpNa3JUR2RPSHhLMC1McXFVSFhaQjVlXzFDeDN3SUs2cGJtOUhydVpwcjNjbGQ1MUdvdmxhODZDN0k0?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "67ec2220ce82c1389684e383",
-      "title": "2027 Annual Meeting",
-      "source": "ASA",
-      "date": "2026-10-15T07:53:27+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUhrQUdrVW5ldWlMNkxmcThmdTBCNlIyREdKSWJfZkhhRDlqSlozMml1LVJTN0FTVGg1UFJLTmNYYms2THB3RE9MQW1nSEh3WHBvanBidVNBYTUwVjV1MDJQZFM0aHdqcW5zQ3pJQjRRaWhsdGRJYnRyeDNkZ0dQekFVTVYzQQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "162f63916ff7919ff6a29fa8",
-      "title": "Survey shows one third of people unsure how GLP-1 meds affect pre-surgery fasting",
-      "source": "ANZCA",
-      "date": "2026-10-15T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEJoNUo3bUVCUVJVT0dkS1BLbGczRHNSM3o4aThZd3hFMGdDMGRfS0ZabkFGYWZsUGtMa3g4S0FXTEVCSnp0WE5ZbWZacm9feS1zdS05eU9xTXpkVE1qc2JLNGdSZFNMZndiOUIxOGV5dXVlZzNfSnBFQlgzUjM2TXlPMy1HVC1ETXh2SjRRWlFmN2w1ei1FT1pGZ29rbnJVQjVoTlplbDFGY2tzOVNfR3BpR2VpR3RmLThJeHhhemJoMVNOMFdqRA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "3ee89acbd3ead10fada2db3a",
-      "title": "Capture the moment: enter the World Restart a Heart 2026 photo competition",
-      "source": "WFSA",
-      "date": "2026-10-14T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0ctUmFoX21PZ1pzMVdEdDIwbF9iQVJ6dHRxQ09oQjczYlhYcXJJQTZnX2dZRlhiWXp5R3BLMXV3ZVBzM1I0WUFtLWVCX1RQM0tVZlpvTG5NMnZUcnlMZHN5RXJrY3g4TzVWRm84ZDlHcnBIbDZTLUlfQ1o5VF8tdE14R3NGWXZZcVRJS2Y1bGxrSkltaHdjT3o2MkJMc2c?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 33 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -5513,7 +5513,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 7 items (coverage not guaranteed)"
+      "status": "Index available · 8 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -5533,7 +5533,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 18 items (coverage not guaranteed)"
+      "status": "Index available · 19 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -5545,7 +5545,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
