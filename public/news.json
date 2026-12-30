@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30T01:28:29.462735+00:00",
+  "updated": "2026-12-30T07:34:51.344506+00:00",
   "items": [
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-30T02:59:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "ec37254aef9df49a2ed25de7",
       "title": "Digital Health Technologies in Anaesthesia and Perioperative Care",
@@ -19,17 +30,6 @@
       "date": "2026-12-29T05:04:03+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-29T01:23:49+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1548,6 +1548,17 @@
       "date": "2026-12-16T13:36:51+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnlCay13S1BUNjY4WWM4U2RnNE9vYUNKSkxoMWZZYk5JRXRqMXFHejFXVVlqSW1WeXJaVkVsR1hTcVhQUi1hREh0SDFub2FxYzFWU1VHQkVFQkpXY01uX2w1YmtJRFZMOXYxQTZkT0NCOHFmNTlBMVFxMk9WTXJQZnRHX1hjM00?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "2a4c714ca9c8dd5a75627bd0",
+      "title": "Research support essentials: Courses",
+      "source": "ANZCA",
+      "date": "2026-12-16T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FcDZfV0Fja05lcDM2MEhJQzJMbHRHQnk1XzlQSDlyVmR3SC1xS2c1aG5NRl90VE83b1BYeDU5OW9WMFVQakRzb3hRdlRJRnFBQTBNamxuZzJDRHRYMTFaaW1yZW1GeTVC?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5489,23 +5500,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "8ec2e624b2569a7a135d5269",
-      "title": "ACSA reaccreditation for Northumbria Healthcare NHS Foundation Trust for high-quality patient care",
-      "source": "RCoA",
-      "date": "2026-10-14T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZkxMSk1KSVZTbnNxOHp0Z0JxQzRGeWJfS293cTNrTTBEQUtLdFk2c1d2ak5SdXlSNmJLVDBhVkdsdWZJOXYxWVpRbXZpYW02S3BDMTRRWk5uSUJqSGtvVlRtUnVUU1VXNkRKUjU0VUZxZkVYMVQxZnZxVWpESS03V3pqa0lZLXFCbWk1b3ZjQjBacWdXN0xPblpXVldnUEUxcUR0bGFTLXcxcHVTNUpfdVQ3TTFxNEswbFE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -5533,7 +5533,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 19 items (coverage not guaranteed)"
+      "status": "Index available · 18 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
