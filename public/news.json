@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-31T13:21:20.954620+00:00",
+  "updated": "2026-12-31T19:09:09.593650+00:00",
   "items": [
+    {
+      "id": "ee21d790678eba5be4b2bbbd",
+      "title": "Welcome to 2027 CPD!",
+      "source": "ANZCA",
+      "date": "2026-12-31T15:39:59+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9odVZnU05iWHJDMmFlUzdUZ2lLNnBlMDI3Q2RvQzUwYzM2WVZzMF9Xb3o0SXpIZzlpZDhBamVxdTV0ME5UNHRYdnh2VHQ4VThZTXMzaklxVGRGMUFXbjBuZF9rZkhTVEZHM1dycm5Xcm5QZjdCTGc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "20ed83c02e78590f5bc1de10",
       "title": "Digital Health Technologies in Anaesthesia and Perioperative Care – ATOTW586",
@@ -420,6 +431,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "a2b82468307ba6f09f122253",
+      "title": "Volume 43: Evolving trends in the delivery of the Essential Pain Management educational programme",
+      "source": "WFSA",
+      "date": "2026-12-23T05:48:42+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXBmSUNmZWlfYmlBSUpMUmFYaHZIQW5ieFB5LVVpQmY5eGNuMUJvRzA1bjBfY1l4NDAwZWhIc3FENmR4d01HUzFVbjVxOW4tZF8yVnVoZzF1MHJNS3RBM0l1RFFVb2t0VExJRWNJQng4QW5CSGtJZG5OdVYyNTBicEdESmd0eUNZVnd3V19qc0JPX05lT2FxSXhlS245aFJKZjFiWUtBdmVGeVJzaGxQS245X0I4UnJtdDdGTE1FR09ZRDQ2ZC03MDBFUTFYVVRCSzczbGVQZkV1X1QxZmJnM3BLNHZ6N3FGdGV2d2dDZWJGNWE3SGJJYTRCZUZpNDFiSHc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "a0831bea36e9a52f90bda683",
       "title": "The use of cardiac arrest resuscitation mobile application® (CARMA) on adherence of clinical guidelines by medical students of the University Indonesia cardiac arrest simulation based cases: A randomised controlled trial study",
       "source": "WFSA",
@@ -569,6 +591,17 @@
       "date": "2026-12-22T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMXdmRGVJRlBseFFYM2ZhOGtGUGpqUHpzTGtMX0NEdDdleEJoeEF5Zzd6bGF3Z3dKdEZkeUdNTUg0Q0hfVzd2SV9OREVRVDMzdmxCb0RpcWJkTkhpQ3hPc25KRVFFQ1VnLVVfejhySDFyWHBrUGlFYllZcy1NOTBZZGhiOVdwUDZSRFMtODUtOEhBOHBYMmxsZFJ0TU8tZ1VIWEMxSERodm1aZDU4YjJPWS1Ca0V1eGRwc01hc0lRVzdCakl2c0J0NGpteXFsX0hZMUlmZEtQdWEwTzNuZFVra2NHekNJSzRpNkFWcVVqNjcxb0lZTG1kNDdadU56S1E?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "73bd2106aed1d9a08b2d00c4",
+      "title": "Accredited training sites - SA/NT",
+      "source": "ANZCA",
+      "date": "2026-12-22T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOZDhHTEN6NjlnQ0hWamVSaE1MTmNpX0FGWmVuWWNZWFRxWEt6bEpoQnFpMGdvdDdvSzVkcGNZTVp5ZFNSRUVrRjRwcjg5R3dvamRiNDhXaFRmT0c3RXlOTlFqSnczbW8tdU8yX3pyUzA1eVdBUkN0cVdtMEdnQnNkb1RGSGVKcGFRaVFxakhvRmVpZ2pLb3NOM3BwOGtPM2doNk0yZWdjZzd3a3RfUk1aOFRvNWJXcTJDRWJjOXZaWFU2aGR1RmZOUF9RZVhOSzRsRml4RFJRV21uaTNPdHFHbm10S3h1Z3JvRVNaNndpU2lIbTQ4M21FdmpNU0U0QzVRSGFRWldNNnVtbmFxZHlZTUFUcEtUM0JaME80aFhNVkZJV2pwQVhmVjVURWJyUFQ3cDhDUVQ4V1RobnNL?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -2010,17 +2043,6 @@
       "date": "2026-12-14T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWDRfbk43MGtBb01aQnY4T1cyeHNWNW5NQkVES2p0eUJ5Ujc2V09GN1d2dElzSmU1SmNIVGtKUWtqS1UxbVhvaUFjeUhmdXFFb2oyUlRGYXB1QzQ0QXJnZXVWT3hXSzJVQkNMb3ZuQU5rTHBlYVNRRExSOUtYSl9QTkpoNVJ5Y3JSWXY5YTVnSGlRcm45SzNlT25tOWdJbU1obzVFUkgzR2xVNENUU1YzRDlNbUNIczdhODRkS2huS2dVd3JySnlyRlpsY3FHRllUN2R4UFlwMzBFenJhbkNXYXVzczRVQWZMd0J4SkpJNWhfSE5ZYXQwXzN5UkdmalpNbVc2Q0ZKOA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "3f21fd2e6a09ab5d7773647d",
-      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
-      "source": "WFSA",
-      "date": "2026-12-14T08:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWZlcllkTU0teWJqblRHU1htM0tTZU1Bc29sNUNlekxxXzBudWVCVzZTanV5VkNFNmk5OUt5Q2J5aXB0MTR5UzV4NnRabDAyaGQtM1NVckZ2UVFaRWNRSGIyTzl4MVVYZ1dVb1ZNRzdfbnV2SExhZTFELVVLTUpEX0RJV2g0MUVUYkdvWTlCcGdOVmV4dWRTdGNqYlc?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -3654,6 +3676,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "3f21fd2e6a09ab5d7773647d",
+      "title": "Webinar: Perioperative anaesthesia education along the patient pathway",
+      "source": "WFSA",
+      "date": "2026-12-03T02:47:39+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmx0eVVXZFNHNkU4UjUyUFhsUmJTOW95b3N1RWJvUFBxMVkxTkdnNXRnU3lhYUdVcFlZVHBmZmpDZVhtUW5yODdYaGtRbllpSkFqM0c0R3lvYUw4RDhRa3M4amY1bFN6c2cyZ0dWZ3JBdGVGZk5KRm4tbEZfSnEycGQ4TjJVS2ttcHJaOWxWbE9Sbk5MWTF3QXVWSGdJemF3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "084bcd36a4cfc2671b92ff36",
       "title": "Deep vs. standard neuromuscular blockade and intra-operative safety in complex laparoscopic surgery: a multicentre randomised controlled trial.",
       "source": "Anaesthesia",
@@ -5216,6 +5249,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "f4738f8649ae3f81f53ff141",
+      "title": "Chapter of Perioperative Medicine Education and Assessment Committee",
+      "source": "ANZCA",
+      "date": "2026-10-27T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUFVyVjltamRYLVJhSXR5ZFNiVEpXa0p5VkptY3FUM2FEZmZMeU1MeTNoU1JNSnNONmxHRTFIRVVwT1ZmaTZ3WjdmQ0M0Wk1YeFRFeUIyRVFwWmxJREU4dFBQMzQ1dHBjdF9mSkswdGh2M0ZLU3pXbzV2UUM4S1UzZ0lXWjZQOTZjR3ExYThLdy1oSExTM3c0dElJblBfZkcyRmhfaXI5MzFLM2R2Q3Z2NVBUOEc1WFdhZXowY1JUbGM4WEQwNGtyanVOZ1VIbk45LWJkQUtLQnBhTDhaOVVNUlFlZXBEZGRSWmlwSE5zOVlVRDRmT05kY2xMaHRISlNucDFJaw?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "5d961fe8966278a14308ee51",
       "title": "Recommendations from the National Commission into the Regulation of AI in Healthcare",
       "source": "Association of Anaesthetists",
@@ -5453,50 +5497,6 @@
       "date": "2026-10-18T07:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWTVKYUszUE5FaGcxcVhycndkTTEwSk8wLTJXQXdVZVNyZjgtTnFoYW5oUUZxeV83enlBRVF6Q2FHRkpDcEFNbXBxU2hSSjVkLUJxc0xDNnc4elBqZWlnbWNzdVFFVFpJbzRtSmotdm9kWU53blM5TERIMGF0VGtaWHJBS2dSdVA0STNtMGJxOHlWbzlXR01OWHN3Y3NMd05hZW1ZN3NHZkFYeTlMVENKODRyTlNfZXZ2ajU3cVVUWl9ZMkdaSWM1REo0VW12MzQ0ejV1QTNKQUJjLVRCSnRmTUtoSXExRU5GbmhqVHliSS0wMzZ4c2c?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "48c26bf79351d2507a80868b",
-      "title": "Could Staying Active Before Surgery Help Prevent Postoperative Delirium?",
-      "source": "ASA",
-      "date": "2026-10-18T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHFRZVdBQ0R3a1ZIRDJWQUVyckdSM2l1ZHBRRDRSMU1ENmhpbk5MR2VIZlY5UHhqVHhmakM5Y3RGMS1NRG5qbjVScG1mdEtMTFI5cVRSX2pLcUVSODVvTzhTMXhZZU1TeTVDTWRYQzJtYU9hRE5kMVBaUFlsNWhFYUNoNnczLXFsOUFGUm5TN2tmZUlEdTAtTWZtTDROakVqTWFvczV4S3ktT0xQUGNpTHBYTHRfQmdWWnR0TWpWS1FlN3lBbFJPQUhGLXQ3TWM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "e681388f7d40242844a36e16",
-      "title": "Melatonin and Ambien Before Surgery May Improve Sleep, Reduce Pain and Opioid Use After Surgery",
-      "source": "ASA",
-      "date": "2026-10-18T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOckRBMUdfVG1qOURqX25ZU1dpRFdrbFNVdGl5cHhZcUMtOGtLdGxkLXVobzBQZ005VUR4WWZsNGgyVlY1MHF5Vlk4YzZvc2NtajFaUFlldUhnTTBfYlVmRUluSTluMVlDbmctUzJjMEJMeVNYQXktYnRLYUVsSnNWUlU5dnFCQ0VXSVBBZGJiQXMyUkowOG84SU9XV3RyNXI1Qm1CZ2E5d1NQSnNHUXUwNHJLZ0JuMjRhUVRMZV94VzM4dVd3Q2E5Q0FSU1VQLXNLQWV6X3JHd3FTeVdlZFU0cDlnMWVrWGNYOFNoNHBn?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "80785e5fb93f7c3040945da7",
-      "title": "Greener Anesthesia Cuts Operating Room Emissions in Half Slashes Anesthetic Costs Nearly 40%",
-      "source": "ASA",
-      "date": "2026-10-18T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNkVnMk1CaHZYMTZnV0JYeUNneHdxZnRNZ2JFQWE4cFl1cm8zYlpYRDAxQ3hrZ3ZMaFdaNk8tM0ttaVQtU2syQy00X3pGVy1lWkttek9DczBUZmlLVnNXMGhlb3FuQ25DWFQtcno1YnlSM2lDYnktR2N2OFYyd0p2VjZzV1c1MF96eWplbTkwMGgySGJnTDBfU3BxS0hlMU9nYnYxanVGLXB4UGhJQnJ1NzByVExiYzVkMVp3bzlzU2U5YUpRS1hDNzZHWmo5dENnU0xwN3Myc09iS1ZoLUtGUTRwMUVqU3Jrc0IxcjBBOHN0UF8x?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "fde18f132c452d4a3034b117",
-      "title": "Regional and rural workforce events",
-      "source": "ANZCA",
-      "date": "2026-10-18T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2VYc0M2OUdST1RWX055YlV0MHIyLVZ1dlVrRUhFTHo1TlUyeDRxYV9tbXlISVlyeHluMk9nelhtR3VMdHFfZjNjUWhSbUpDa2Q3X3FGN0RDR3puVHpLSzRtb1YzbW5VM09ua2dDTHU1QmpNd2labWdYZkNoMUJ6YXd2WVBhVUl0Rkx6cy13UUZsaVNnTWF6YVBXNWktR0p0Y2YyWGV2ZkVXbjRQQzIyczMxYw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
