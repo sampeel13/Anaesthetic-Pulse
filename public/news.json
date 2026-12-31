@@ -1,11 +1,22 @@
 {
-  "updated": "2026-12-31T07:37:50.745974+00:00",
+  "updated": "2026-12-31T13:21:20.954620+00:00",
   "items": [
+    {
+      "id": "20ed83c02e78590f5bc1de10",
+      "title": "Digital Health Technologies in Anaesthesia and Perioperative Care – ATOTW586",
+      "source": "WFSA",
+      "date": "2026-12-31T08:37:11+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkZaLS1jOWFfTFdDcFo5LVNvWlJpRkM2WnBYYmZsSE1IX3BLNzJlN1M2Z1pxRS1DSGJzZE0wU0QzTUJ4SUNjbjBfRndiX0dndlBiTW1pN054M2ZFSnNUN25zMFVNMnBRb2QwMENFMW13NkRHNDlyMm1veHNIcDdHVHdhNDdyTVRQaDZDYW1ZRk1hNWVlVnpwVlRVbV9PNDBGSW5tRURjTHZnN211MWc?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
       "source": "ASA",
-      "date": "2026-12-30T18:42:24+00:00",
+      "date": "2026-12-31T08:06:40+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
       "summary": "",
@@ -24,15 +35,70 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "20ed83c02e78590f5bc1de10",
-      "title": "Digital Health Technologies in Anaesthesia and Perioperative Care – ATOTW586",
-      "source": "WFSA",
-      "date": "2026-12-29T13:10:41+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkZaLS1jOWFfTFdDcFo5LVNvWlJpRkM2WnBYYmZsSE1IX3BLNzJlN1M2Z1pxRS1DSGJzZE0wU0QzTUJ4SUNjbjBfRndiX0dndlBiTW1pN054M2ZFSnNUN25zMFVNMnBRb2QwMENFMW13NkRHNDlyMm1veHNIcDdHVHdhNDdyTVRQaDZDYW1ZRk1hNWVlVnpwVlRVbV9PNDBGSW5tRURjTHZnN211MWc?oc=5",
+      "id": "cecc3ed8382964fe650a4d75",
+      "title": "Single-dose intraoperative methadone and QTc interval. Response to Br J Anaesth Advance access published on Dec 4, 2026, doi: 10.1016/j.bja.2026.10.033.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-30T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259039/",
       "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "1bf044fe64f5fbaad453ae16",
+      "title": "Beyond benchmark performance: safety, complexity stratification and methodological comparability for clinical readiness of perioperative large language models.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-30T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259038/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "cf5e4791d244d78e1fd448a1",
+      "title": "Early-life anaesthesia exposure and brain structural abnormalities in late adolescence and early adulthood assessed by brain MRI: a follow-up of the Mayo Anesthesia Safety in Kids study.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-30T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259037/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "2158f51c48261961f04b2f59",
+      "title": "Pneumoperitoneum pressure-guided versus electrical impedance tomography-titrated positive end-expiratory pressure in older adults undergoing laparoscopic surgery: a multicentre randomised non-inferiority trial.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-30T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259036/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "1db073a20d50fb5176f3086c",
+      "title": "Large-scale pharmacokinetic modelling reconstruction of propofol effect-site concentrations during anaesthetic induction in older patients. Comment on Br J Anaesth 2026; 137: 750-3.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-30T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259035/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "5edfa492e99bbfbb9ee6aec3",
+      "title": "Impact of high versus low fraction of inspired oxygen for anaesthetic washout and extubation on postoperative pulmonary atelectasis formation and oxygenation: questioning the 'optimal' peri-extubation oxygen fraction. Comment on Br J Anaesth 2026; 137: 591-600.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-30T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259034/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "ec37254aef9df49a2ed25de7",
@@ -2004,6 +2070,17 @@
       "linkLabel": "Open PubMed record"
     },
     {
+      "id": "29c9c30e0604515ced98b3d1",
+      "title": "Registration",
+      "source": "APAGBI",
+      "date": "2026-12-13T03:23:26+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80ZldncW9pNHljOVBWMmdtb2Y5NXlNTllVR0VRNGZaRFI3QXpGMnJPWGZlc3FKNFpvVTB1cS1OOVBCek9wWkw4MWhLTXlnRmtEcENEdVVudWNvNFlNcnFwaEdYLWZVb1JSYzZobnN5NnFwQ09oZkJDcEEzSQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "035eb6c21465e66bc9307798",
       "title": "- World Federation of Societies of Anesthesiologists",
       "source": "WFSA",
@@ -2312,17 +2389,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "8eaee640545fbcb2c0ea8bf7",
-      "title": "Welcome to Jubilee House",
-      "source": "RCoA",
-      "date": "2026-12-10T13:42:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MbjcxREdVUzB1bVlRWDZ6d1N1SU1UendESURCVlllYmJyS2R5M1lYcmlieVM3V1p6YU5BeGwtazNVTzVMWksyVEhseG9hWFg4RkVHMmNhaw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "62a03cfbfdc37326a0a98aa7",
       "title": "Applications Open: 2027 Paediatric Anaesthesia Fellowship, Belgrade, Serbia",
       "source": "WFSA",
@@ -2340,6 +2406,17 @@
       "date": "2026-12-10T09:26:45+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WWTVoR09UZ2tjQUcxdWhqalpjanpQdVJZWXFGdHdLQl93S1hXaFg4d2E5Y1FkOXllVjNMd3k3LS1ETXFTc1J0cFltcERSMkUxX1JfZ2hBc3h1NEZDS0YxaA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "8eaee640545fbcb2c0ea8bf7",
+      "title": "Welcome to Jubilee House",
+      "source": "RCoA",
+      "date": "2026-12-10T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jV3NvclFGWFRRRVpORGdlUjZ6ZHROZWxhMXljOGVUNm5RVGlwcUxqa2xWMVNoR0Q1NTRLanhxcFJiNEFPRFFvcUU2MHNkcG5mNVZNWGNPMGxUcFQ4ZzRuWUtqNA?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -5423,93 +5500,16 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "f7c8521ae8ef14f6c9df8888",
-      "title": "2027 scholarship opportunities for the ANZCA Course in Perioperative Medicine",
-      "source": "ANZCA",
-      "date": "2026-10-18T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1hzOWJrZ3Zva3VSLUxmSzA4YkhkZHZMT3Q4NC1zTy1UaXhnc2hIdWI4UlFJUkE5QUlpNVBBNjFKX0k3NHNtUFlTS19peGo4WTIydjVNV1F4ZllpTV80UXpySExkaTM3MUxnRGg5d3M0TW9sV3YxZ2M0V2t4aWJqWG1BUzZYenc4RnI2OTlmcm85Sk5SMzdsWDBobk5jcUo4QzNkMHZwdFNBdG9BUG50ZFpyQm1zd1lFMnJXWWk3R1c4aE0?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "591fa5ce6f2523c792beba2e",
-      "title": "Wearing Headphones During Surgery May Reduce Nausea and Vomiting Afterward",
-      "source": "ASA",
-      "date": "2026-10-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdWtSOXJuZTAybWZLdEd1cC1EYm9ld05jUnlndmRYRXlUUnV1UjhrOVA4U2VsUzV5ZjI0RUVaZG5yay03NzZNOWktNFN1RjR1TWtoc0NCVjZFM3E2YzdablZSM0FHNlBQSGxSWldvVThBY3l0YzhpRnRVbnVUYmVDOWhfMjZQM04tV2xhbWJ4YUR3cHBOczRfZWRHWmxXRmFxUm9MTUppZkJFZ1ItVUNWWXV2UTFudkp6Z2VGcmU2RDUyTHFBb29HbUhyTEZuT3RSQ2pB?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "717c63f1b4818cab72bc0509",
-      "title": "American Society of Anesthesiologists Honors Robert E. Johnstone, M.D., FASA, with its Distinguished Service Award",
-      "source": "ASA",
-      "date": "2026-10-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRkNyR3FUMWEwdlZxRlMzTjl1OTdSZmNmWTVIZ2JNX0U1MGRMalR1emFkT2h2LWoyMDhnRTJLaFdBa0dTampzV3BQY1pHeDRGd0NrYnZwTXBLaTJqaHpFRW1ZNElsaXUyOXdsSXF6dTA1RzBQSXpJWlVKNVo0cVhmQTlmUzZBd00wNzhReGRlWS1XVWxYMTU2YnllaVR4M0lyQzRuNW1lQ3pUdTF6ZFdQeVZ3M0Q4d2lFbnduMXhaMG9VbHQ2cFdLVzRMVlZSYWNHMXhyNHBxWUhkUlQxZkFVYVlReWhDc2l0ZHdxS1FVakZBVG8?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "7799f1a1060cc445fe96fac2",
-      "title": "Ketamine During or After C-sections May Ease Early Postpartum Depression Symptoms, New Study Suggests",
-      "source": "ASA",
-      "date": "2026-10-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2ZQQjZkeGllQ0ZsX296Vm9rRU5PVVcxRnNCcllhVEJ2WUZ6TURIN2lJMmtlMUU1VUY3N0FjMzM3dExWSDFoMXpraWRESXM0WjBYU3ZPblFlSlZEMDhGTmlzX1NfTG1INjAwSk9NcWJ3dmpIMXRnT3NTRVlTTVlRa0RaTGtfY0lFenRFOWlWSnBnR1dwazR5a0VmQzQzTE8tclJVakNrNlVNUWZZVkhKSWk0RGNkZHVReTIyUWpsRzhqZXg5ZWlFRUxZUnNiRkl6RWlCa3Axd0FhWjdl?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "e7869c156e25c1fdc23ce24b",
-      "title": "Mobile App Monitoring May Reduce Serious Complications After Surgery, New Study Finds",
-      "source": "ASA",
-      "date": "2026-10-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWRnVUZNY3ZGdndrbjI2emN3OEctcEhTLWZyYk5HenUyNTRvRnU3VEZUUWFlZEItOVpnbnlNSGRaakVvb0I1RnlxUGhtQW1HdzU5RU5TdmFjNlJlR0hSQWJmVTlQaXFVcmdONkU1aERyME8zYTdNR0Q3QjZrWWF5Nm5zWkpXeE1OTVh1MmVYVEpHS0dEcl9FdGloeDZadmZOUEk1c184R05mMlZ2MU9Jb3BvZkJ6SUhMQ2xVU3dqektNbmE5Z1pVdG05MA?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "da7c7a8467faaa582c08ce01",
-      "title": "Language Barriers May Affect Access to Standard Treatment for Headaches After Epidurals for New Moms",
-      "source": "ASA",
-      "date": "2026-10-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOby1WZnJScHdHRmtkNGVkSXNGUXFkenBsTWdFSU5IWlhkTkVydzQwZTI2T3Bfc2J5enFmQ3lzR2Y2TWt1QjV1VmFqQUxKcTlUaElKY3M2UExQUzA3UXoxOVBLZWJNN1piTEhUVGRwX1QydFlBRS1jODhrV01EYkVXMEdvS0FmeXFydVJPUm8tdUxxdDVDTUlJMUNLLWJyVG1Nd3NBZThxNEtEeHpDZmJHQXJGRVMxcXF2UU0ya2lnVnlmS1c2TzdoMjZxTVlpMENpSVlCVU9RbE0ydkI0V3RfRHBOeTZ0bkxDNVBQQzNLdFNNNWVZMDZv?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "b946b8b8bb5ea2a81ebc5232",
-      "title": "When a Mother's Touch Breaks Bones: Navigating General Anesthesia... by Dr. Sana Malik",
-      "source": "ASA",
-      "date": "2026-10-17T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0V2TkNobFY3ampydGpOWEF5OTJiQy1neHNGNll5bWJSS29ydTJYOUlxak5pM1lhWVZYNXhLUDZwUlFna18ybVZjNGlmNk1vaHdNalpBVkY1aEdZS2d0TWlCbUFWWXBWWjRhWDQ0ajVqa0ZkakVZUnFxaWZoZ016cHFmdHctUnRFbEZ5QUdLMllDV3M2eDlPZERBTExlRGl3SnRFQjg3aDhSOWxnd184SnJvZlNyVmlSZmdHUTRHZWVvSlluZGc?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 33 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Index available · 10 items (coverage not guaranteed)"
+      "status": "Index available · 9 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
@@ -5529,7 +5529,7 @@
     },
     {
       "name": "APAGBI",
-      "status": "Index available · 12 items (coverage not guaranteed)"
+      "status": "Index available · 13 items (coverage not guaranteed)"
     },
     {
       "name": "CPOC",
@@ -5545,7 +5545,7 @@
     },
     {
       "name": "WFSA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
