@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:25:56.614114+00:00",
+  "updated": "2026-12-31T07:37:50.745974+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -8,6 +8,17 @@
       "date": "2026-12-30T18:42:24+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2026-12-30T02:59:10+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -30,17 +41,6 @@
       "date": "2026-12-29T09:13:47+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZks5el91OTNJUnJTRk5CMU11d0ZqNUJESno1akFOUWJFaVpYb1loTFVOMWtCUklOLThlTWJxMVlBRVBidWFja0JBQlNyYlpFclhEQ2c5VWg5eGtFanNBNnFMUmhnVy1vcjV5VmVVNkVXaE1xUXhVa1Q2R3NPdWw3MDdZZDM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-29T01:23:49+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4776,6 +4776,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "829ec86b1ce0a2e5e0e78c01",
+      "title": "Behind the Abstract: Turning Research into Recognition",
+      "source": "ESAIC",
+      "date": "2026-11-07T15:36:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2RaX2JqYXJUS2tQYlhIdDN2N2Y1a0tzd3BOTjlmcXhkOWRLc3JmUDlVN2RQN2ZZNFNBYVBpRkh3d3pwa2RGY3BVSjUxLTRUZmk5UmpGSm51Q3ptazZ0MFZJelRfNmlpemtBMzdYdXRqcDJmRzByX1AwY3VBZ1g3Q2hORkU2ZGs?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "054d2a653249e480c92742c4",
       "title": "Seeking a new DPA (Accreditation)",
       "source": "ANZCA",
@@ -5489,27 +5500,16 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "e198fcb629656b243625730d",
-      "title": "Link-Network Meeting Abstract Closing",
-      "source": "APAGBI",
-      "date": "2026-10-16T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1J6dEhNbnFqaGZxMUxUY2xBemk0WmxFUjFVWXpobDVFSWlLYXlrc1Y2dFFhZlVGcURMeC05WXJBTENIaEpYZ0laWTF5QW51LV9XdElQWjFfVGZRR211ZG1wVlFqSFpfRi16LVUwV1FGV21DWTZNOW5lV3pCV1J2RXBSMlVIdU05dUh6MmVPM09LQQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
-      "status": "Collection unavailable · HTTPError"
+      "status": "Index available · 10 items (coverage not guaranteed)"
     },
     {
       "name": "ESAIC",
@@ -5517,7 +5517,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 24 items (coverage not guaranteed)"
+      "status": "Index available · 25 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
@@ -5533,7 +5533,7 @@
     },
     {
       "name": "CPOC",
-      "status": "Index available · 19 items (coverage not guaranteed)"
+      "status": "Index available · 18 items (coverage not guaranteed)"
     },
     {
       "name": "APSF",
@@ -5541,11 +5541,11 @@
     },
     {
       "name": "ANZCA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "WFSA",
-      "status": "Index available · 31 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
