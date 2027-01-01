@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:38:35.838632+00:00",
+  "updated": "2027-01-01T13:20:50.592716+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
@@ -1790,6 +1790,17 @@
       "date": "2026-12-16T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FcDZfV0Fja05lcDM2MEhJQzJMbHRHQnk1XzlQSDlyVmR3SC1xS2c1aG5NRl90VE83b1BYeDU5OW9WMFVQakRzb3hRdlRJRnFBQTBNamxuZzJDRHRYMTFaaW1yZW1GeTVC?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "2bed1ce21fd236510db127c8",
+      "title": "Advocating for perioperative medicine",
+      "source": "ANZCA",
+      "date": "2026-12-16T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUTZXZkxhbE4zVWlOVDRDcDlCekhCeU12WXZmM09NQ20zUXRfanQ0c0FUcEFUWi1kdjdNVkNiTU14UEZGekJ0Z3FkNWJyZDBfYW40RFRmUXIwZlQya3BFTThTR2RrYnZYa2tHUE1Cd1RjLUJ1dVJmcGJNWlN0c1JqcXM0TVBZbjRsSTN4NC1PWDFfaGZNTEpuN3lXY3Q?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4468,6 +4479,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "76a7b56f45b483e5dffe3ab9",
+      "title": "EXPLORE ADELAIDE",
+      "source": "ANZCA",
+      "date": "2026-11-20T11:06:14+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HZWNXdUFjZzg5R25lcWZITTFQaTlQUDBkYWJVdDhqYkhMbUpKRzNDdFRXT1JUOHBpT1hnN0FqQ3IwbUNXUjBtTlNac2ZFRXpKME5fRA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "310025a6b9e39c1ab5248f59",
       "title": "Critical medicine shortage – Palexia IR tapentadol 50mg tablet",
       "source": "ANZCA",
@@ -5478,34 +5500,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "195d8ea2101c40df94ce4f66",
-      "title": "RCSEd Surgical Safety Summit 29 April 2027, Edinburgh",
-      "source": "CPOC",
-      "date": "2026-10-20T05:43:49+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdTdqMmRFN1gwR2pjYXpHeVlyRkMtNk9Mb003Q3hPV3k0ajRtZkR4ZjZWbWFDdy1wVWc5UGlrNFBYU24wZ2RTb1VtVm04d0I4N18tSFNEb3ZESGR1dXJkM0l4QjRka3FiTDlLTXlMNFd3RzZkNHpGM0R0Z04tLXNQanVaUnZHZw?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "698c66e75cedd1563b945949",
-      "title": "WFSA Sustainability Checklist",
-      "source": "WFSA",
-      "date": "2026-10-20T03:50:46+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW9zMEFJTDJ1REtieUlCazhOZWlGcGZfMHlTem9jYjRscTVoWXE5R0tOTTU0Umw5SXlfbGVZdVZ0cHpadE9TLTFuWnZKaWlwNk5ibFBOSUxfQWVVTk1JTTh3ZmxtYXZqUFZXdnhtOVZJbXFCTEZoejNIWUdVaXZKajR3dnhBQm5DUGFGLWdDZVY?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 33 items (coverage not guaranteed)"
+      "status": "Index available · 32 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -5541,11 +5541,11 @@
     },
     {
       "name": "ANZCA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 33 items (coverage not guaranteed)"
     },
     {
       "name": "WFSA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 31 items (coverage not guaranteed)"
     },
     {
       "name": "Europe PMC research",
