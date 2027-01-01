@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01T13:20:50.592716+00:00",
+  "updated": "2027-01-01T19:12:24.371362+00:00",
   "items": [
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
       "source": "ASA",
-      "date": "2027-01-01T03:58:15+00:00",
+      "date": "2027-01-01T16:29:33+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
       "summary": "",
@@ -1292,7 +1292,7 @@
       "id": "df4a8f66daffd85a7318715b",
       "title": "Dr Peter Hampton Blackiston",
       "source": "RCoA",
-      "date": "2026-12-20T11:34:15+00:00",
+      "date": "2026-12-20T11:34:16+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVCYUt3RTBpY1pNYUJHOFFoajhJekMzVDh5bWJ5WW43aGc4dVozZWFxRnBlUXNxbERLVzNJcmFiMWs3OVRWdS1IaFZZRHZ2NnFhVUhKQVRFMXo4OEVMUm91Z29LWERoWEIzSURjVkNtZC1JU2R1c0dpRWdSWkdZcmRyZl9DU1ZxU3c?oc=5",
       "summary": "",
@@ -5260,6 +5260,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "72c1683ffaaaf618fc9efe3f",
+      "title": "Confidentiality",
+      "source": "RCoA",
+      "date": "2026-10-30T07:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OSkFWajJWbFVCdXFWZThxZ0F1dXU1QS11Y1VkUmZWYkIycFlFUURjUUVrU2Q4cXRYWGx5Vk1lQTNqbDB4T3g0UElZaU1SNVppcDBESEYwSlpYb0pObkYzS0QwXzF3VkZzM1BUcjNSbXpNaldaUUZFbmVNYXk?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "8f31d4f710781a6c927d0edb",
       "title": "Paediatric Anaesthesia Journal Club: Fascia Plane Blocks in Children",
       "source": "WFSA",
@@ -5489,23 +5500,12 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "a7cabc17d371b4861c9490bf",
-      "title": "Beyond Boundaries - Anaesthesia 2027",
-      "source": "RCoA",
-      "date": "2026-10-20T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93YjdZeVg0dHZGcEtmU0VXX0g4NUFRMmRuaGotajhDeUJtS3RnQjhIT242RDlra2tSQzVTTzl1RllXam1VS091TXZUczQ2ZWNVYzNBNDhNMUhoSUVtQ015VGNBQ09IQlRGbVE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
     {
       "name": "RCoA",
-      "status": "Index available · 32 items (coverage not guaranteed)"
+      "status": "Index available · 33 items (coverage not guaranteed)"
     },
     {
       "name": "Association of Anaesthetists",
@@ -5517,7 +5517,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 25 items (coverage not guaranteed)"
+      "status": "Index available · 26 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
