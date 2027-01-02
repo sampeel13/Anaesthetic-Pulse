@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:23:25.217268+00:00",
+  "updated": "2027-01-02T13:12:55.170448+00:00",
   "items": [
     {
       "id": "07729f12f72d1aef27bdab55",
@@ -3756,9 +3756,9 @@
       "id": "c91123cd80417bb3b9328d78",
       "title": "Shaping WFSA’s Next Strategy",
       "source": "WFSA",
-      "date": "2026-12-03T12:49:43+00:00",
+      "date": "2026-12-03T13:20:45+00:00",
       "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GX0ZCcHZ1RU5iNm5KRXd1eVNjaUpqMG1YNHlPcG53emNYaGtBdFhBM0NpTGFhWUZNcmFKMHpCVVU5RUtmYnV1WGlZa0xDR09lbDR1em9qV1JXTkNSbjhjLXVyQmRZUUNnOWJwejMzTnhOUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iUFFEZmZyOFVxMU1VZDBkR2hydHNNNVBhOHlWRS1iODNleFJaUnZjWGJCbm9sMkhrMkpDdEpaeHhpQlZkRFRoWDVWamVkN2FBODRTd2pkQTR3SldaZEZuSFlRSTBUQ0xpMDNfdUdTSklmSU1WR2c?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4157,6 +4157,17 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOcVc4MkxfR3RkYmVWRUJIcXhUdV9vRG1jTm5DN1dRQ29FaVlBRU9oNXpJUjJFcTJITXZJVkdEVWJLalhxOFVuNU5CWm5PWXFGSW5WVXgxcDNIUVJPSmhoMEVPRVlRbDRVQ2VybVJxZGpRbVlZZ215dEtTUmJCMFFCdkdHVTVrQmYwS3BkbWFkOVRzSzdvU2V0TEc3dEp3S0NuQUxscGZGa0hOR0Q3dzZiMVVzNUx6RWh5ODRvWkJfeGpMc3otLXBRWEdwdGhTa3JwRGVrT3RPamRwUE5SNUNjLTNKRzFLUmZRcVVCN0NTOG00T1ltaWFMS3EwYVBIRkxhX1FfcVRtUzBveEFidi1uREc4cmphQ3Vk?oc=5",
       "summary": "",
       "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "1f432de296a7d9c46c653163",
+      "title": "Expense Claim Guidelines",
+      "source": "RCoA",
+      "date": "2026-12-01T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjlqYVRRdDRLWXN6WTRJbWhzeHRHOUxmblh0eXptOWdZa0VFUnJ1TmV6UnZXQzBvWFRtSjAxQjdGNUE3d0JLdGRfUjNTSnVydmJEdHlmbXl3QThkejVHNkYxY2wzSkpPckNVY1ZfTWZJY19QbmxzemkyT0JrbjNfSUFMc2R2NnNYdlB2eVhwM2pXQQ?oc=5",
+      "summary": "",
+      "category": "Guidelines",
       "linkLabel": "Open indexed source"
     },
     {
@@ -5489,17 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "3ae3830c3ed2ced61c55d3d0",
-      "title": "Model Standards for accreditation of training settings for ANZCA and FPM",
-      "source": "ANZCA",
-      "date": "2026-10-26T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSURTQ1l2SGZpMXNMOEpsa0dmd1dpT05QLWR2SVN5Z2lDVWJIdmF6VEMtTGp4RF8xd3NSaVRNZDQ3amNVSXRiR0d2eThDUE9tcXFoUC1penJ3Y1RTZTdjQWlGQklsQkxTTVM0ckpYNU9iUFZnSnlZZDAxM2NQU0pLNGNWaGliRGZaZFZlSUJlaTlLUGdkb3NCNVk4MndUY1NTMTRCWklDc1JMeWVQamVWMmFackJXbTdCM3F4Vg?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5513,7 +5513,7 @@
     },
     {
       "name": "ESAIC",
-      "status": "Index available · 7 items (coverage not guaranteed)"
+      "status": "Index available · 6 items (coverage not guaranteed)"
     },
     {
       "name": "ASA",
@@ -5521,7 +5521,7 @@
     },
     {
       "name": "Difficult Airway Society",
-      "status": "Index available · 0 items (coverage not guaranteed)"
+      "status": "Collection unavailable · HTTPError"
     },
     {
       "name": "OAA",
@@ -5549,7 +5549,7 @@
     },
     {
       "name": "Europe PMC research",
-      "status": "Available · 100 records"
+      "status": "Available · 99 records"
     }
   ]
 }
