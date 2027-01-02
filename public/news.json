@@ -1,6 +1,17 @@
 {
-  "updated": "2027-01-01T19:12:24.371362+00:00",
+  "updated": "2027-01-02T01:26:03.596590+00:00",
   "items": [
+    {
+      "id": "22c2c0fc5d73cf70ff43185c",
+      "title": "Dr Charles Alan Cheatle",
+      "source": "RCoA",
+      "date": "2027-01-01T21:39:38+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkJzTTJiaXR0WHFfNmZaaVpFZlpLNnJKZVZ2WlhHZHdjVUdIV3NtR0o0UmtWdGliV2FWaWNKUGcxMi0wYUZ4cVo5bjNHWUNtb3JyY2tWbHpQdGFiRm1BM0RYNHgtOWp5bFNvUUFuTmpWWEtBMXg0Tm5hanFlMkpVVVg5b2o?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
     {
       "id": "8e4cf8752b2090a835583326",
       "title": "asa-physical-status-classification-system.pdf",
@@ -8,6 +19,17 @@
       "date": "2027-01-01T16:29:33+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmplRk5GZVRoUGU1djdGSFUxM0ZYQWhmRWZfSUFYbHlXcU9YUTFWV19HMGZBbkpodm5MSGQ3b1N0VUpxNURJbEtnUHNpSnNBcGNsNW9LWVBYaHh4ZDVLdVRjV0lhcEtpNEtHY19lNTVOQnFvQTEyNDExRG1hbUVkRWRCOUFCS1Iwa3BOa3BwTmZId21aVzlEcUFTWjc0X0hGZVZKaXpMbUR1akNMNGpvdl90Z1FtejduaGhtTmNfQ05uODZhQzdvZUh3?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "5052597f396d65b1f46c0326",
+      "title": "- ESAIC Academy",
+      "source": "ESAIC",
+      "date": "2027-01-01T09:21:25+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -57,15 +79,48 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "5052597f396d65b1f46c0326",
-      "title": "- ESAIC Academy",
-      "source": "ESAIC",
-      "date": "2026-12-31T06:28:36+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUXZIT2REa2JPNHFVUlJ3UnZTRDdaV2RibFlBUVU2MmhFajI5SXJRNm1zUEg2aEZVcWl4Z0JMYnU2ZFFzcy1XZzZoM0swZw?oc=5",
+      "id": "c1741a20f6d2ecab57a124d6",
+      "title": "Decision-making processes in older patients that require, but do not undergo, emergency laparotomy in the UK: evaluating nonoperative pathways. Comment on Br J Anaesth 2026; 137: 210-22.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-31T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263721/",
       "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "a8b05acc5d7ca8a234903a8b",
+      "title": "Preoperative electrocardiography for predicting cardiovascular events after noncardiac surgery: calibration and clinical context before deployment. Comment on Br J Anaesth 2026; 137: 1006-16.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-31T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263719/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "3754a0ff5dce58bb7d92ba78",
+      "title": "Pharmacotherapeutic interventions to improve postoperative sleep quality in older adult patients: from postoperative sleep scores to clinically actionable sleep benefit. Comment on Br J Anaesth 2026; 136: 1800-10.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-31T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263720/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
+    },
+    {
+      "id": "316a365a14b6f8da6213ebea",
+      "title": "Mortality and functional outcome 1 year after restrictive versus liberal oxygen for patients with traumatic injuries: follow-up of the TRAUMOX2 randomised clinical trial.",
+      "source": "British journal of anaesthesia",
+      "date": "2026-12-31T00:00:00+00:00",
+      "dateLabel": "First publication date",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263718/",
+      "summary": "",
+      "category": "Research",
+      "linkLabel": "Open PubMed record"
     },
     {
       "id": "cecc3ed8382964fe650a4d75",
@@ -409,17 +464,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "35db8805e5f79356824b52fe",
-      "title": "UIA Volume 43: Anaesthesiology Along the Patient Pathway",
-      "source": "WFSA",
-      "date": "2026-12-23T09:33:34+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlplbnJrOVE2NUtnSWJkSDh2dU5Yd2ptQ2p6andGUFdydmFVcFl0SThWLTRCOUNzN3ludmRXUWJqWE9Ea2FDWTVPdzFPQjExcF82bmk1WnFBNG05MlNYRGt2MEd2d2FYLVprWlc5VlRpSjdzVHZDNlFWdmwwSXNGMGtsc2JDQnM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "926f7c3fd1d4782d1189ef58",
       "title": "Anaesthetic management in a patient with congenital paramyotonia undergoing breast augmentation: A case report",
       "source": "WFSA",
@@ -448,6 +492,17 @@
       "date": "2026-12-23T08:15:03+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNMm11QTA3MmpNWHZSNDBuVXpxb1ZRZ0J4RW5pemhuaWpVVDNkUU5qaGxneklPenJ5cGZ5aC00RzhPaXRzTTdIT19sdlBZMmlqX0t6aXJnalZxNGx4TU5hUUVhZGFKMnJCT2REY0ZPS2R1SjdnOUFwU1IzRmxaSGhwSWNQbXg3eGt4cXA1TDFNYk0tZThrekVhaUktc01HbXVNd2d6cjRwY3Bjc3RUZmRHRE14My1FcDB6VU5yZXpteHE5c1RhR1RRVnJ4NE5CNnczbDlabm9ITUtWNWFrYlN3ZkFjalc4UWFUM2l4Y19ZOVJQMmdENmVHeU9Rel9lM0l2UHE1a2tFdU1mb2RCdERGcEFoTVF5dE80bnhpdA?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "35db8805e5f79356824b52fe",
+      "title": "UIA Volume 43: Anaesthesiology Along the Patient Pathway",
+      "source": "WFSA",
+      "date": "2026-12-23T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlplbnJrOVE2NUtnSWJkSDh2dU5Yd2ptQ2p6andGUFdydmFVcFl0SThWLTRCOUNzN3ludmRXUWJqWE9Ea2FDWTVPdzFPQjExcF82bmk1WnFBNG05MlNYRGt2MEd2d2FYLVprWlc5VlRpSjdzVHZDNlFWdmwwSXNGMGtsc2JDQnM?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -1292,7 +1347,7 @@
       "id": "df4a8f66daffd85a7318715b",
       "title": "Dr Peter Hampton Blackiston",
       "source": "RCoA",
-      "date": "2026-12-20T11:34:16+00:00",
+      "date": "2026-12-20T11:34:15+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVCYUt3RTBpY1pNYUJHOFFoajhJekMzVDh5bWJ5WW43aGc4dVozZWFxRnBlUXNxbERLVzNJcmFiMWs3OVRWdS1IaFZZRHZ2NnFhVUhKQVRFMXo4OEVMUm91Z29LWERoWEIzSURjVkNtZC1JU2R1c0dpRWdSWkdZcmRyZl9DU1ZxU3c?oc=5",
       "summary": "",
@@ -2945,6 +3000,17 @@
       "date": "2026-12-08T08:00:00+00:00",
       "dateLabel": "Search index date",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWjRNVWtxeGpWZDQxVWpMLWkza1hfdU90S0RLa0NqQ2FhMWJXMWkxVWQ3Q1o1SkpOM3hoQzJaSHZOUlBicGNjQTNmQVJnaDVMODJFYVFyd1lZRUdWTzRhRlFQMndVTFY3aXhlLUJWN2RVN1Rfa21wbnJ1Mk4ybjBGV1p2cjlhOW5UdnN5MmE1dXh5UHpqbkQzblF6RmxCOXRyVlFSZDhLZ2RETUFaSUU3bmIyZVQ5eFV2bDY3MjM5MGl3N081LWFST1M3TXdxM0Z4akRNNVFaVU9sdldjanZTdGtIcURjZUNrV3gybVFLTWViaFZBWmpWRDYwVDA3VWs?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
+      "id": "d3db5338aae140c5cc04ac37",
+      "title": "Introduction",
+      "source": "RCoA",
+      "date": "2026-12-08T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWhzWm9lTmxMeGNqWGVHM1VfWkNPWlVhSldOdE9RcWtUOW1fUEtlV1dCRU05bVp4NHVickU3bGIydEg2R3BsaGhyTi1PTGdnZVRmSWJOeVBwWWNsYkgxWGk2Ri0tVjNKdUJNU1lna2ZkT2FJT3lvbFVKWmxHMWFmTDdVV2dJcWtUS3NGTTBoQ1ZmUURDN2dBTnVB?oc=5",
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
@@ -4688,6 +4754,17 @@
       "linkLabel": "Open indexed source"
     },
     {
+      "id": "7f4d0358498dff26301e9613",
+      "title": "Act Now: Oppose Changes to Medicare's Anesthesia Supervision Requirement",
+      "source": "ASA",
+      "date": "2026-11-17T08:00:00+00:00",
+      "dateLabel": "Search index date",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcFpzdk92anE5QW01SGM4R0lpa0hjOUEwb1hMSTQzQjQza2VVSXMwY0lfcHV0NnBRM1IyMXp4QVAtbHJ3aUhERzJ1UGF5SVZ5T3lsYnlOUkN6LWVBNjRoV3hDaWtfQmp1S3VrbUJHVWE3LTNOWTVwa044aDFFSnB4LXBsUkw4QQ?oc=5",
+      "summary": "",
+      "category": "News",
+      "linkLabel": "Open indexed source"
+    },
+    {
       "id": "136eae2018c5a64c700fdd0f",
       "title": "What does an anesthesiologist do?",
       "source": "ASA",
@@ -5172,17 +5249,6 @@
       "linkLabel": "Open indexed source"
     },
     {
-      "id": "d3db5338aae140c5cc04ac37",
-      "title": "Introduction",
-      "source": "RCoA",
-      "date": "2026-10-30T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91clc3UjNLekJXeUNOa2J0VTNwN1ZBdDNfQURqaGxhQ25aNlJCN0pzT2RTTU9keXNyVXdLUFppWWJFSzdDZzAzSU9yakM0WWF0YURPQ0ZTbVI1blZ4a3FyME8zdkVrNlVZbTVXNU90WEpXMkVCOUE?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
       "id": "6ecbcc98301e5ddc94e339d7",
       "title": "30 October 2026 Hon Ryan John Park MP Chair, Health Ministers’ Meeting (HMM) NSW Minister for Health Via email: NationalHealth",
       "source": "ANZCA",
@@ -5434,72 +5500,6 @@
       "summary": "",
       "category": "News",
       "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "832b90370d0f95904950c521",
-      "title": "Webinar: PBM Awareness Week: SABM-WFSA Joint Webinar",
-      "source": "WFSA",
-      "date": "2026-10-22T22:38:19+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2czMHJUVGlhTGU0NEw2eThGeTRTbjJ1Q1dpdnFlSHVJMHg3ZW9KTm1teUZteXZXU1VVRnlBYkdMYlZZTGNNbzBLNFdwT01XNWhFTVNDWXEyQlFJdDVTano3ZEg4LWRiSnBldDgzcVRzeFk4R3RSLVhNSERnZERQaF83QQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "317f8fc6f52672253d912a75",
-      "title": "The Caterpillar Trial Poster — Ultra High Quality",
-      "source": "APAGBI",
-      "date": "2026-10-22T07:24:26+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uRW5JMEc2NEo1dEVpV0l1Y0VqWG5PWVd1T3NnM1puUlA2VHZoVDhQMXhuLUVhakhZWC13OFEwUVQ5STFkWk1JUjR3aG9vWUw1Xzh1ZmtTZnlRQ3VBNll2MkFnU21JRDdvRGdfMFdfTFI2R3J5?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "effd44b772792f7b3b329913",
-      "title": "WFSA @ WPRO RC77 – Hypertension control must reach beyond primary care to safe surgical, anaesthesia and critical care in the Western Pacific",
-      "source": "WFSA",
-      "date": "2026-10-21T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaG5paWc5elY0Vmk3MzdvQzBndV8yWDQya1FEMjhnUEluN1AtQ1p5Q204S3hWNjNlX3VQcHFSaHVDRk9xQWFXNDdDSDdLbHVmSUNCUVlWZ1VfX2xWVDdPN1RQUmY2V2ZfZEEybzRsRUtMYUhHZGFnTWtRU0pzLURFcGFwOUJOek5BanVkWElta3pselBDZWJVczQzYldzcWhESzYzaWRSVEVwOHJhaW5CRUJBZWF0SG5UOWpGamFuODhPcE96Z01rMzVicHFLSjFVX1dhaUIyT2RZUzc0RU15c1NIb09NODdvQjRmMzN2SktwNHM?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "bb597d470fcde70823c62736",
-      "title": "American Society of Anesthesiologists Names Jeffrey T. Mueller, M.D., FASA, New President",
-      "source": "ASA",
-      "date": "2026-10-20T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEwxR3gzbUFEN0c5WTk3SzhtbnZueTBFNlp4cEVPdTdoM2tZcUNvelVCUmxwa1BBaWpqbWxWcExHcnVmMXU2UFBuTkp0NEJXZWNMTDdick1jRnNGYW16M0Q0WTRreWlPN3ZMQlpSMGhMM0pxZkRSN2M3dVk5Q0hzT3lwSVgxR1lkT0RwSmpIcHIwVGZTdUtfd2I3VjZlNGxRTUNQejM4RDF2WkFtTXN2NXk4aDdqNklETzhDMW82emh2VDJWbFd2NmxyOFRXV3VyX2c?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "9ed20b5194f0569da9eb68f9",
-      "title": "Jeffrey S. Jacobs, M.D., MBA, FASA, RP, Elected First Vice President of the American Society of Anesthesiologists",
-      "source": "ASA",
-      "date": "2026-10-20T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOFplOVpycGJ3SjM2WE1xTkFETGx1OFJlb1hLRVdPYTg3UXNCVUpoTmJhX2ROVnRjdzN1UGpsZi1fZThyb0tfNEFrdlFXeXlhM0I4Y180aktHWHRmQnJIaXdiMXNxdDZabEVITkJlRnpFekpXMmk0ZmFTeVBYNXFtRW1Vbnc2VldaNkJsdWlhVFVOdTBJeUJQUGZPa041blZiM2NjR0NCSmNZR1Vyb2pYcmItMEtPQ2ZlakViX05QZ3dBTlkxU0ZtMU0ycDMzNWowMEhfLXFQRmdiRkVtTHMzaFZlYS00QQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
-    },
-    {
-      "id": "cdb96de6a8707793f365ef3f",
-      "title": "FPM Board elections",
-      "source": "ANZCA",
-      "date": "2026-10-20T07:00:00+00:00",
-      "dateLabel": "Search index date",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wRGoxU1NNSDRJS0k4RThxT1BsU1drWTBFY2hXWmtHM0lBeHZfUDRuY0E5RXJEVzJ1c2hVYk9tMmJLNVR0SGdhT1BFSEdIYXpuMVI2T0lNQQ?oc=5",
-      "summary": "",
-      "category": "News",
-      "linkLabel": "Open indexed source"
     }
   ],
   "sources": [
@@ -5517,7 +5517,7 @@
     },
     {
       "name": "ASA",
-      "status": "Index available · 26 items (coverage not guaranteed)"
+      "status": "Index available · 25 items (coverage not guaranteed)"
     },
     {
       "name": "Difficult Airway Society",
